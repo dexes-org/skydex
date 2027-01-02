@@ -17,7 +17,8 @@ The rule, with `steps` = +1 if star time has passed 24h at Greenwich but not at 
     true start = listed start + steps x 3.9318 min                    listed 12-24h UT
 
 `asteroid-trails.csv` compares the log with exposure middles measured by Maxime Alay-Eddine. `mpc-positions.csv` has the one shift at which positions
-of observatory code 809 fall inside a plate's exposure. `moon.csv` is the chart. `wrong-field-positions.csv` is a side note: same field number, other
+of observatory code 809 fall inside a plate's exposure. `moon.csv` is the Moon test with all years together,
+`moon-by-year.csv` has the numbers of the two Moon figures and `hour-angle.csv` those of the 31 January figure (`scripts/t11_figures.py` draws them). `wrong-field-positions.csv` is a side note: same field number, other
 coordinates. The code of the tests is in `scripts/`; `PREREGISTRATION.md` has the rules.
 
 `python3 verify.py` recounts the numbers without network.

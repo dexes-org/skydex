@@ -1,8 +1,8 @@
 ---
 id: eso-schmidt-plate-log-dates
-name: "ESO Schmidt plate log, 1972 to 1991"
+name: "7,390 ESO Schmidt plates"
 batch_count: 7390
-short_description: "7,390 start times in ESO's Schmidt plate log are a day early. A corrected list, 6,804 of them for the first time"
+short_description: "ESO's Schmidt telescope log dates most of its photos a day too early. Here are corrected times for 7,390 of them"
 claim: "In the Wide-Field Plate Database, nearly all photographs of ESO's 1-m Schmidt telescope listed between 0h and 12h UT (7,437 of 7,706 dated rows) began one star day, 23 h 56 min, later than listed, give or take 4 min."
 claim_type: correction
 kind: correction
@@ -15,7 +15,10 @@ moving: false
 hunt: misdated-historical-images
 discoverer: "Ella Puerto (@eagnespuerto)"
 discovered_date: "2027-01-02"
-viewer: data-plot
+viewer: figure
+images:
+  figure: "findings/assets/eso-schmidt-plate-log-dates/moon-eso.webp"
+  figure_caption: "ESO Schmidt plates by year. Dark: fewest taken with the Moon up. Most years are darkest one day after the listed date."
 coords:
   ra_deg: null
   dec_deg: null
@@ -35,26 +38,9 @@ summary_rows:
   - label: passed
     value: "261 plates"
     dim: "began before 0h UT"
-viewer_data:
-  plot:
-    made_from: {"file": "findings/code/eso-schmidt-plate-log-dates/moon.csv", "x": "days_added", "y": ["moonlit_percent"], "by": "log"}
-    mode: "scatter"
-    x_label: "Days added to the listed date"
-    y_label: "Deep plates with the Moon up (%)"
-    series:
-      - label: "ESO Schmidt, listed 0-12 h UT"
-        style: points
-        points:
-          [[-3, 29.4], [-2, 24.09], [-1, 17.86], [0, 13.28], [1, 9.88], [2, 11.26], [3, 15.44]]
-      - label: "UK Schmidt (control)"
-        style: points
-        points:
-          [[-3, 24.12], [-2, 17.6], [-1, 10.78], [0, 6.89], [1, 9.26], [2, 15.65], [3, 22.16]]
 reproduce:
   command: python3 findings/code/eso-schmidt-plate-log-dates/verify.py
   files:
-    - path: findings/code/eso-schmidt-plate-log-dates/moon.csv
-      label: The numbers in the chart
     - path: findings/code/eso-schmidt-plate-log-dates/corrections-1972-1979.csv
       label: Correction table, 1972 to 1979
     - path: findings/code/eso-schmidt-plate-log-dates/corrections-1980-1984.csv
@@ -69,6 +55,12 @@ reproduce:
       label: 87 plates against asteroid positions at the Minor Planet Center
     - path: findings/code/eso-schmidt-plate-log-dates/wrong-field-positions.csv
       label: Side note, 83 plates whose field number and coordinates disagree
+    - path: findings/code/eso-schmidt-plate-log-dates/moon.csv
+      label: Moon test, all years together
+    - path: findings/code/eso-schmidt-plate-log-dates/moon-by-year.csv
+      label: Moon test by year, numbers of the two Moon figures
+    - path: findings/code/eso-schmidt-plate-log-dates/hour-angle.csv
+      label: Hour angles around 31 January, numbers of that figure
     - path: findings/code/eso-schmidt-plate-log-dates/verify.py
       label: Recounts the numbers from these tables, offline
     - path: findings/code/eso-schmidt-plate-log-dates/README.md
@@ -121,6 +113,8 @@ reproduce:
       label: Builds the correction table
     - path: findings/code/eso-schmidt-plate-log-dates/scripts/t10_usnob.py
       label: USNO-B plate list
+    - path: findings/code/eso-schmidt-plate-log-dates/scripts/t11_figures.py
+      label: Draws the figures (matplotlib)
   repo: null
   data_inputs: "WFPDB at the GAVO data centre, table wfpdb.main, instruments ESO100 and SID124, read on 2 January 2027; cutouts of plates from the SuperCOSMOS Sky Survey; JPL Horizons and sb_ident; MPC orbit file of 1 January 2027; Gaia DR3"
 credit:
@@ -162,12 +156,23 @@ I fixed the rules [before the first test](https://github.com/dexes-org/skydex/bl
 | Minor Planet Center positions | **missed:** 73 of 87 plates, 90% was asked |
 | Comets in the field | **missed:** 1 of 15 |
 
+Year by year (years with at least 50 deep plates), the ESO log fits +1 day best in 14 of 19 years and ties in two. In 1981, 1985 and 1991 a later day fits best. The UK Schmidt log fits 0 in all 20 years, on the same scale:
+
+![UK Schmidt plates by year, the control. Dark: fewest taken with the Moon up. Every year is darkest at the listed date.](findings/assets/eso-schmidt-plate-log-dates/moon-uk.webp)
+
 The shift is a star day, so the log's times were computed from star time. Some are a further 3.9 minutes off: in April, in September, and when star time passes 24h at Greenwich. With that included, 73 plates agree with the Minor Planet Center's times to about half a minute (median 0.0).
 
 By their listed hours, the 24 plates of 31 January, from eleven years, point 2 hours west of the meridian, while plates of the weeks around point at it. Those hours are probably 2 h 2 min late.
+
+![Where the ESO telescope pointed, by listed date. Plates cluster on the meridian on every date shown but 31 January, when they sit two hours west.](findings/assets/eso-schmidt-plate-log-dates/31-january.webp)
 
 ## Discussion
 
 In 10 of the 14 misses with the Minor Planet Center, the positions belong to another plate of the same field. Twelve of the 14 comet misses are Halley plates of 1986, aimed where the comet was a day earlier. On [plate 6494](https://github.com/dexes-org/skydex/blob/main/findings/assets/eso-schmidt-plate-log-dates/plate-6494.webp) from that run, five asteroid trails score above their controls for the next day (three are visible by eye) and none for the listed day. These two checks, USNO-B, the minutes and 31 January were added after the first results.
 
 Most rows rest on the rule alone. The 31 January plates stay open: no asteroid brighter than V 18.5 was in the three fields with a scan. ESO's paper logbook, which I have not seen, would settle them. An AI agent (Claude) wrote and ran the code under my direction.
+
+## Corrections
+
+- 2027-01-02: title and name reworded to read more clearly. No number changed.
+- 2027-01-02: the chart was replaced by three figures, with their numbers as CSV files, and the year-by-year counts were added. No result changed.

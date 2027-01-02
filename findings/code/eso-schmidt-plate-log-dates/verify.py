@@ -22,3 +22,10 @@ print("neighbouring plates of one night on both sides of 0h UT:", len(pairs), "|
 t = read("asteroid-trails.csv"); print("asteroid trails:", dict(collections.Counter(r["verdict"] for r in t)), "(h1 = the next day)")
 m = read("mpc-positions.csv"); print("positions in the Minor Planet Center's files: plates by days to add:", dict(sorted(collections.Counter(int(r["shift"]) for r in m).items())))
 for g in ("ESO", "UK"): r = [x for x in read("moon.csv") if x["log"].startswith(g)]; print("Moon up least often:", r[0]["log"], "at", min(r, key=lambda x: int(x["moonlit"]))["days_added"], "days added")
+for g in ("ESO", "UK"):
+    Y = collections.defaultdict(list)
+    for x in read("moon-by-year.csv"):
+        if x["log"].startswith(g): Y[x["year"]].append((int(x["moonlit"]), int(x["days_added"])))
+    print(g, "by year, days added with the fewest moonlit plates: number of years", dict(collections.Counter(" and ".join(str(d) for k, d in v if k == min(v)[0]) for v in Y.values())))
+h = [(r["listed_date"][5:], float(r["hour_angle_h"])) for r in read("hour-angle.csv")]; med = {d: statistics.median(v for e, v in h if e == d) for d in {d for d, _ in h}}
+print("median hour angle on 31 January %.2f h (%d plates); on the other %d dates between %.2f and %.2f h" % (med["01-31"], sum(d == "01-31" for d, _ in h), len(med) - 1, min(v for d, v in med.items() if d != "01-31"), max(v for d, v in med.items() if d != "01-31")))
