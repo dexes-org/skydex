@@ -1,6 +1,6 @@
 ---
 id: forty-quadruple-star-candidates-tess-gaia-dr4
-name: "Forty candidate triple stars with a second close pair"
+name: "Second close pairs in 40 candidate triple stars"
 batch_count: 40
 short_description: "Forty triple-star candidates seem to hide a second close pair, so each may hold four stars instead of three"
 claim: "In 40 systems of our lists of candidate triples, TESS or Gaia DR4 data show signs of a second close pair with its own period (in TIC 58723953 the listed period is a longer orbit, so the count of four stars is less sure). For 36 we found no earlier report of the second pair. A mutual orbit is well supported in TIC 430958353 (about 187 days) and TIC 134419848 (about 744 days). In triples from the lists of others, 601 more systems are candidates for four or more stars; 95 of them had been reported or suspected before."
@@ -9,7 +9,7 @@ kind: multiple-star
 uat:
   - Multiple stars
   - Eclipsing binary stars
-  - Eclipsing binary minima timing method
+  - Trinary stars
 moving: false
 discoverer: "Andrew Roberts (@andrewroberts1137)"
 discovered_date: "2027-01-01"
@@ -132,4 +132,4 @@ All our astronomy papers are listed in [Read Me First](https://doi.org/10.5281/z
 The text was drafted by Claude (Anthropic) under the Author's direction; the Author selected the research questions, reviewed the drafts and approved the release. The Author highlights his very limited role in composing the text, but accepts full responsibility for any inaccuracies. Claude also searched the literature and wrote and ran the code. Separate instances of Claude made the second measurements and two blind reviews. ChatGPT (OpenAI) reviewed a draft and wrote a second report with its own analysis, from which the Zenodo paper quotes some results. No AI system is an Author. Not peer reviewed.
 
 ## Corrections
-- 2027-01-02: added the link to the list of our papers. Nothing else has changed.
+- 2027-01-02: added the link to the list of our papers; the title now gives the number in figures, and a topic tag that placed the page under Exoplanets was replaced. No result has changed.
