@@ -2,7 +2,7 @@
 id: tic-61024636-second-transit
 name: "TIC 61024636, second transit"
 short_description: "A second dip of a known single-transit candidate, about as wide as Jupiter, seen from the ground by HATPI"
-claim: "The star TIC 61024636 dipped by 1.4% for 5.3 hours in TESS data of 23 July 2020 and has been a listed single-transit candidate (CTOI 61024636.01) since 2024. Public HATPI light shows a second dip of the same depth and shape on 10 June 2023, at 9.5 sigma. The time between the two leaves 17 possible periods, from 36.26 to 1051.45 days. The object is about 12.8 times as wide as Earth, so it is a giant planet or a brown dwarf. It is not confirmed and its period is not known."
+claim: "The star TIC 61024636 dipped by 1.4% for five hours in TESS data of 23 July 2020 and has been a listed single-transit candidate (CTOI 61024636.01) since 2024. Public HATPI light shows a second dip of the same depth and shape on 10 June 2023, at 9.5 sigma. A third crossing, on 9 July 2021, was observed by another team with the ESPRESSO spectrograph (ESO programme 107.22SB.001); their public velocities show it clearly. The three times leave seven possible periods, from 50.07 to 350.49 days. The object is about 11.9 times as wide as Earth. If it causes the whole change in speed of its star that night, it weighs at most about 7 to 13 Jupiter masses, depending on the period (95% limits up to 23), so it is probably a giant planet. A light brown dwarf is not excluded, and the period is not known."
 claim_type: archival candidate
 kind: exoplanet-candidate
 uat:
@@ -29,24 +29,27 @@ identifiers:
 summary_rows:
 - label: first dip (TESS, known)
   value: "23 July 2020"
-  dim: "BJD_TDB 2459054.313; listed on ExoFOP on 28 August 2024"
+  dim: "BJD_TDB 2459054.3093 ± 0.0008; listed on ExoFOP on 28 August 2024"
+- label: crossing seen in velocities (ESPRESSO, other team)
+  value: "9 July 2021"
+  dim: "BJD_TDB 2459404.8003 ± 0.0016; ESO programme 107.22SB.001"
 - label: second dip (HATPI, new)
   value: "10 June 2023"
-  dim: "BJD_TDB 2460105.760 (68%: .742 to .767)"
+  dim: "BJD_TDB 2460105.782 (3 sigma: .719 to .792)"
 - label: possible periods
-  value: "17, from 36.257 to 1051.447 d"
-  dim: "all others down to 17.5 d are excluded"
+  value: "7, from 50.070 to 350.491 d"
+  dim: "58.42 and 116.83 d are unlikely"
 - label: light lost
-  value: "1.4% for 5.3 hours"
+  value: "1.4% for 5.1 hours"
 - label: size
-  value: "about 12.8 Earth radii"
-  dim: "for a star of 0.986 solar radii"
+  value: "about 11.9 Earth radii"
+  dim: "95%: 10.7 to 13.2, for a star of 0.986 ± 0.05 solar radii"
 - label: mass
-  value: "not measured"
-  dim: "below about 17 to 34 Jupiter masses for circular orbits of 36 to 117 d"
+  value: "at most about 7.3 (50 d) to 12.6 (350 d) Jupiter masses"
+  dim: "95% limits 11.4 to 22.8; if it causes the whole drift in speed"
 - label: best date to look
-  value: "12 April 2027, 04:32 UT"
-  dim: "seven of the 17 periods predict a dip then"
+  value: "12 April 2027, 05:50 UT ± 10 min"
+  dim: "all seven periods predict the middle of a dip then"
 viewer_data:
   plot:
     mode: phase
@@ -195,12 +198,18 @@ viewer_data:
       - [3.26, -0.141]
       - [3.67, -0.004]
 reproduce:
-  command: cd findings/code/tic-61024636-second-transit && python3 analyze.py && python3 periods.py
+  command: cd findings/code/tic-61024636-second-transit && python3 analyze.py && python3 periods.py && python3 crossing.py
   files:
   - path: findings/code/tic-61024636-second-transit/analyze.py
     label: Fits both dips with one shape
   - path: findings/code/tic-61024636-second-transit/periods.py
     label: Tests which periods fit the TESS light
+  - path: findings/code/tic-61024636-second-transit/crossing.py
+    label: Fits the crossing in the velocities; periods, dates of 2027 and mass
+  - path: findings/code/tic-61024636-second-transit/espresso_velocities_2021.csv
+    label: The 44 ESPRESSO velocities of 8-9 July 2021 (from DACE)
+  - path: findings/code/tic-61024636-second-transit/mass_by_period.csv
+    label: Largest mass for each period
   - path: findings/code/tic-61024636-second-transit/nights.py
     label: Compares the night of the dip with all other HATPI nights
   - path: findings/code/tic-61024636-second-transit/tess_dip_2020.csv
@@ -220,9 +229,9 @@ reproduce:
   - path: findings/code/tic-61024636-second-transit/nights.csv
     label: Faintest and brightest four hours of every night
   - path: findings/code/tic-61024636-second-transit/periods.csv
-    label: The 17 possible periods
+    label: The 17 periods that fit the two dips alone
   - path: findings/code/tic-61024636-second-transit/next_dips_2027.csv
-    label: Every predicted dip in 2027
+    label: Every predicted dip in 2027, from the TESS dip and the 2021 crossing alone
   - path: findings/code/tic-61024636-second-transit/gaia_dr4_limits.txt
     label: Limits on the mass from the Gaia speeds
   - path: findings/code/tic-61024636-second-transit/results.json
@@ -230,14 +239,14 @@ reproduce:
   - path: findings/code/tic-61024636-second-transit/dips_to_plot.csv
     label: Points of the graph
   repo: null
-  data_inputs: "TESS sectors 13, 27 and 104 (MAST); HATPI light curves of 2023 and 2024 (hatpi.org); Gaia DR4 speeds; TESS Input Catalog"
+  data_inputs: "TESS sectors 13, 27 and 104 (MAST); HATPI light curves of 2023 and 2024 (hatpi.org); ESPRESSO velocities of ESO programme 107.22SB.001 (DACE); Gaia DR4 speeds; TESS Input Catalog"
 credit:
-  observed_by: "NASA TESS mission; HATPI project; ESA Gaia mission"
+  observed_by: "NASA TESS mission; HATPI project; ESO programme 107.22SB.001 (S. Ulmer-Moll, M. Lendl and others), ESPRESSO at the VLT; ESA Gaia mission"
   measured_by: Nickolas Oberg with an AI-assisted search pipeline (Claude Code)
-  found_by: "First dip: E. Essack / TESS Single Transit Planet Candidate working group (ExoFOP, 28 August 2024). Second dip: Nickolas Oberg"
+  found_by: "First dip: E. Essack / TESS Single Transit Planet Candidate working group (ExoFOP, 28 August 2024). Crossing of July 2021: observed by ESO programme 107.22SB.001, which knew its time beforehand. Second dip and the shorter list of periods: Nickolas Oberg"
 data:
-  survey: "TESS, HATPI"
-  release: "Public light curves at MAST and hatpi.org; Gaia DR4"
+  survey: "TESS, HATPI, ESPRESSO"
+  release: "Public light curves at MAST and hatpi.org; public velocities at DACE; Gaia DR4"
   usage_rules: "Public data; HATPI asks for its acknowledgement and a citation of https://hatpi.org"
 known_check:
   date: "2026-12-30"
@@ -250,12 +259,12 @@ known_check:
   - Lists of repeated single transits (McBee 2026, Juette 2026)
   - Planet Hunters forum, AAVSO VSX, OpenOrbit
   - Web search
-  result: "The first dip is a listed candidate: CTOI 61024636.01, ExoFOP, 28 August 2024, user essack for the TESS Single Transit Planet Candidate working group. We found no earlier report of a second dip or a period (checked 30 December 2026). Roberts (Zenodo 25146448) and saliou33 (Zenodo 25637562) searched the TESS light of this star and found no further dip. The working group may know more than is public."
+  result: "The first dip is a listed candidate: CTOI 61024636.01, ExoFOP, 28 August 2024, user essack for the TESS Single Transit Planet Candidate working group. We found no earlier report of a second dip or a period (checked 30 December 2026). Roberts (Zenodo 25146448) and saliou33 (Zenodo 25637562) searched the TESS light of this star and found no further dip. The working group may know more than is public. Added 2 January 2027: the team of ESO programme 107.22SB.001 ('Measuring the spin-orbit alignment of a highly eccentric warm Jupiter') observed the crossing of 9 July 2021, so they knew its time in advance and probably know the period. We found no paper by them on this star."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-In July 2020 the TESS space telescope saw the star TIC 61024636 lose 1.4 percent of its light for about five hours. That is what a planet the size of Jupiter does when it passes in front of its star. A team working on such single dips listed it as a planet candidate in 2024, but nobody knew when it would come back. We looked through public light from HATPI, a set of small cameras in Chile that watches the whole southern sky, and found a second dip with the same depth and shape in June 2023. We still don't know how long the year of this object is: 17 answers are possible, from 36 days to almost three years. We don't know either whether it is a giant planet or a brown dwarf. A telescope on the ground could rule out many of the 17 answers in one night, on 12 April 2027.
+In July 2020 the TESS space telescope saw the star TIC 61024636 lose 1.4 percent of its light for about five hours. That is what a planet the size of Jupiter does when it passes in front of its star. A team working on such single dips listed it as a planet candidate in 2024. We looked through public light from HATPI, a set of small cameras in Chile that watches the whole southern sky, and found a second dip with the same depth and shape in June 2023. Between those two, in July 2021, another team watched the star with a large telescope of ESO while the object passed in front of it, and their measurements are public. The three dates together leave seven possible lengths for its year, from 50 to 350 days. All seven predict the next passage on the same night, 12 April 2027. The object is probably a giant planet. A brown dwarf, which is heavier, is not ruled out yet.
 
 ## Introduction
 A planet with a long year often crosses its star only once while TESS is looking. Without a second dip nobody can say when to look again. HATPI photographs the southern sky all night from Las Campanas in Chile, so it can catch such a second dip.
@@ -269,32 +278,52 @@ We took 76 stars with one listed dip; 69 of them have usable HATPI light. The ex
 
 **Periods.** The time between the dips, 1051.447 days, must be a whole number of orbits. For 1 to 60 orbits we tested whether a dip should have shown up in TESS sectors 13, 27 and 104. Two separate programs, one using NASA's plain summed light, give the same 17 periods.
 
+**Velocities (added 2 January 2027).** ESPRESSO took 44 spectra of this star in the night of 8 to 9 July 2021 for ESO programme 107.22SB.001; the velocities are public at DACE. We fitted them together with the TESS dip: a dark disc that crosses a rotating star, plus a steady drift of the star's speed. Of the 17 periods we kept those that also put a crossing at that time.
+
 ## Results
 | | TESS, 23 July 2020 | HATPI, 10 June 2023 |
 |---|---|---|
-| Middle (BJD_TDB) | 2459054.313 | 2460105.760 (68%: .742 to .767) |
+| Middle (BJD_TDB), first fit | 2459054.313 | 2460105.760 (68%: .742 to .767) |
 | Depth | 15.2 to 15.7 mmag (1.4%) | 13.8 ± 2.0 mmag |
-| Length | 5.3 to 5.5 h | same shape assumed |
+| Length, first fit | 5.3 to 5.5 h | same shape assumed |
 | Strength | seen directly | 9.5 sigma (TFA), 6.8 sigma (EPD) |
 
 **How special is that night?** Over its faintest four hours the star was 14.3 mmag fainter than usual on 10 June 2023. On the 25 other nights with enough light it never got more than 3.6 mmag fainter or brighter. All three brightness apertures show the dip, and so does the light without any one of the eight cameras. Twenty other stars observed in the same hours did not change (-0.1 mmag on average).
 
-**Possible periods (days):** 36.257, 50.069, 52.572, 58.414, 61.850, 70.096, 80.881, 87.621, 105.145, 116.827, 150.207, 175.241, 210.289, 262.862, 350.482, 525.723 and 1051.447. The five shortest are the most likely by geometry alone, because a planet on a small orbit is more likely to cross its star.
+**The crossing of July 2021.** With a body crossing the star the fit has a chi-squared of 41.6 for the 44 velocities. A steady drift alone gives 880, and the best smooth curve without a body 74. The middle of the crossing is BJD 2459404.8003 ± 0.0016, and it lasted 5.10 hours (5.05 to 5.18). The same shape puts the TESS dip at 2459054.3093 ± 0.0008. Together they predict a dip at 2460105.782 ± 0.005, and the HATPI dip, fitted again with this shape, lies at 2460105.7815 (3 sigma: .719 to .792).
 
-**Mass.** Gaia DR4 lists 28 speeds of the star, which agree with a constant speed. For circular orbits of 36 to 117 days that leaves less than about 17 to 34 Jupiter masses. An ordinary star as companion (80 Jupiter masses or more) is excluded for periods up to 350 days.
+**Possible periods (days):** 50.070, 58.415, 70.098, 87.623, 116.830, 175.245 and 350.491. The ten others that fitted the two dips would put the object at least a third of an orbit away in July 2021. Periods of 58.415 and 116.830 days are unlikely: both predict a dip on 4 October 2023, when HATPI saw none during 1.5 hours inside it. We don't exclude them, because that is too little light for our limit.
 
-**When to look.** On 12 April 2027 at 04:32 UT (uncertain by two hours either way) seven of the periods predict a dip: 50.069, 58.414, 70.096, 87.621, 116.827, 175.241 and 350.482 days. The star is then high up in southern Africa before dawn and rising in Chile. For 36.257 days, dips come on 19 March at 00:25 UT and on 24 April 2027 at 06:35 UT. All dates of 2027 are in `next_dips_2027.csv`.
+**Mass.** Around the crossing the speed of the star changed by -121 ± 4 m/s per day. If this object causes all of that, its mass follows for every period. The crossing was faster than on a circular orbit, so the orbit must be elongated. The mass is largest at the lowest possible eccentricity and smaller for more elongated orbits:
+
+| Period (days) | Lowest eccentricity | Largest mass (95% range), Jupiters | Mass at eccentricity 0.8 |
+|---|---|---|---|
+| 50.0701 | 0.35 | 7.3 (5.0 to 11.4) | 3.0 |
+| 58.4152 (unlikely) | 0.39 | 7.8 (5.3 to 12.3) | 3.3 |
+| 70.0982 | 0.44 | 8.4 (5.6 to 13.5) | 3.8 |
+| 87.6227 | 0.50 | 9.1 (6.0 to 14.9) | 4.4 |
+| 116.8303 (unlikely) | 0.57 | 9.9 (6.4 to 16.7) | 5.3 |
+| 175.2455 | 0.65 | 11.0 (7.0 to 19.1) | 6.9 |
+| 350.4909 | 0.77 | 12.6 (7.8 to 22.8) | 11.1 |
+
+The 28 speeds in Gaia DR4 fit all seven orbits.
+
+**When to look.** All seven periods predict the middle of a dip on 12 April 2027 at 05:50 UT, uncertain by 10 minutes either way. It runs from about 03:17 to 08:23 UT. From Chile the star is low at the start, 33 degrees up in the middle and 61 degrees up at the end, all in the dark. Southern Africa sees only the start, just before dawn. So that night confirms the dip but doesn't tell the seven periods apart. Other nights do: `next_dips_2027.csv` lists every predicted dip of 2027.
 
 ## Discussion
 This is a candidate, not a confirmed planet.
 
-- **One night.** HATPI started 1.5 hours before the middle of the dip, so the beginning was not seen; the bottom and the end were. If this dip were not real, the list of periods would be worthless and the TESS dip would stand alone, as before.
+- **One night of light.** HATPI started 1.5 hours before the middle of the dip, so the beginning was not seen; the bottom and the end were. The list of periods no longer rests on this dip: the TESS dip and the crossing of July 2021 give the same seven by themselves.
 - **The time was searched for.** One earlier dip predicts no date. Only the depth, the length and the shape were known beforehand. The same search in the light turned upside down gave false finds in 2 of the 69 stars, one very noisy and one a known close pair of stars.
-- **Two objects?** The two dips could in principle come from two different bodies.
-- **Planet or brown dwarf?** Both are about this wide, and the limits on the mass allow both.
-- **A hidden pair of stars.** Gaia's speeds only show that this star hardly moves. A faint pair of eclipsing stars very close to it is not excluded. Sharp images from Gemini South of 27 May 2023 are on ExoFOP, and no companion is listed there; we did not analyse them.
+- **Two objects?** The time from the 2021 crossing to the HATPI dip is twice the time from the TESS dip to the crossing, to within about a minute (3 sigma: from 90 minutes early to 15 minutes late). Two different bodies are therefore unlikely.
+- **Planet or brown dwarf?** For all seven periods the best value of the largest mass is below 13 Jupiter masses, the usual border. The 95% ranges reach up to 23, mainly for the long periods, so a light brown dwarf is possible. Starspots or another body could add to the drift in speed; we did not allow for that.
+- **A hidden pair of stars.** The velocities changed the way they do when a dark body crosses this star itself, so a faint pair of eclipsing stars beside it is now unlikely. Sharp images from Gemini South of 27 May 2023 are on ExoFOP, and no companion is listed there; we did not analyse them.
+- **No light after the crossing.** The last spectrum was taken at about the end of the crossing. The drift therefore rests mostly on the 2.6 hours before it; those 15 velocities alone give -112 ± 10 m/s per day.
 - **Another signal.** Cao (2026, Zenodo 23537375) lists a different, much shallower signal of this star at 8.988 days in TESS sector 104. We could not confirm it.
 
 Similar searches for repeated single transits, both in TESS light only: McBee (2026, RNAAS 10, 347) and Juette (2026, Zenodo 25631878).
 
-**Acknowledgement.** This paper makes use of data produced by the HATPI project, located in Chile at Las Campanas Observatory of the Carnegie Institution for Science and operated by the Department of Astrophysical Sciences at Princeton University. External funding for HATPI has been provided by the Gordon and Betty Moore Foundation, the David and Lucile Packard Foundation, the Mount Cuba Astronomical Foundation, and the Agencia Nacional de Investigación y Desarrollo (ANID) of Chile through QUIMAL, Millennium and Fondecyt grants.
+**Acknowledgement.** This paper makes use of data produced by the HATPI project, located in Chile at Las Campanas Observatory of the Carnegie Institution for Science and operated by the Department of Astrophysical Sciences at Princeton University. External funding for HATPI has been provided by the Gordon and Betty Moore Foundation, the David and Lucile Packard Foundation, the Mount Cuba Astronomical Foundation, and the Agencia Nacional de Investigación y Desarrollo (ANID) of Chile through QUIMAL, Millennium and Fondecyt grants. Based on observations collected at the European Southern Observatory under ESO programme 107.22SB.001. This page makes use of the Data & Analysis Center for Exoplanets (DACE) of the University of Geneva.
+
+## Corrections
+**2 January 2027.** Added the crossing of 9 July 2021 in the public ESPRESSO velocities of ESO programme 107.22SB.001. The possible periods went from 17 to 7. The size went from 12.8 to 11.9 Earth radii and the length from 5.3 to 5.1 hours, because the transit shape is now fitted properly. The middle of the HATPI dip went from 2460105.760 to 2460105.782, and the next dip from 04:32 to 05:50 UT on 12 April 2027. The mass limit for circular orbits was replaced by the table above.
