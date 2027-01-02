@@ -1,10 +1,10 @@
 # Landi survey: image evidence for each candidate
 
-One card for each of the 208 candidates listed on https://skydex.org/decam-archive-32-tnos-landi, grouped by the observing campaign of its earliest images.
+One card for each of the 212 candidates listed on https://skydex.org/decam-archive-32-tnos-landi, grouped by the observing campaign of its earliest images.
 
 | Campaign | Objects | With an orbit |
 |---|---|---|
-| [Sextans, March 2014](evidence/2014-march.md) | 13 | 1 |
+| [Sextans, March 2014](evidence/2014-march.md) | 17 | 1 |
 | [Virgo and Libra, spring 2014](evidence/2014-spring.md) | 15 | 9 |
 | [Aquarius, August 2014](evidence/2014-august.md) | 2 | 0 |
 | [Sextans, February and March 2015](evidence/2015-sextans.md) | 5 | 1 |

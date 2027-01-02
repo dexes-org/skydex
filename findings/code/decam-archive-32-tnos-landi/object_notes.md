@@ -795,3 +795,30 @@ An independent review by a second AI model (Codex) accepted SLLTNG80 as a candid
 - **Other signals.** I measured the 36 best signals of this field in the same way. SLLTNG80 and SLLTNG81 are the only two that pass. The other 34 are seen on one night at most, or change strongly in brightness between nights.
 
 An independent review by a second AI model (Codex) accepted SLLTNG81 as a candidate without an orbit. It asked for the two new measurements given above before sending it to the MPC.
+
+## Added on 2 January 2027, thirty-seventh update
+
+**SLLTNG94 to SLLTNG97, four fainter candidates in Sextans.** They come from the same public DECam images as SLLTNG54 to SLLTNG59 (programme 2014A-0313, field at right ascension 152.3, declination -2.4). I searched these images again with a deeper method. It recovers 167 of 202 artificial objects between magnitude 23.6 and 25.5. It also finds again SLLTNG54 to SLLTNG58, 2026 EY139 and five objects of Cerati. It does not find SLLTNG59, and I do not know why yet. Measured directly along its own motion, SLLTNG59 is visible on all three nights, at 19.8 times the noise against 2.8 for the best of 48 places nearby.
+
+Signal to noise in each half night (UTC dates, g and r images together):
+
+| Half night | Exposures | SLLTNG94 | SLLTNG95 | SLLTNG96 | SLLTNG97 |
+|---|---|---|---|---|---|
+| 8 March, first half | 19 | 6.6 | 5.0 | 5.3 | 5.1 |
+| 8 March, second half | 18 | 8.4 | 7.4 | 6.7 | 6.2 |
+| 9 March, first half | 5 | 3.3 | 2.3 (not used) | 2.3 (not used) | 4.1 |
+| 9 March, second half | 5 | 5.9 | 4.3 | 5.0 | 4.5 |
+| 10 March, first half | 11 | 6.7 | 5.3 | 3.2 | 4.2 |
+| 10 March, second half | 11 | 6.9 | 5.4 | 3.5 | 2.7 (not used) |
+| All the images | 69 | 15.5 | 12.2 | 10.2 | 10.1 |
+| Highest of 48 places nearby | 69 | 6.6 | 3.1 | 3.4 | 6.3 |
+| Magnitude | | 25.5 | 25.9 | 26.0 | 26.0 |
+
+- **Motion.** I compared the positions of each half night with real orbits. The chi-square is 5.7 for 6 degrees of freedom (SLLTNG94), and 7.6, 8.1 and 7.8 for 4 (SLLTNG95, SLLTNG96, SLLTNG97). The known object 2026 EY139, treated in the same way, gives 3.6 for 6. Two days of motion are a limited test.
+- **Distance.** Not measured. SLLTNG97 moves slowly and may be distant, but three nights cannot tell how far it is.
+- **Already known?** I found no match in the observations published by the MPC for the same nights, in the isolated tracklets, in the MPC objects with uncertain orbits, in the lists of Huang et al., Cerati and Giorgi, or in the tables on Skydex. Two objects of Cerati used as a test were recognised within 0.1 arcsec.
+- **False detections.** I have not measured how many signals of this strength could be false in this search. Seven more signals of the same field are held back because they are weaker or do not follow one motion well enough.
+
+An independent review by a second AI model (Codex) accepted these four as candidates without an orbit. The next step is to find them on a fourth night.
+
+The names SLLTNG82 to SLLTNG93 are used for objects seen on two nights only. They are not listed on this page.

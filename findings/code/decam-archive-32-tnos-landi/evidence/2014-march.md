@@ -1,6 +1,6 @@
 # Sextans, March 2014
 
-13 objects, 1 with an orbit. [All campaigns](../evidence.md)
+17 objects, 1 with an orbit. [All campaigns](../evidence.md)
 
 ## With an orbit
 
@@ -20,4 +20,8 @@
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG64.webp" width="400" alt="SLLTNG64">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG65.webp" width="400" alt="SLLTNG65">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG66.webp" width="400" alt="SLLTNG66">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG94.webp" width="400" alt="SLLTNG94">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG95.webp" width="400" alt="SLLTNG95">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG96.webp" width="400" alt="SLLTNG96">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG97.webp" width="400" alt="SLLTNG97">
 
