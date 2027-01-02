@@ -1,0 +1,29 @@
+# version=2022
+# observatory
+! mpcCode T14
+# submitter
+! name J. Cody
+# observers
+! name J. Nagasako
+! name J. Silva
+# measurers
+! name J. Cody
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+! fRatio 4.2
+! pixelScale 0.187
+# software
+! astrometry SDO Hunter deepstack
+! objectDetection SDO Hunter deepstack (shift and stack over several nights)
+# comment
+! line Astrometric calibration Gaia DR3; photometric calibration Gaia DR3 (transformed to Pan-STARRS r).
+! line Archival CFHT MegaCam images (CADC).
+permID|provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|rmsTime|logSNR|astCat|mag|rmsMag|band|photCat|rmsFit|nStars|seeing|exp|notes|remarks
+||S21032P|CCD|T14|2025-05-24T07:48:26.016Z|209.743758|-11.420375|0.05|0.05|0.5|1.25|Gaia3|24.175|0.066|Pr|Gaia3|0.01|90|0.7|1200|K|4 exposures shifted along the motion and stacked
+||S21032P|CCD|T14|2025-05-24T08:18:51.364Z|209.743423|-11.420257|0.05|0.05|0.5|1.29|Gaia3|24.095|0.059|Pr|Gaia3|0.01|89|0.7|1201|K|4 exposures shifted along the motion and stacked
+||S21032P|CCD|T14|2025-05-26T07:42:59.973Z|209.712325|-11.409323|0.06|0.05|0.5|1.06|Gaia3|24.232|0.098|Pr|Gaia3|0.01|89|0.7|600|K|2 exposures shifted along the motion and stacked
+||S21032P|CCD|T14|2025-05-26T08:11:14.521Z|209.712009|-11.409207|0.05|0.05|0.5|1.18|Gaia3|24.102|0.075|Pr|Gaia3|0.01|91|0.7|900|K|3 exposures shifted along the motion and stacked
+||S21032P|CCD|T14|2025-06-18T06:34:53.073Z|209.423549|-11.309264|0.09|0.10|0.5|0.89|Gaia3|||||0.02|105|0.9|750|K|5 exposures shifted along the motion and stacked
+||S21032P|CCD|T14|2025-06-18T06:56:06.300Z|209.423470|-11.309273|0.09|0.10|0.5|0.96|Gaia3|||||0.03|105|1.0|1051|K|7 exposures shifted along the motion and stacked
