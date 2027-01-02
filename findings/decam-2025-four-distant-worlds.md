@@ -126,3 +126,4 @@ Most older positions of TNO-CAND-22 come from single exposures, and 2017 rests o
 
 ## Corrections
 - 2026-12-26: TNO-CAND-22's observation arc is now 11.0 years (before: 37 days, a 47-50 au). TNO-CAND-21's ranges now come from a direct scan.
+- 2027-01-02: Frank Liao found TNO-CAND-22 independently in DECam images of February 2020, listed it as [DSO0137](https://skydex.org/dso0137-kuiper-belt-tno-50-au-2020) and sent those positions to the Minor Planet Center on 30 December 2026. Liao's joint fit also gives 47.63 au. Our own measurements have not been sent.

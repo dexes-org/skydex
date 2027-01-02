@@ -141,3 +141,6 @@ Only J2000 and J0843 met every selection criterion. J1323 has a companion 0.14 a
 J1648 retained an 11% excess at 4.6 µm after correction for its 3–4% optical rise. J2000 brightened by 1–5% in visible light while the other three stayed steady. We expect 0.05 chance alignments within 0.3 arcseconds and 0.6 within one arcsecond across the search.
 
 J1922 emitted six times its expected photospheric flux at 12 µm in 2010 but remained undetected at 22 µm. A spectrum around 10 µm could test for silicate dust in J1922, while sharper infrared images could locate the other excesses.
+
+## Corrections
+- 2027-01-02: Made explicit: J1323, J1648 and J1922 each miss at least one of the selection criteria, and we kept them after seeing their data because the infrared signal is clear.
