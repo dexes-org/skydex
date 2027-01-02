@@ -74,6 +74,31 @@ The spin period fitted to Gaia and Pan-STARRS is 11.4131 h with the right distan
 - The simulations assume random (Gaussian) noise. They do not test calibration errors or the choice of model.
 - Every event time rests on one orbit solution.
 
+## Size of MK2
+
+Added on 2 January 2027; not part of the plan. `python3 size.py` rebuilds every number here except those marked *. It tries diameters from 0 to 450 km in steps of 4 km, all equally likely beforehand, on 400 orbits
+drawn from the fit that times the events. `mk2_paths.csv` holds where MK2 and its shadow lie on the nine nights when either can touch Makemake. Makemake's normal brightness is
+fitted together with each diameter. Errors in the time and path of the events are therefore included.
+
+| | Median (km) | 68% | 95% |
+|---|---:|---|---|
+| All nights | 184 | 160–208 | 132–228 |
+| Three new events alone | 176 | 116–232 | 32–296 |
+| Leaving out any one event | 180 to 188 | | |
+| Without 30 April 2013, the night that does not fit | 176 | 152–196 | 128–216 |
+| Makemake's radius 700 or 730 km, not 715* | 180, 188 | 156–204, 160–208 | 128–224, 136–232 |
+| Edge darkening, cosine to the power 0.2 | 180 | 156–204 | 128–224 |
+| Edge darkening, cosine to the power 0.4 | 172 | 152–196 | 124–224 |
+| Edge darkening, cosine to the power 1 (matt white ball, the extreme) | 160 | 140–184 | 116–216 |
+| MK2 alone, no shadow | 252 | 220–284 | 184–312 |
+| Shadow alone, no MK2 | 252 | 220–284 | 180–316 |
+
+- The size follows only if the dips are mutual events. It is not further evidence for them.
+- The dip of 0.85 in the main test is measured against an average over diameters of 175 to 250 km, so a dip below 1 and a diameter near the low end say the same thing.
+- We know of no measured edge darkening for Makemake near zero phase, so the page gives the value for an even disk and names the extreme.
+- Albedo 0.03 to 0.05 for 208 to 160 km, from a difference of 7.8 mag (Parker et al. 2016) and 0.82 for Makemake. Density 1.1 to 2.4 g/cm³ for the same range, from 5.2 × 10¹⁸ kg
+  (skydex.org/makemake-moon-mass, which warns that this mass may be too high). The errors of the brightness difference and of the mass are not included.
+
 ## Controls
 
 - MK2 behind Makemake, two nights: a dip of 0.31 ± 0.30 of the predicted depth for an event in front, 1.0σ.

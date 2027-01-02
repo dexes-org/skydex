@@ -48,7 +48,7 @@ summary_rows:
     dim: "158 nightly averages on 126 dates: 64 Gaia, 62 Palomar, 29 Pan-STARRS, 3 CFHT"
   - label: "Brightness and size"
     value: "R ≈ 17.0 · H_V = −0.25 (MPC)"
-    dim: "Makemake about 1,430 km across; MK2 estimated at 175 km for an albedo of 0.04 (Parker et al. 2016)"
+    dim: "Makemake about 1,430 km across; MK2 about 184 km (68% range 160–208 km) if the dips are mutual events, against 175 km for an assumed albedo of 0.04 (Parker et al. 2016)"
   - label: "Dip during events"
     value: "0.84 ± 0.18 of the predicted depth"
     dim: "4.6σ with all six events, 2.3σ with the three not seen when the fit was set up"
@@ -78,12 +78,16 @@ viewer_data:
            [-0.16, 1.3], [2.895, -0.2], [3.899, 0.57], [-1.505, 0.81], [-1.431, 0.01], [-0.432, 0.6], [-1.311, -1.13], [-1.237, -1.55],
            [-3.515, 0.48], [0.432, 1.57], [-3.69, -0.39], [-3.615, -0.22]]
 reproduce:
-  command: python3 findings/code/makemake-mk2-mutual-events/check.py
+  command: python3 findings/code/makemake-mk2-mutual-events/check.py && python3 findings/code/makemake-mk2-mutual-events/size.py
   files:
     - path: findings/code/makemake-mk2-mutual-events/makemake_brightness.csv
       label: The numbers in the chart
     - path: findings/code/makemake-mk2-mutual-events/check.py
       label: "Recalculates the results from the tables"
+    - path: findings/code/makemake-mk2-mutual-events/size.py
+      label: "Diameter of MK2 from the depth of the dips"
+    - path: findings/code/makemake-mk2-mutual-events/mk2_paths.csv
+      label: "Predicted paths of MK2 and its shadow across Makemake, for 400 orbits"
     - path: findings/code/makemake-mk2-mutual-events/nights.csv
       label: "158 nightly averages and predicted dips, with corrected distances"
     - path: findings/code/makemake-mk2-mutual-events/nights_as_tested.csv
@@ -121,7 +125,7 @@ reported_to: "not yet"
 ---
 
 ## Plain-language summary
-MK2 is a small, dark body that circles the dwarf planet Makemake every 18 days. When it passes in front (a "mutual event"), MK2 and its shadow should hide a few per cent of Makemake's light. Old images from three telescopes show Makemake about that much too faint on six such nights.
+MK2 is a small, dark body that circles the dwarf planet Makemake every 18 days. When it passes in front (a "mutual event"), MK2 and its shadow should hide a few per cent of Makemake's light. Old images from three telescopes show Makemake about that much too faint on six such nights. If MK2 is the cause, it is roughly 180 km across.
 
 ## Introduction
 [Parker et al. (2016)](https://doi.org/10.3847/2041-8205/825/1/L9) saw MK2's orbit nearly edge-on and noted that mutual events could be near. From the [orbit by Wentao Li](https://skydex.org/makemake-mk2-orbit) we find that they happened from about 2010 to 2016, so only old images can show them.
@@ -130,6 +134,8 @@ MK2 is a small, dark body that circles the dwarf planet Makemake every 18 days. 
 We averaged Makemake's brightness for each night and telescope: 158 values from Palomar, Pan-STARRS, CFHT and Gaia. One fit accounts for its distance, its phase angle, its 11.41-hour rotation and the differences between telescopes. The same fit measures the dip as a fraction of the predicted one: 1 means as deep as predicted, 0 means no dip.
 
 We set up this fit, including how to correct the brightness and estimate the errors, while looking at data with three events. Its result for those three could therefore be biased. Then, before looking at any more data, we wrote down what would count as success: a dip of at least 4σ in all events together and at least 2σ in the new ones alone, and no comparable dip when MK2 is behind Makemake or placed wrongly on its orbit. Only then did we measure 58 more Palomar frames, which hold three more events. We call these the new events.
+
+After the test we also estimated MK2's diameter, which was not planned. We tried every diameter from 0 to 450 km on 400 orbits that fit the Hubble positions, counting the light hidden by both MK2 and its shadow.
 
 ## Results
 The dip is 0.84 ± 0.18 of the predicted depth (4.6σ), and 2.3σ for the new events alone. Both are above the limits we had set. Later we found wrong distances for 19 Gaia points of 2019, none near an event. With these corrected, the dip is 0.85 ± 0.18 (4.6σ), or 0.96 ± 0.39 (2.5σ) for the new events. The table and chart use the corrected values.
@@ -148,9 +154,16 @@ We made three checks:
 - **MK2 placed wrongly on its orbit, 49 ways:** no dip is stronger than 2.5σ.
 - **Other orbital periods (not planned beforehand):** the dip is strongest at 18.0425 days, close to the 18.0432 days from Hubble. With the older period of 18.023 ± 0.017 days ([Bamberger 2025](https://arxiv.org/abs/2509.05880)), the six nights fall 1.6 to 2.9 days before an event.
 
+**Size of MK2.** If the dips are mutual events, MK2 is 184 km across, with a 68% range of 160–208 km and a 95% range of 132–228 km. Leaving out any one event gives 180 to 188 km. This needs no assumed albedo. With MK2 7.8 mag fainter than Makemake ([Parker et al. 2016](https://doi.org/10.3847/2041-8205/825/1/L9)), its albedo is then 0.03 to 0.05. With the [mass by Haden Wasserbaech](https://skydex.org/makemake-moon-mass), which may be too high, its density is 1.1 to 2.4 g/cm³.
+
 ## Discussion
 The new events are the fairest test, and they are weak. In 1,000 simulations without MK2, chance alone did as well 11 times. The new events drop below 2σ without 16 March 2011 or 14 May 2014. They drop to 1.6σ if rotation and phase angle are fitted separately for Palomar. They are also not fully independent, because the same fit uses the older nights. Two earlier tests, of the March 2013 and June 2014 events alone, were inconclusive.
+
+The size is an estimate and no extra evidence for the events. The new events alone allow 32 to 296 km (95%). MK2 and its shadow cannot be told apart in these data: if only one of them had dimmed Makemake, MK2 would have to be about 250 km across. We also took Makemake's disk as evenly bright. If it is darker towards the edge, MK2 is smaller, down to 160 km in the extreme case of a matt white ball.
 
 One night does not fit. On 30 April 2013 Makemake was observed 3.4 hours before the middle of an event, when MK2 should have barely begun to cover it. The orbit predicts a dip of only 2.5 mmag then, but Makemake was 35 ± 13 mmag too faint. We also left out a Gaia measurement of 10 May 2015 that is 12% too faint, more than MK2 can explain. The images of all six events show nothing else on Makemake.
 
 The next events begin about 2174. The best test is therefore any unpublished image taken during one of the other 107 likely events listed in `predicted_events.csv`.
+
+## Corrections
+- 2027-01-02: Added an estimate of MK2's diameter from the depth of the dips, with `size.py` and `mk2_paths.csv`. No earlier number has changed.
