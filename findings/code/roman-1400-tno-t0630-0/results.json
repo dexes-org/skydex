@@ -1,0 +1,111 @@
+{
+ "id": "T0630-0",
+ "batch": 0,
+ "snr": 16.25,
+ "rebuild_snr": 16.27,
+ "leave_one_visit_out_snr": [
+  14.77,
+  13.84,
+  15.77,
+  15.69,
+  14.82,
+  14.19
+ ],
+ "distance_au": {
+  "value": 58.5,
+  "ci95": [
+   45.1,
+   66.7
+  ],
+  "refit_floor_au": 25,
+  "frozen_search_floor_au": 60,
+  "ci95_without_bound_orbit_condition": [
+   45.1,
+   79.2
+  ]
+ },
+ "f146_ab": {
+  "total_3arcsec": 26.39,
+  "box_11x11": 26.54
+ },
+ "review2": {
+  "frames": 9,
+  "used": 8,
+  "bands": {
+   "f087": 1,
+   "f146": 1,
+   "f129": 3,
+   "f106": 3
+  },
+  "snr": 16.25,
+  "null20_mean": -0.22,
+  "null20_sd": 1.01,
+  "null20_max": 1.51,
+  "z20": 16.3,
+  "null600_max": 4.1,
+  "null600_sd": 1.25,
+  "null600_above": 0,
+  "ab_f146_equiv": 26.32,
+  "ab_err": 0.07,
+  "f087": {
+   "snr": 7.04,
+   "ab": 26.2
+  },
+  "f106": {
+   "snr": 9.12,
+   "ab": 26.38
+  },
+  "f129": {
+   "snr": 7.92,
+   "ab": 26.53
+  },
+  "f146": {
+   "snr": 8.59,
+   "ab": 26.39
+  },
+  "odd": {
+   "snr": 10.23,
+   "ab": 26.34,
+   "null20_max": 2.51
+  },
+  "even": {
+   "snr": 12.63,
+   "ab": 26.31,
+   "null20_max": 1.71
+  },
+  "first": {
+   "snr": 12.47,
+   "ab": 26.36,
+   "null20_max": 1.39
+  },
+  "second": {
+   "snr": 10.44,
+   "ab": 26.27,
+   "null20_max": 2.14
+  },
+  "median_masked_frac": 0.002,
+  "frames_with_static_template": 6,
+  "best_snr": 16.31,
+  "centroid": {
+   "n_visits": 6,
+   "rms_arcsec": 0.043,
+   "median_arcsec": 0.045,
+   "rms_pix": 0.4
+  },
+  "centroid_null": {
+   "median_visits_above3": 1.0,
+   "median_rms": 0.298
+  },
+  "motion_arcsec_across_frames": 62.0
+ },
+ "reversed_time_tracks": "0 of 640 tiles",
+ "cross_match": {
+  "date": "2027-01-02",
+  "mpcorb_min_arcsec": 63.6,
+  "distant_min_arcsec": 3366.4,
+  "itf_min_arcsec": 976.3,
+  "skydex_same_date_min_arcsec": 291.0,
+  "skydex_head": "38b00391335965b3d38c6b4f2aa259ad9475e60a",
+  "matches": 0
+ }
+}
