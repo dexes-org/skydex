@@ -1,7 +1,7 @@
 Copyright (c) 2026 Mars Projects LLC. CC BY 4.0, please credit Eric Magvas.
 
 What every column means: 12 candidate moons of Jupiter
-Files of https://skydex.org/jupiter-twelve-moons-longer-paths, state of January 1, 2027.
+Files of https://skydex.org/jupiter-twelve-moons-longer-paths, state of January 2, 2027.
 
 General
   Lines that begin with # or ! are remarks; the first line after them holds the column names.
@@ -137,8 +137,8 @@ Col  Format  Units   Label              Explanation
                                         place calculated from the other seasons and of the measured position, each in
                                         both coordinates
   4  F3      arcsec  distance_arcsec    Distance found: the position against the orbit from the other seasons
-  5  F3      arcsec  as_expected        The same as expected_arcsec (a line in the chart)
-  6  F3      arcsec  twice_as_far       Twice expected_arcsec (a line in the chart)
+  5  F3      arcsec  as_expected        The same as expected_arcsec
+  6  F3      arcsec  twice_as_far       Twice expected_arcsec
 ----------------------------------------------------------------------------------------------------------------
 Note: A season is a set of nights without a gap of more than 120 days.
 ================================================================================================================
@@ -199,7 +199,7 @@ ephemeris_2027.csv: where to look, every five days from January 5 to May 30, 202
   5-6  F2      arcsec  error_long_arcsec, error_short_arcsec  Long and short half axis of the error ellipse, 1 sigma
     7  I       deg     error_angle_deg                        Direction of the long axis, from north through east
   8-9  F3      "/min   motion_east, motion_north              Motion on the sky, east (times cos dec) and north
-   10  F1      mag     mag_r                                  Brightness in r to expect, good to a few tenths
+   10  F1      mag     mag_r                                  Brightness in r to expect, good to a few tenths; on average, the objects are 0.3 fainter (orbits.csv, note 2)
    11  I       arcmin  from_jupiter_arcmin                    Distance from Jupiter on the sky
 ----------------------------------------------------------------------------------------------------------------
 ================================================================================================================
@@ -227,7 +227,7 @@ horizons_distances.csv: my 166 positions against the paths that Horizons calcula
     3  A24     ---     time_utc                   Time of the position, UTC
   4-5  F2      arcsec  east_arcsec, north_arcsec  Position minus path, east and north
 ----------------------------------------------------------------------------------------------------------------
-Note: Horizons takes Jupiter as a point, without its flattening and its moons. That costs up to 0.5 arcsec at the times of my positions; the rest of
+Note: Horizons takes Jupiter as a point, without its flattening and its moons. That costs up to 0.6 arcsec at the times of my positions; the rest of
     a distance is my measuring error.
 ================================================================================================================
 left_out_seasons.csv: one season left out and searched for, 60 rows
@@ -280,10 +280,11 @@ unused_nights.csv: light at the calculated place, 151 cases of an object on a ni
     8  I       d       days_to_orbit_night    Days to the nearest night that the orbit of this object uses; over 120: another season
     9  A3      ---     helped_to_find         yes: I had first seen the object in images of this night, so its light here proves nothing
 ----------------------------------------------------------------------------------------------------------------
-Note: Here the place comes from my positions and the sightings in tracklets.csv together. To add up the
+Note: Here the place comes from my positions and the sightings in tracklets.csv together; for EMv60 and
+    EMv61, it comes from my positions alone. To add up the
     nights of an object: sum of found x expected, divided by the root of the sum of expected x expected.
 ================================================================================================================
-nights_left_out.csv: nights on which I measured an object and did not use it, 95 rows
+nights_left_out.csv: nights on which I tried to measure positions and used none, 95 rows
 ----------------------------------------------------------------------------------------------------------------
  Col   Format  Units   Label                             Explanation
 ----------------------------------------------------------------------------------------------------------------

@@ -23,7 +23,7 @@ images:
   - src: "findings/assets/jupiter-twelve-moons-longer-paths/emv11-nine-nights.webp"
     label: "EMv11 where its orbit puts it, on nine nights from 2001 to 2022; 12 arcsec per window"
   - src: "findings/assets/jupiter-twelve-moons-longer-paths/emv11-beside.webp"
-    label: "Control: the same nine nights, 18 arcsec beside EMv11. Nothing in the middle"
+    label: "Control: the same nine nights, 18 arcsec beside EMv11; 12 arcsec per window. Nothing in the middle"
   - src: "findings/assets/jupiter-twelve-moons-longer-paths/twelve-moons.webp"
     label: "All twelve, 8 by 11 arcsec per window, one night each: EMv37, 38, 39, 40 (top), EMv41, 15, 47, 60 (middle), EMv61, 67, 64, 11 (bottom)"
   - src: "findings/assets/jupiter-twelve-moons-longer-paths/emv60.webp"
@@ -35,7 +35,7 @@ images:
   - src: "findings/assets/jupiter-twelve-moons-longer-paths/emv64.webp"
     label: "EMv64: 2005-03-11, Subaru Telescope, Suprime-Cam, 24 arcsec wide"
   crosshair: false
-  scale_label: North up, east left
+  scale_label: "North up, east left; width in each caption"
 coords:
   ra_deg: 134.9672818
   dec_deg: 18.8655217
@@ -151,7 +151,7 @@ reproduce:
   - path: "findings/code/jupiter-twelve-moons-longer-paths/published.csv"
     label: "The 96 positions of others, compared with the orbits"
   - path: "findings/code/jupiter-twelve-moons-longer-paths/left_out_seasons.csv"
-    label: "Every season left out once and searched for: what was found, and how rare such light is"
+    label: "One season left out and searched for (59 of the 60 could be tested): what was found, and how rare such light is"
   - path: "findings/code/jupiter-twelve-moons-longer-paths/season_paths.py"
     label: "Calculates the searched paths of that test again, and how many tests a random path would pass"
   - path: "findings/code/jupiter-twelve-moons-longer-paths/tracklets.csv"
@@ -163,7 +163,7 @@ reproduce:
   - path: "findings/code/jupiter-twelve-moons-longer-paths/unused_light.py"
     label: "How much light the objects show on those nights, and how much my choice of nights explains"
   - path: "findings/code/jupiter-twelve-moons-longer-paths/nights_left_out.csv"
-    label: "The 95 nights that I measured and did not use, with the reasons"
+    label: "The 95 nights on which I tried to measure positions and used none, with the reasons"
   - path: "findings/code/jupiter-twelve-moons-longer-paths/known_objects.csv"
     label: "15 known asteroids measured the same way, compared with JPL"
   - path: "findings/code/jupiter-twelve-moons-longer-paths/images.csv"
@@ -194,14 +194,14 @@ reproduce:
     label: How to cite
   - path: "findings/code/jupiter-twelve-moons-longer-paths/acknowledgments.txt"
     label: "Acknowledgments that the archives ask for"
-  data_inputs: "Needs Python 3.9 or later with numpy, scipy, astropy and jplephem, and JPL's planet file de440s.bsp (33 MB, https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
+  data_inputs: "Needs Python 3.9 or later with numpy, scipy, astropy and jplephem, and JPL's planet file de440s.bsp in the same folder as the programs (33 MB, https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
-  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03BC10, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94, 11AD91 and 11BD92 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
+  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 03BC10, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94, 11AD91 and 11BD92 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135. The programs of the nights that I measured and that none of these orbits uses are named in acknowledgments.txt"
   measured_by: Eric Magvas
   found_by: "EMv47 and EMv60 were published first in 2020, by Edward Ashton, Matthew Beaudoin and Brett Gladman. All twelve were published in December 2026 by Sam Deen, Maia K, K Ly and Aditya Singh (JMRD, JMRDS, S02B and S03B names), Anton Sibilev (JUL0005) and Paul Friend (jw8120c, first reported by observers at Cerro Tololo in 2018; Owen Colegrove then found it in images of 2003 and 2009, and the six positions lie within 0.3 arcsec of my orbit). Found independently by Eric Magvas. For five of the twelve, his first orbit over several years also needed isolated sightings by others from the Minor Planet Center's public file. The 17 sightings on the paths come from observers at Cerro Tololo (code 807), Las Campanas (269 and 304) and Maunakea (568, T09, T14 and T15); by their program codes, 11 of them seem to come from Scott Sheppard's surveys; by their labels, JMRD201 (EMv41) and JMRDS10 (EMv61) are by Sam Deen's team"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
-  release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
+  release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2023 (positions: 2001 to 2022)"
   usage_rules: "Public archive data. Only positions, image names and small processed pictures are included. The lines that the archives ask for are in acknowledgments.txt"
 known_check:
   date: "2026-12-31"
@@ -248,7 +248,7 @@ Sam Deen, Maia K, K Ly, Aditya Singh, Anton Sibilev and Paul Friend published th
 A moon that was seen in only one year is soon lost again. In the table, the JMRD, JMRDS, S02B and S03B names are those of the [Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt) (Deen, K, Ly and Singh), [JUL0005](https://skydex.org/moonsearch-iii-jupiter-2003-2026) is Sibilev's and [jw8120c](https://skydex.org/jupiter-irregular-moon-candidate-2003-2018) Friend's. These two came with orbits over 19 and 15 years; the one of JUL0005 is longer than mine.
 
 ## Methods
-I searched images from the Blanco and Canada-France-Hawaii telescopes as for my [41 candidates](https://skydex.org/jupiter-forty-one-moon-candidates), and then also measured images from the Subaru Telescope: two positions per night against Gaia stars, within about 0.9 arcsec of an orbit through all sightings, those by others included. The final orbits use only my positions. The groups are families of moons on similar orbits, assigned by average orbits as in [Brozović and Jacobson 2017](https://doi.org/10.3847/1538-3881/aa5e4d); in the chart, the twelve lie among the known ones.
+I searched images from the Blanco and Canada-France-Hawaii telescopes as for my [41 candidates](https://skydex.org/jupiter-forty-one-moon-candidates), and then also measured images from the Subaru Telescope: two positions per night against Gaia stars, within about 0.9 arcsec of an orbit through all sightings, those by others included. The final orbits use only my positions. The groups are families of moons on similar orbits ([Brozović and Jacobson 2017](https://doi.org/10.3847/1538-3881/aa5e4d)). I assigned them by average orbits, with limits of my own (`mean_orbits.py`); Pasiphae means every backward moon outside the Carme and Ananke groups. In the chart, the twelve lie among the known ones.
 
 ## Results
 **Nearly all published positions lie on my orbits,** which don't use them. Of the 96 published in December 2026, 91 are within 1 arcsec. The other five, from February 12, 2003 (two of JMRD231, three of JMRD243), are 11 to 16 arcsec away and probably show something else; the rest of both candidates fits. The seven published in 2020 (EMv47 and EMv60) lie 0.8 to 1.2 arcsec away.
@@ -294,3 +294,4 @@ The weak points:
 - December 31, 2026: added a weak point that was missing. Without their nights of 2018, other orbits would also fit the remaining positions of EMv40 and EMv41. No number and no conclusion changes.
 - December 31, 2026: both positions of EMv60 on September 1, 2019 are less certain than first stated, because stars are close. No other number and no conclusion changes.
 - January 1, 2027: `acknowledgments.txt` left out the camera CFH12K, which took the images of December 2001, and now names it. In each of the three position files, two comment lines were longer than the 100 characters that the ADES format allows. They now break at another place. No position, no number and no conclusion changes.
+- January 2, 2027: the credits named only the observing programs behind the positions. Four more, whose images I measured on nights that none of these twelve orbits uses, are named now in `acknowledgments.txt`: 07AL03, o02337, 2019A-0305 and 2019A-0915. Those of 2019A-0915 (PI: J. Peña) had also helped me to find EMv61. The links in `horizons.csv` now give degrees, and the README says how far Horizons' places lie from `ephemeris_2027.csv`. The page also says now that the limits of the groups are my own. The README had said of all twelve that the places on the unused nights come from my positions and the sightings by others together; for EMv60 and EMv61, they come from my positions alone. Skydex no longer draws a white scale line over the pictures; it had no number, and the pictures have different scales. No position and no orbit has changed.

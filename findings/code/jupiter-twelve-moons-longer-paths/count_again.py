@@ -229,7 +229,7 @@ more = [
     ("All twelve together show %.0f%% of the light that their brightness would give, %s, %s and %s the least: %.0f%%, %.0f%% and %.0f%%" % (100 * sum(sigma[n] * expected[n] for n in sigma) / sum(x * x for x in expected.values()), *dim, *(100 * sigma[n] / expected[n] for n in dim)), "unused_nights.csv"),
     ("On one of these nights, EMv15 should have shown at 3 times the noise or more and stayed below 1 (March 12, 2003)" if [(r["object"], r["night_utc"]) for r in unused if float(r["signal_expected"]) >= 3 and float(r["signal_found"]) < 1] == [("EMv15", "2003-03-12")] else "?", "unused_nights.csv"),
     ("%d good positions of %d asteroids (r = %s," % (len(good_ones), len({r["asteroid"] for r in good_ones}), span([float(r["mag_r"]) for r in good_ones if r["mag_r"]], "%.1f")), "known_objects.csv"),
-    ("the %d nights that I measured and did not use" % len(left_out), "nights_left_out.csv"),
+    ("the %d nights on which I tried to measure positions and used none, with the reasons; %d of them could not be measured" % (len(left_out), sum(not (r["signal_1"] + r["signal_2"] + r["signal_at_place"]).strip() for r in left_out)), "nights_left_out.csv"),
 ]
 theirs = lambda n: [r for r in published if r["object"] == n]
 columns = [("names", lambda n: None), ("their years", lambda n: None), ("my years", lambda n: "%s to %s (%s)" % tuple(by_name[n][k] for k in ("first_year", "last_year", "nights"))),

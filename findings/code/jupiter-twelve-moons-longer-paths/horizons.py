@@ -6,8 +6,8 @@ Horizons takes for a small body, and builds the links. Connects to nothing itsel
     python horizons.py EMv61 [de440s.bsp]        one object: a link for each telescope, with the times of my positions,
                                                  and my positions to compare with
 
-Horizons takes Jupiter as a point, without its flattening and its moons. That costs up to 0.3 arcsec after
-2009, up to 0.7 before, and more for objects close to Jupiter.
+Horizons takes Jupiter as a point, without its flattening and its moons. At the times of my positions, that costs
+up to 0.3 arcsec from 2009 to 2022 and up to 0.6 before; from January 5 to May 30, 2027, it costs up to 0.6 arcsec.
 """
 import csv
 import os
@@ -58,7 +58,7 @@ if __name__ == "__main__":
         name, epoch = r["object"], r["epoch_jd_tdb"]
         sun = around_the_sun(np.array([float(r[k]) for k in ("x", "y", "z", "vx", "vy", "vz")]), float(epoch), planets)
         rows.append([name, epoch, *sun.values(), link(name, epoch, sun, CENTER="'500@399'", START_TIME="'2027-01-05'", STOP_TIME="'2027-05-30'",
-                                                      STEP_SIZE="'5 d'", QUANTITIES="'1,3'", ANG_FORMAT="HMS")])
+                                                      STEP_SIZE="'5 d'", QUANTITIES="'1,3'", ANG_FORMAT="DEG")])
         if name == one:
             mine = read_positions()[name]
             for code in sorted({q["stn"] for q in mine}):
