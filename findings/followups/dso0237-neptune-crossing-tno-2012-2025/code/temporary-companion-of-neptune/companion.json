@@ -1,0 +1,170 @@
+{
+ "main": {
+  "direction": "future",
+  "orbits": 41,
+  "companion_until_kyr_best": 17.9,
+  "companion_until_kyr_percentiles_10_50_90": [
+   18.1,
+   27.2,
+   100.0
+  ],
+  "n_companion_at_kyr": {
+   "5": 41,
+   "10": 41,
+   "20": 32,
+   "50": 12,
+   "99": 9
+  },
+  "first_leaves_90deg_of_neptune_kyr": 0.0,
+  "angle_today": 117.2,
+  "a_range_first_10kyr_best": [
+   29.52,
+   30.62
+  ],
+  "share_within_60deg_of_neptune_first_10kyr": 0.44,
+  "angle_range_first_5kyr_best": [
+   20.0,
+   182.4
+  ]
+ },
+ "main1": {
+  "direction": "past",
+  "orbits": 41,
+  "companion_until_kyr_best": 100.0,
+  "companion_until_kyr_percentiles_10_50_90": [
+   18.7,
+   27.4,
+   100.0
+  ],
+  "n_companion_at_kyr": {
+   "5": 41,
+   "10": 40,
+   "20": 35,
+   "50": 12,
+   "99": 10
+  },
+  "first_leaves_90deg_of_neptune_kyr": 0.0,
+  "angle_today": 117.2,
+  "a_range_first_10kyr_best": [
+   29.53,
+   30.64
+  ],
+  "share_within_60deg_of_neptune_first_10kyr": 0.18,
+  "angle_range_first_5kyr_best": [
+   117.2,
+   338.9
+  ]
+ },
+ "rw10": {
+  "direction": "future",
+  "orbits": 1,
+  "companion_until_kyr_best": 55.0,
+  "companion_until_kyr_percentiles_10_50_90": [
+   55.0,
+   55.0,
+   55.0
+  ],
+  "n_companion_at_kyr": {
+   "5": 1,
+   "10": 1,
+   "20": 1,
+   "50": 1,
+   "99": 0
+  },
+  "first_leaves_90deg_of_neptune_kyr": 14.8,
+  "angle_today": 9.6,
+  "a_range_first_10kyr_best": [
+   29.87,
+   30.31
+  ],
+  "share_within_60deg_of_neptune_first_10kyr": 1.0,
+  "angle_range_first_5kyr_best": [
+   0.3,
+   359.8
+  ]
+ },
+ "rw101": {
+  "direction": "past",
+  "orbits": 1,
+  "companion_until_kyr_best": 100.0,
+  "companion_until_kyr_percentiles_10_50_90": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "n_companion_at_kyr": {
+   "5": 1,
+   "10": 1,
+   "20": 1,
+   "50": 1,
+   "99": 1
+  },
+  "first_leaves_90deg_of_neptune_kyr": 22.4,
+  "angle_today": 9.6,
+  "a_range_first_10kyr_best": [
+   29.84,
+   30.28
+  ],
+  "share_within_60deg_of_neptune_first_10kyr": 1.0,
+  "angle_range_first_5kyr_best": [
+   0.5,
+   359.2
+  ]
+ },
+ "half": {
+  "direction": "future",
+  "orbits": 1,
+  "companion_until_kyr_best": 22.9,
+  "companion_until_kyr_percentiles_10_50_90": [
+   22.9,
+   22.9,
+   22.9
+  ],
+  "n_companion_at_kyr": {
+   "5": 1,
+   "10": 1,
+   "20": 1,
+   "50": 0,
+   "99": 0
+  },
+  "first_leaves_90deg_of_neptune_kyr": 0.0,
+  "angle_today": 117.2,
+  "a_range_first_10kyr_best": [
+   29.52,
+   30.62
+  ],
+  "share_within_60deg_of_neptune_first_10kyr": 0.44,
+  "angle_range_first_5kyr_best": [
+   20.0,
+   182.4
+  ]
+ },
+ "half1": {
+  "direction": "past",
+  "orbits": 1,
+  "companion_until_kyr_best": 100.0,
+  "companion_until_kyr_percentiles_10_50_90": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "n_companion_at_kyr": {
+   "5": 1,
+   "10": 1,
+   "20": 1,
+   "50": 1,
+   "99": 1
+  },
+  "first_leaves_90deg_of_neptune_kyr": 0.0,
+  "angle_today": 117.2,
+  "a_range_first_10kyr_best": [
+   29.53,
+   30.64
+  ],
+  "share_within_60deg_of_neptune_first_10kyr": 0.18,
+  "angle_range_first_5kyr_best": [
+   117.2,
+   338.8
+  ]
+ }
+}
