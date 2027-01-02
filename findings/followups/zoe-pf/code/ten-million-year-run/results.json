@@ -1,0 +1,301 @@
+{
+ "object": "zoe-pf",
+ "fit": {
+  "positions": 21,
+  "nights": 16,
+  "chi2": 30.3,
+  "dof": 36,
+  "rms_arcsec": 0.092,
+  "elements_barycentric": {
+   "a": [
+    63.729589,
+    0.003482
+   ],
+   "e": [
+    0.428024,
+    2.5e-05
+   ],
+   "i": [
+    30.363952,
+    4.5e-05
+   ],
+   "node": [
+    187.019759,
+    0.000215
+   ],
+   "peri": [
+    264.395099,
+    0.00507
+   ],
+   "M": [
+    353.274889,
+    0.002118
+   ],
+   "q": [
+    36.45178,
+    0.000484
+   ],
+   "Q": [
+    91.007397,
+    0.006578
+   ]
+  },
+  "epoch_jd": 2458399.82
+ },
+ "leave_one_night_out": [
+  {
+   "mjd": 57383.19708,
+   "miss_E": 0.291,
+   "miss_N": 0.082,
+   "pred_err": 0.421,
+   "chi2": 0.95
+  },
+  {
+   "mjd": 57383.24511,
+   "miss_E": 0.277,
+   "miss_N": 0.298,
+   "pred_err": 0.422,
+   "chi2": 4.35
+  },
+  {
+   "mjd": 58394.36588,
+   "miss_E": -0.12,
+   "miss_N": -0.053,
+   "pred_err": 0.039,
+   "chi2": 0.9
+  },
+  {
+   "mjd": 58396.28714,
+   "miss_E": 0.102,
+   "miss_N": 0.112,
+   "pred_err": 0.042,
+   "chi2": 2.51
+  },
+  {
+   "mjd": 58396.28792,
+   "miss_E": 0.009,
+   "miss_N": -0.046,
+   "pred_err": 0.042,
+   "chi2": 0.22
+  },
+  {
+   "mjd": 58397.3827,
+   "miss_E": 0.062,
+   "miss_N": 0.027,
+   "pred_err": 0.039,
+   "chi2": 0.3
+  },
+  {
+   "mjd": 58398.31047,
+   "miss_E": 0.002,
+   "miss_N": -0.201,
+   "pred_err": 0.044,
+   "chi2": 3.95
+  },
+  {
+   "mjd": 58398.31424,
+   "miss_E": 0.089,
+   "miss_N": -0.005,
+   "pred_err": 0.044,
+   "chi2": 0.74
+  },
+  {
+   "mjd": 58398.32089,
+   "miss_E": -0.108,
+   "miss_N": -0.143,
+   "pred_err": 0.044,
+   "chi2": 3.43
+  },
+  {
+   "mjd": 58406.29681,
+   "miss_E": 0.07,
+   "miss_N": -0.011,
+   "pred_err": 0.038,
+   "chi2": 0.32
+  },
+  {
+   "mjd": 58408.29959,
+   "miss_E": -0.34,
+   "miss_N": 0.035,
+   "pred_err": 0.038,
+   "chi2": 9.44
+  },
+  {
+   "mjd": 58423.3335,
+   "miss_E": 0.016,
+   "miss_N": 0.009,
+   "pred_err": 0.037,
+   "chi2": 0.04
+  },
+  {
+   "mjd": 58765.31976,
+   "miss_E": 0.158,
+   "miss_N": -0.045,
+   "pred_err": 0.04,
+   "chi2": 1.93
+  },
+  {
+   "mjd": 58765.37221,
+   "miss_E": 0.049,
+   "miss_N": 0.009,
+   "pred_err": 0.04,
+   "chi2": 0.28
+  },
+  {
+   "mjd": 58824.24223,
+   "miss_E": 0.035,
+   "miss_N": -0.056,
+   "pred_err": 0.042,
+   "chi2": 0.36
+  },
+  {
+   "mjd": 58908.03686,
+   "miss_E": -0.043,
+   "miss_N": -0.069,
+   "pred_err": 0.125,
+   "chi2": 0.79
+  },
+  {
+   "mjd": 59148.28777,
+   "miss_E": 0.054,
+   "miss_N": 0.037,
+   "pred_err": 0.045,
+   "chi2": 0.37
+  },
+  {
+   "mjd": 59179.20605,
+   "miss_E": -0.031,
+   "miss_N": 0.112,
+   "pred_err": 0.042,
+   "chi2": 1.38
+  },
+  {
+   "mjd": 59599.14938,
+   "miss_E": -0.087,
+   "miss_N": 0.187,
+   "pred_err": 0.066,
+   "chi2": 2.46
+  },
+  {
+   "mjd": 59939.22402,
+   "miss_E": 0.104,
+   "miss_N": -0.039,
+   "pred_err": 0.091,
+   "chi2": 0.58
+  },
+  {
+   "mjd": 59943.21313,
+   "miss_E": -0.064,
+   "miss_N": 0.005,
+   "pred_err": 0.114,
+   "chi2": 0.26
+  }
+ ],
+ "first_two_thirds_predict_rest": [
+  {
+   "mjd": 59148.28777,
+   "miss_E": -0.143,
+   "miss_N": 0.135,
+   "pred_err": 0.169,
+   "chi2": 1.74
+  },
+  {
+   "mjd": 59179.20605,
+   "miss_E": -0.195,
+   "miss_N": 0.221,
+   "pred_err": 0.155,
+   "chi2": 4.49
+  },
+  {
+   "mjd": 59599.14938,
+   "miss_E": -0.348,
+   "miss_N": 0.342,
+   "pred_err": 0.252,
+   "chi2": 5.85
+  },
+  {
+   "mjd": 59939.22402,
+   "miss_E": -0.443,
+   "miss_N": 0.203,
+   "pred_err": 0.446,
+   "chi2": 1.8
+  },
+  {
+   "mjd": 59943.21313,
+   "miss_E": -0.542,
+   "miss_N": 0.235,
+   "pred_err": 0.442,
+   "chi2": 3.12
+  }
+ ],
+ "planted_shift_arcsec_to_min_and_median_chi2": {
+  "1.0": [
+   39.8,
+   116.4
+  ],
+  "3.0": [
+   92.9,
+   771.1
+  ]
+ },
+ "forward_10Myr": {
+  "main": {
+   "orbits": 41,
+   "a_range_best": [
+    63.59,
+    63.81
+   ],
+   "a_change_median": 0.181,
+   "a_change_max": 0.28,
+   "n_a_change_below_1p5": 41,
+   "n_unbound": 0,
+   "q_min": 36.33,
+   "q_max": 37.71,
+   "start_a": [
+    63.72,
+    63.74
+   ]
+  },
+  "half_step": {
+   "orbits": 1,
+   "a_range_best": [
+    63.58,
+    63.87
+   ],
+   "a_change_median": 0.29,
+   "a_change_max": 0.29,
+   "n_a_change_below_1p5": 1,
+   "n_unbound": 0,
+   "q_min": 36.38,
+   "q_max": 37.64,
+   "start_a": [
+    63.73,
+    63.73
+   ]
+  }
+ },
+ "resonances_tested_fraction_of_time_locked": {
+  "3:1": 0.0
+ },
+ "mpc_distant_list": {
+  "objects": 10792,
+  "within_1_arcmin_on_both_dates": 0,
+  "nearest": [
+   {
+    "name": "(471210) 2010 VW11",
+    "arcmin_first": 374.6,
+    "arcmin_last": 380.0
+   },
+   {
+    "name": "(386723) 2009 YE7",
+    "arcmin_first": 151.0,
+    "arcmin_last": 465.0
+   },
+   {
+    "name": "2006 SL371",
+    "arcmin_first": 361.4,
+    "arcmin_last": 498.1
+   }
+  ]
+ }
+}
