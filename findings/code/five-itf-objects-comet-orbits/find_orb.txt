@@ -59,33 +59,33 @@ q 2.96215667 +/- 1.97e-5    Q 21.3266044 +/- 0.00496
 # Sigmas avail: 1
 
 Orbital elements:  8T0CAEA
-   Perihelion 2009 Apr 8.06997 +/- 0.00512 TT =  1:40:45 (JD 2454929.56997)
+   Perihelion 2009 Apr 8.06313 +/- 0.00251 TT =  1:30:54 (JD 2454929.56313)
 Epoch 2010 Apr 25.0 TT = JDT 2455311.5                           Find_Orb
-M   7.70153388 +/- 0.0027           (J2000)
-n   0.02016477 +/- 7.23e-6          Peri.    0.58743 +/- 0.0008
-a  13.3682255 +/- 0.00319           Node    61.83124 +/- 0.00023
-e   0.7964226 +/- 4.79e-5           Incl.   21.85277 +/- 0.00009
-P  48.87769                H 15.00  G  0.15   U  4.8
-q 2.72146810 +/- 1.37e-5    Q 24.0149830 +/- 0.00637
-25 of 28 observations 2008 Oct. 9-2010 Apr. 25; mean residual 0".80
+M   7.69407608 +/- 0.0022           (J2000)
+n   0.02014488 +/- 5.79e-6          Peri.    0.58611 +/- 0.00047
+a  13.3770223 +/- 0.00256           Node    61.83153 +/- 0.00016
+e   0.7965550 +/- 3.83e-5           Incl.   21.85282 +/- 0.00008
+P  48.92594                H 14.85  G  0.15   U  4.6
+q 2.72148756 +/- 1.04e-5    Q 24.0325570 +/- 0.00512
+30 of 34 observations 2008 Oct. 9-2010 Apr. 25; mean residual 0".79
 # State vector (heliocentric equatorial J2000):
-#   -3.149282946320  +1.637780919056  +2.433403072189 AU
-#   -9.746952866846  -4.371568673267  +1.125317860957 mAU/day
-# MOIDs: Me  2.411847 Ve  2.000018 Ea  1.734190 Ma  1.211506
-# MOIDs: Ju  1.763456 Sa  2.410328 Ur  2.360823 Ne  6.355252
+#   -3.149438622309  +1.637934338020  +2.433575139179 AU
+#   -9.747437908881  -4.371010172935  +1.125926268129 mAU/day
+# MOIDs: Me  2.411867 Ve  2.000037 Ea  1.734210 Ma  1.211527
+# MOIDs: Ju  1.763436 Sa  2.410872 Ur  2.364240 Ne  6.337825
 # 2 oppositions
-# Elements written:  2 Jan 2027 14:00:46 (JD 2461408.083873)
-# Full range of obs: 2008 Oct. 9-2010 Apr. 25 (28 observations)
+# Elements written:  2 Jan 2027 14:57:07 (JD 2461408.122998)
+# Full range of obs: 2008 Oct. 9-2010 Apr. 25 (34 observations)
 # Find_Orb ver: 2026 Nov 18
 # Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
-# Tisserand relative to Jupiter: 2.18856
-# Tisserand relative to Neptune: 2.99779
-# Diameter 4119.0 meters (assuming 10% albedo)
-# Score: 0.967270
-#  $Name=8T0CAEA  $Ty=2009  $Tm=04  $Td=08.069972  $MA=7.70153
-#  $ecc=0.7964226  $Eqnx=2000.
-#  $a=13.3682256  $Peri=0.58744  $Node=61.83125  $Incl=21.85278
-#  $EpJD=2455311.500  $q=2.721468  $T=2454929.569972  $H=15.0
+# Tisserand relative to Jupiter: 2.18838
+# Tisserand relative to Neptune: 2.99634
+# Diameter 4410.0 meters (assuming 10% albedo)
+# Score: 0.962373
+#  $Name=8T0CAEA  $Ty=2009  $Tm=04  $Td=08.063134  $MA=7.69408
+#  $ecc=0.7965551  $Eqnx=2000.
+#  $a=13.3770223  $Peri=0.58612  $Node=61.83153  $Incl=21.85282
+#  $EpJD=2455311.500  $q=2.721488  $T=2454929.563135  $H=14.8
 # Sigmas avail: 1
 
 Orbital elements:  NB5008
