@@ -12,7 +12,7 @@ if n in ("annwn", "dso1025"):
     p, q = (5, 4) if n == "annwn" else (3, 2); ph, pm = ang("main", p, q), ang("moved", p, q); s = slice(None, None, 25); j = 3 if n == "annwn" else 4; da = "0.3" if n == "annwn" else "0.4"; nm = dict(annwn="Annwn", dso1025="DSO1025")[n]
     if n == "dso1025":
         fig = plt.figure(figsize=(7.2, 4.6), layout="constrained"); up, lo = fig.subfigures(2, 1, height_ratios=[1, 1.15]); M = np.load(A.maps); ax = up.subplots(1, 5); h = M["h"]; t = np.linspace(0, 2*np.pi, 200); e = 3*np.linalg.cholesky(M["C"] + np.eye(2)/36)@np.array([np.cos(t), np.sin(t)])
-        for c, (k, l, obj) in enumerate((("i1", "10 Sep, i", 1), ("i1_later", "Same sky, 11 Sep", 0), ("r2", "11 Sep, r", 1), ("i2", "11 Sep, i", 1), ("i2_earlier", "Same sky, 10 Sep", 0))):
+        for c, (k, l, obj) in enumerate((("i1", "9 Sep, i", 1), ("i1_later", "Same sky, 10 Sep", 0), ("r2", "10 Sep, r", 1), ("i2", "10 Sep, i", 1), ("i2_earlier", "Same sky, 9 Sep", 0))):
             im = ax[c].imshow(M[k], origin="lower", extent=(h[0], h[-1], h[0], h[-1]), cmap="gray_r", vmin=-2, vmax=7); ax[c].plot(*e, color=O, lw=1); ax[c].set(xlim=(6, -4), ylim=(-5, 5), xticks=[], yticks=[]); ax[c].set_title(("a  " if c == 0 else "") + l, fontsize=8); [ax[c].spines[v].set_visible(True) for v in ("top", "right")]
             if c == 0: ax[c].plot([5.3, 3.3], [-4.2, -4.2], color="k", lw=1.5); ax[c].text(4.3, -3.9, "2 arcsec", ha="center", fontsize=7)
         up.colorbar(im, ax=ax, shrink=.75, pad=.01, label="Signal to noise"); ax = lo.subplots(1, 2); k0 = "b", "c"
@@ -25,7 +25,7 @@ if n in ("annwn", "dso1025"):
     s2 = slice(None, None, 40); table([[round(float(t_), 3), round(float(u), 1), round(float(v), 1)] for t_, u, v in zip(T[s2], ph[s2, 0], pm[s2, j])], ["million_years", "object_deg", "moved_deg"])
 elif n == "zoe-pf":
     fig, ax = plt.subplots(1, 2, figsize=(7.2, 2.7), layout="constrained"); held(ax[0], "a  Each night predicted from the others"); s = slice(None, None, 50); m = a("main"); qq = m*(1 - z["main_E"][..., 1].astype(float)); ax[1].fill_between(T[s], m[s].min(1), m[s].max(1), color=B, alpha=.35, lw=0); ax[1].plot(T[s], m[s, 0], lw=.5, color=B); ax[1].set(xlim=(0, 10), ylim=(62.2, 65.2), xlabel="Million years from now", ylabel="Semi-major axis (au)", title="b  The orbit's size in all 41 orbits")
-    ax[1].axhspan(m[0, 0] - .75, m[0, 0] + .75, color=G, alpha=.18, lw=0); ax[1].text(.2, m[0, 0] + .82, "Grey: the 1.5 au range that would count as scattering", fontsize=7.5, color="#555"); s2 = slice(None, None, 40); table([[round(float(t_), 3), round(float(u), 4), round(float(v), 4)] for t_, u, v in zip(T[s2], m[s2, 0], qq[s2, 0])], ["million_years", "a_au", "q_au"])
+    ax[1].axhspan(m[0, 0] - .75, m[0, 0] + .75, color=G, alpha=.18, lw=0); ax[1].text(.2, m[0, 0] + .82, "A scattering object would leave this 1.5 au band", fontsize=7.5, color="#555"); s2 = slice(None, None, 40); table([[round(float(t_), 3), round(float(u), 4), round(float(v), 4)] for t_, u, v in zip(T[s2], m[s2, 0], qq[s2, 0])], ["million_years", "a_au", "q_au"])
 else:
     fig, ax = plt.subplots(1, 2, figsize=(7.2, 3), layout="constrained"); held(ax[0], "a  Each night predicted from the others"); rows = []
     for k, l, c, mk in (("without Feb 2020 and 2022", "Without February 2020 and 2022", O, "s"), ("without 2022", "Without 2022", G, "^"), ("main", "All nights", B, "o")):
