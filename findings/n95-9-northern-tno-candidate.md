@@ -10,7 +10,7 @@ moving: true
 discoverer: "Emmett Bicker (@emmett-bicker)"
 discovered_date: "2027-01-02"
 viewer: figure
-images: {figure: "findings/assets/n95-9-northern-tno-candidate/cfht_3x3_blink.png", figure_caption: "CFHT MegaCam archival blink figure from the Zenodo release. The object remains a candidate."}
+images: {cutout: "findings/assets/n95-9-northern-tno-candidate/cfht_3x3_blink.png", cutout_label: "CFHT MegaCam archival 3x3 blink matrix", crosshair: false, figure: "findings/assets/n95-9-northern-tno-candidate/slide_3_orbit.png", figure_caption: "Top-down schematic of the fitted orbit. This object remains an unconfirmed candidate."}
 coords: {ra_deg: 157.4901, dec_deg: 41.2747, epoch_mjd: 61407}
 identifiers: ["n95_9 (internal pipeline ID)"]
 reproduce: {data_inputs: "https://doi.org/10.5281/zenodo.25905558"}
