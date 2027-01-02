@@ -46,6 +46,9 @@ summary_rows:
   - label: known check
     value: "no match in the lists we could read"
     dim: "2026-12-30 · some teams' lists have no public positions"
+  - label: status at the MPC
+    value: "marked as near-duplicate"
+    dim: "The Minor Planet Center's public status page marks our positions of this object as near-duplicates, so someone may have reported it before us. We don't know who."
   - label: reported
     value: "sent to the MPC, 2026-12-30, held until the MPC verifies the submitter of archival data"
     dim: "submission 2026-12-30T17:30:48.049_0000CTK1"
@@ -347,7 +350,11 @@ Positions as reported to the MPC (UTC). Errors are 1 sigma in arcsec. Sr and Si 
 Our own AI estimate: checked to depth 6 of 10, strength of the evidence 9 of 10. We found no earlier report in the lists named above, but several teams hold objects without public positions.
 
 ## Open questions
+- The Minor Planet Center's public status page marks our positions of this object as near-duplicates, so someone may have reported it before us. We don't know who.
 - The MPC has not yet designated the object. It holds reports of archival data until the submitter is verified.
 - The images are from 2006 to 2007. A later sighting would make the orbit much better.
+
+## Corrections
+- 2027-01-02: Added the first open question above and the same note in the table. The page's other contents are unchanged.
 
 Based on observations obtained with MegaPrime/MegaCam, a joint project of CFHT and CEA/DAPNIA, at the Canada-France-Hawaii Telescope (CFHT), which is operated by the National Research Council (NRC) of Canada, the Institut National des Sciences de l'Univers of the Centre National de la Recherche Scientifique (CNRS) of France, and the University of Hawaii. This work uses data products of the Canadian Astronomy Data Centre as part of the CFHT Legacy Survey.
