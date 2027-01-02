@@ -1,0 +1,19 @@
+mjd_mid_bjd_tdb,phase,lines,strength_vs_mean_pct_of_continuum,error
+59337.45772,0.7923,helium lines,-0.73,0.61
+59337.46907,0.8435,helium lines,-2.77,0.65
+59336.46191,0.2958,helium lines,2.82,0.58
+59336.47325,0.347,helium lines,2.65,0.69
+59366.44142,0.6654,helium lines,1.42,0.62
+59366.45277,0.7167,helium lines,1.32,0.71
+59387.36237,0.132,helium lines,-2.61,0.61
+59387.37373,0.1833,helium lines,-1.57,0.59
+59387.38507,0.2345,helium lines,-0.02,0.6
+59337.45772,0.7923,hydrogen lines,0.48,0.83
+59337.46907,0.8435,hydrogen lines,1.36,0.82
+59336.46191,0.2958,hydrogen lines,0.44,0.73
+59336.47325,0.347,hydrogen lines,-2.12,0.89
+59366.44142,0.6654,hydrogen lines,-2.02,0.79
+59366.45277,0.7167,hydrogen lines,-1.63,0.89
+59387.36237,0.132,hydrogen lines,1.8,0.74
+59387.37373,0.1833,hydrogen lines,0.31,0.74
+59387.38507,0.2345,hydrogen lines,0.35,0.74
