@@ -1,8 +1,8 @@
 ---
 id: eso-schmidt-plate-log-dates
-name: "ESO Schmidt plate log, 1972 to 1991"
+name: "7,390 ESO Schmidt plates"
 batch_count: 7390
-short_description: "7,390 start times in ESO's Schmidt plate log are a day early. A corrected list, 6,804 of them for the first time"
+short_description: "ESO's Schmidt telescope log dates most of its photos a day too early. Here are corrected times for 7,390 of them"
 claim: "In the Wide-Field Plate Database, nearly all photographs of ESO's 1-m Schmidt telescope listed between 0h and 12h UT (7,437 of 7,706 dated rows) began one star day, 23 h 56 min, later than listed, give or take 4 min."
 claim_type: correction
 kind: correction
@@ -171,3 +171,7 @@ By their listed hours, the 24 plates of 31 January, from eleven years, point 2 h
 In 10 of the 14 misses with the Minor Planet Center, the positions belong to another plate of the same field. Twelve of the 14 comet misses are Halley plates of 1986, aimed where the comet was a day earlier. On [plate 6494](https://github.com/dexes-org/skydex/blob/main/findings/assets/eso-schmidt-plate-log-dates/plate-6494.webp) from that run, five asteroid trails score above their controls for the next day (three are visible by eye) and none for the listed day. These two checks, USNO-B, the minutes and 31 January were added after the first results.
 
 Most rows rest on the rule alone. The 31 January plates stay open: no asteroid brighter than V 18.5 was in the three fields with a scan. ESO's paper logbook, which I have not seen, would settle them. An AI agent (Claude) wrote and ran the code under my direction.
+
+## Corrections
+
+- 2027-01-02: title and name reworded to read more clearly. No number changed.
