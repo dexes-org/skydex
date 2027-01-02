@@ -1,0 +1,7 @@
+what,date_mjd,band,mag,note
+SDSS image (PSF magnitude),52258,g,17.80,35 days before the 2002 spectrum
+2002 spectrum summed over g,52293,g,17.92,box filter 4100 to 5450 A
+Pan-STARRS mean (PSF magnitude),56282,g,17.69,mean epoch; scatter 0.18 mag
+ZTF image,60608.5,g,18.04,two nights before the 2024 spectrum
+ZTF image,60610.5,g,18.09,same night as the 2024 spectrum; ZTF quality flag set
+2024 spectrum summed over g,60610,g,18.15,box filter 4100 to 5450 A
