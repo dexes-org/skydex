@@ -1,7 +1,7 @@
 ---
 id: cfht-d1tnob
 name: D1TNOB
-short_description: "Distant object candidate beyond Neptune, about 85-148 km, seen by two telescopes in four observing seasons of archival images"
+short_description: "Distant object candidate beyond Neptune, about 85-148 km, seen by two telescopes in four seasons of archival images"
 subtitle: "TNO candidate · a = 62.7 AU · e = 0.20 · i = 22.9 deg · CFHT MegaCam 2004-2008, VLT VIMOS 2005"
 claim: "Trans-Neptunian object candidate (D1TNOB), by its orbit a detached object with a far perihelion, found by an AI-run shift-and-stack search of public CFHT MegaCam images (T14) and measured on 24 nights from August 2004 to January 2008, one of them with the VLT (309). One orbit fits all 32 positions: a = 62.7 AU, e = 0.20, i = 22.9 deg, perihelion 50.35 +/- 0.1 AU (barycentric), H_V ~ 8.0 (roughly 85-148 km for albedo 0.15 to 0.05)."
 claim_type: candidate
