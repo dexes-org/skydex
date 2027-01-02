@@ -1,11 +1,11 @@
 ---
 parent: gdr4-mdwarf-astrometric-bd-candidates
 id: three-orbits-check
-title: "All three wobbles recovered from raw Gaia data; the 953-day companion may be a second star"
+title: "All three wobbles recovered from raw Gaia data; the 953-day companion looks more like a twin star"
 kind: follow-up
 author: "Kristof (@Kr1tya3), AI-assisted"
 date: "2027-01-02"
-summary: "An independent reduction recovers all three orbits. Nothing as strong appears at under 400 days in 653 distant stars with clean images. The 953-day star is brighter than 93% of its peers, so a twin star is a serious alternative to a brown dwarf."
+summary: "An independent reduction recovers all three orbits. Nothing as strong appears at under 400 days in 653 distant stars with clean images. The 953-day star is too bright for its type and its Gaia spectra fit a twin better than one star."
 evidence:
   - label: Periods, own reduction
     value: "123.9, 154.4 and 984 days (parent: 124.0, 153.3, 952.8)"
@@ -17,6 +17,8 @@ evidence:
     value: "19 to 37 Jupiter masses for eccentricity 0 to 0.8, which fit almost equally well"
   - label: 953-day star, brightness
     value: "0.56 mag above the median of 886 stars of the same colour and metallicity"
+  - label: 953-day star, 23 Gaia spectra
+    value: "A twin on the sky orbit fits better than one star by 9.5 to 13.2 in chi-square; equal broadening at every date gives 9.7"
 reproduce:
   command: "python3 findings/followups/gdr4-mdwarf-astrometric-bd-candidates/code/three-orbits-check/audit.py"
   files:
@@ -30,7 +32,15 @@ reproduce:
       label: The same search on 941 distant stars beside them and 326 Magellanic Cloud stars
     - path: findings/followups/gdr4-mdwarf-astrometric-bd-candidates/code/three-orbits-check/same_colour_metallicity.csv
       label: SDSS-V stars with the colour and metallicity of the 953-day star
-  data_inputs: "Gaia DR4 EpochAstrometryGoldenSample and GaiaSource; SDSS DR20 slam_boss_star"
+    - path: findings/followups/gdr4-mdwarf-astrometric-bd-candidates/code/three-orbits-check/twin_lines.py
+      label: Tests the 953-day star's spectra for a twin (needs numpy)
+    - path: findings/followups/gdr4-mdwarf-astrometric-bd-candidates/code/three-orbits-check/spectra_953.csv
+      label: Its 23 Gaia DR4 spectra and a single-star template
+    - path: findings/followups/gdr4-mdwarf-astrometric-bd-candidates/code/three-orbits-check/predicted_line_split.csv
+      label: Line separation in km/s that an equal twin would show at each date
+    - path: findings/followups/gdr4-mdwarf-astrometric-bd-candidates/code/three-orbits-check/twin_line_comparison.csv
+      label: The same test on 24 similar stars, as observed and with a twin added
+  data_inputs: "Gaia DR4 EpochAstrometryGoldenSample and GaiaSource; Gaia DR4 EPOCH_SPECTRUM_RVS, EPOCH_PARAMETERS_RVS_SINGLE and MEAN_SPECTRUM_RVS; SDSS DR20 slam_boss_star"
 viewer_data:
   plot:
     made_from: {"file": "findings/followups/gdr4-mdwarf-astrometric-bd-candidates/code/three-orbits-check/period_gain.csv", "x": "period_d", "y": ["gain_2dlnL"], "by": "group", "log": "x"}
@@ -172,10 +182,12 @@ viewer_data:
 
 - **124 days:** the strongest brown dwarf case. An ordinary-star companion would leave a main star fainter than 93 to 98% of stars of its colour. The mass is less certain than the quoted 21.5 (+5.6/-2.4): the data barely limit the eccentricity.
 - **153 days:** the orbit is secure, its nature is not. The star sits in the middle of the sequence of 99 young neighbours of similar colour, but that sequence is too broad (0.27 mag) to rule out a faint stellar companion of roughly half to nine tenths of its mass.
-- **953 days:** SDSS-V took one spectrum. Stars of the same colour and metallicity are typically 0.56 mag fainter, and a near-twin would add about 0.7 mag. This favours a twin more than the colour test in the parent did, but does not prove it.
+- **953 days:** two separate signs now point to a near-twin star.
+  - *Brightness.* Stars of the same colour and metallicity (from one SDSS-V spectrum) are typically 0.56 mag fainter. A near-twin would add about 0.7 mag.
+  - *Spectra.* Gaia DR4 does hold 23 single-visit spectra of this star. The sky orbit fixes how far apart a twin's lines should be on each date, 9 to 14 km/s typically. That pattern fits better than one star and better than the constant broadening of a rotating star. Of 24 similar stars, 6 gain as much from doubled lines, but all 6 prefer constant broadening. An equal twin added to their spectra passes both tests only 35 to 60% of the time, so the data are near their limit.
 
 ## Limits
 
 - The pass rule written in advance (under 1% of all distant stars as strong) failed for all three: 8 of 391, 12 of 397 and 9 of 153. Those stars have blurred images or much longer periods, as real wide binaries do. The cuts on image quality and period were added after seeing this.
-- Everything except the SDSS spectrum is Gaia data. One Gaia-telescope half of the 953-day data, 23 passages, did not find the period alone.
-- Two or three velocities of the 953-day star, or one sharp spectrum showing double lines, would settle the twin question.
+- Everything except the SDSS spectrum is Gaia data. The twin test was designed after the orbit fits, and its preference over constant broadening is small (up to 3.5 in chi-square). One Gaia-telescope half of the 953-day data, 23 passages, did not find the period alone.
+- One sharp spectrum of the 953-day star, taken when its lines are far apart, would settle the twin question. The 124 and 153-day stars still need new velocities: Gaia has none usable for either.
