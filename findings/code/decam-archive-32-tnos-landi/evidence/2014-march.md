@@ -1,6 +1,6 @@
 # Sextans, March 2014
 
-17 objects, 1 with an orbit. [All campaigns](../evidence.md)
+24 objects, 1 with an orbit. [All campaigns](../evidence.md)
 
 ## With an orbit
 
@@ -24,4 +24,11 @@
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG95.webp" width="400" alt="SLLTNG95">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG96.webp" width="400" alt="SLLTNG96">
 <img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG97.webp" width="400" alt="SLLTNG97">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG98.webp" width="400" alt="SLLTNG98">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNG99.webp" width="400" alt="SLLTNG99">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNH1.webp" width="400" alt="SLLTNH1">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNH2.webp" width="400" alt="SLLTNH2">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNH3.webp" width="400" alt="SLLTNH3">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNH4.webp" width="400" alt="SLLTNH4">
+<img src="../../../assets/decam-archive-32-tnos-landi/cards/SLLTNH5.webp" width="400" alt="SLLTNH5">
 

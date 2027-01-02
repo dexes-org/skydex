@@ -798,7 +798,7 @@ An independent review by a second AI model (Codex) accepted SLLTNG81 as a candid
 
 ## Added on 2 January 2027, thirty-seventh update
 
-**SLLTNG94 to SLLTNG97, four fainter candidates in Sextans.** They come from the same public DECam images as SLLTNG54 to SLLTNG59 (programme 2014A-0313, field at right ascension 152.3, declination -2.4). I searched these images again with a deeper method. It recovers 167 of 202 artificial objects between magnitude 23.6 and 25.5. It also finds again SLLTNG54 to SLLTNG58, 2026 EY139 and five objects of Cerati. It does not find SLLTNG59, and I do not know why yet. Measured directly along its own motion, SLLTNG59 is visible on all three nights, at 19.8 times the noise against 2.8 for the best of 48 places nearby.
+**SLLTNG94 to SLLTNG97, four fainter candidates in Sextans.** They come from the same public DECam images as SLLTNG54 to SLLTNG59 (programme 2014A-0313, field at right ascension 152.3, declination -2.4). I searched these images again with a deeper method. It recovers 167 of 202 artificial objects between magnitude 23.6 and 25.5. It also finds again SLLTNG54 to SLLTNG58, 2026 EY139 and five objects of Cerati. SLLTNG59 is also detected, but my selection step left it out, because its brightness differs between images a little more than I allowed. That limit is now less strict for strong signals. Measured directly along its own motion, SLLTNG59 is visible on all three nights, at 19.8 times the noise against 2.8 for the best of 48 places nearby.
 
 Signal to noise in each half night (UTC dates, g and r images together):
 
@@ -822,3 +822,29 @@ Signal to noise in each half night (UTC dates, g and r images together):
 An independent review by a second AI model (Codex) accepted these four as candidates without an orbit. The next step is to find them on a fourth night.
 
 The names SLLTNG82 to SLLTNG93 are used for objects seen on two nights only. They are not listed on this page.
+
+## Added on 2 January 2027, thirty-eighth update
+
+**SLLTNG98, SLLTNG99 and SLLTNH1 to SLLTNH5, seven fainter candidates in Sextans.** They come from the same public DECam images as SLLTNG60 to SLLTNG66 (programme 2014A-0313, field at right ascension 154.3, declination -0.8), searched again with the deeper method of the previous update. It recovers 168 of 204 artificial objects between magnitude 23.6 and 25.5. It also finds again SLLTNG60 to SLLTNG66, 2019 AO142, 2014 FJ70 and one unidentified tracklet that others sent to the MPC. After SLLTNG99 the names continue with SLLTNH1.
+
+Signal to noise in each half night (UTC dates, g and r images together):
+
+| Half night | Exposures | SLLTNG98 | SLLTNG99 | SLLTNH1 | SLLTNH2 | SLLTNH3 | SLLTNH4 | SLLTNH5 |
+|---|---|---|---|---|---|---|---|---|
+| 8 March, first half | 4 | 4.5 | 4.5 | 3.6 | 3.8 | 4.1 | 2.5 (not used) | 3.5 |
+| 8 March, second half | 4 | 5.0 | 3.7 | 2.6 (not used) | 3.9 | 3.5 | 3.8 | 3.8 |
+| 9 March, first half | 21 | 7.2 | 6.2 | 6.8 | 7.2 | 4.5 | 5.8 | 5.5 |
+| 9 March, second half | 21 | 12.6 | 14.8 | 10.5 | 8.4 | 7.8 | 7.5 | 5.6 |
+| 10 March, first half | 14 | 3.9 | 4.3 | 3.5 | 5.4 | 5.5 | 3.6 | 4.1 |
+| 10 March, second half | 13 | 8.3 | 8.2 | 6.4 | 6.2 | 6.7 | 7.7 | 8.0 |
+| All the images | 77 | 18.2 | 18.2 | 14.7 | 14.3 | 13.2 | 12.9 | 12.2 |
+| Highest of 48 places nearby | 77 | 4.9 | 4.7 | 3.8 | 3.9 | 3.3 | 6.3 | 3.7 |
+| Chi-square of an orbit (degrees of freedom) | | 3.4 (6) | 7.9 (6) | 2.6 (4) | 8.0 (6) | 5.2 (6) | 6.4 (4) | 6.2 (6) |
+| Magnitude | | 25.6 | 25.5 | 25.8 | 25.8 | 25.9 | 25.9 | 25.9 |
+
+- **Motion.** I compared the positions of each half night with real orbits. The known object 2019 AO142, treated in the same way, gives a chi-square of 1.5 for 6 degrees of freedom, but it is brighter. Two days of motion are a limited test.
+- **Distance.** Not measured. SLLTNG98 moves slowly and may be distant. Three nights cannot tell how far it is.
+- **Already known?** I found no match in the observations published by the MPC for the same nights, in the isolated tracklets, in the MPC objects with uncertain orbits, in the lists of Huang et al., Cerati and Giorgi, or in the tables on Skydex.
+- **False detections.** I have not measured how many signals of this strength could be false in this search. Nine more signals of the same field are held back because they are weaker or do not follow one motion well enough.
+
+An independent review by a second AI model (Codex) accepted these seven as candidates without an orbit. The next step is to find them on a fourth night.
