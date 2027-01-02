@@ -1,0 +1,147 @@
+Orbital elements:  P222JGF
+   Perihelion 2025 Jun 20.39645 +/- 0.0062 TT =  9:30:53 (JD 2460846.89645)
+Epoch 2026 Mar 19.0 TT = JDT 2461118.5   Ju: 0.0176   Sa: 0.3142
+M   5.92514466 +/- 0.0009           (J2000)                      Find_Orb
+n   0.02181541 +/- 3.18e-6          Peri.   75.82926 +/- 0.0011
+a  12.6850943 +/- 0.00123           Node    83.32651 +/- 0.00031
+e   0.7499147 +/- 2.3e-5            Incl.    6.06004 +/- 0.000038
+P  45.17941                H 16.72  G  0.15   U  4.2
+q 3.17235503 +/- 1.78e-5    Q 22.1978336 +/- 0.00245
+From 20 observations 2024 Nov. 29-2026 Mar. 19; mean residual 0".30
+# State vector (heliocentric equatorial J2000):
+#   -3.201710690263  -2.096586812261  -0.569929754357 AU
+#   +2.086747124068 -10.121234195337  -4.778347252014 mAU/day
+# MOIDs: Me  2.803944 Ve  2.454254 Ea  2.189320 Ma  1.515505
+# MOIDs: Ju  0.017619 Sa  0.314181 Ur  1.571294 Ne  8.089977
+# 2 oppositions
+# Elements written:  2 Jan 2027 14:00:51 (JD 2461408.083927)
+# Full range of obs: 2024 Nov. 29-2026 Mar. 19 (20 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Jupiter: 2.46445
+# Tisserand relative to Neptune: 3.22497
+# Diameter 1866.0 meters (assuming 10% albedo)
+# Score: 0.690863
+#  $Name=P222JGF  $Ty=2025  $Tm=06  $Td=20.396453  $MA=5.92514
+#  $ecc=0.7499147  $Eqnx=2000.
+#  $a=12.6850943  $Peri=75.82927  $Node=83.32651  $Incl=6.06004
+#  $EpJD=2461118.500  $q=3.172355  $T=2460846.896453  $H=16.7
+# Sigmas avail: 1
+
+Orbital elements:  8S95851
+   Perihelion 2008 Aug 1.71296 +/- 0.00373 TT = 17:06:39 (JD 2454680.21296)
+Epoch 2009 Jan 20.0 TT = JDT 2454851.5   Ju: 0.4503              Find_Orb
+M   3.98901367 +/- 0.0011           (J2000)
+n   0.02328847 +/- 7.16e-6          Peri.  101.69261 +/- 0.0008
+a  12.1443805 +/- 0.00249           Node   335.19997 +/- 0.00017
+e   0.7560882 +/- 4.84e-5           Incl.   16.54152 +/- 0.00009
+P  42.32169                H 14.65  G  0.15   U  4.8
+q 2.96215667 +/- 1.97e-5    Q 21.3266044 +/- 0.00496
+19 of 20 observations 2007 Oct. 14-2009 Jan. 20; mean residual 0".37
+# State vector (heliocentric equatorial J2000):
+#   -1.566857200679  +2.390508123041  +1.662500087595 AU
+#  -12.114412925322  -0.965833320438  -2.631688317529 mAU/day
+# MOIDs: Me  2.662936 Ve  2.278548 Ea  2.034799 Ma  1.511114
+# MOIDs: Ju  0.450273 Sa  1.127729 Ur  4.684012 Ne 11.843632
+# 2 oppositions
+# Elements written:  2 Jan 2027 14:00:46 (JD 2461408.083866)
+# Full range of obs: 2007 Oct. 14-2009 Jan. 20 (20 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Jupiter: 2.34541
+# Tisserand relative to Neptune: 3.27339
+# Diameter 4834.5 meters (assuming 10% albedo)
+# Score: 0.751696
+#  $Name=8S95851  $Ty=2008  $Tm=08  $Td=01.712961  $MA=3.98901
+#  $ecc=0.7560883  $Eqnx=2000.
+#  $a=12.1443805  $Peri=101.69262  $Node=335.19998  $Incl=16.54152
+#  $EpJD=2454851.500  $q=2.962157  $T=2454680.212961  $H=14.6
+# Sigmas avail: 1
+
+Orbital elements:  8T0CAEA
+   Perihelion 2009 Apr 8.06997 +/- 0.00512 TT =  1:40:45 (JD 2454929.56997)
+Epoch 2010 Apr 25.0 TT = JDT 2455311.5                           Find_Orb
+M   7.70153388 +/- 0.0027           (J2000)
+n   0.02016477 +/- 7.23e-6          Peri.    0.58743 +/- 0.0008
+a  13.3682255 +/- 0.00319           Node    61.83124 +/- 0.00023
+e   0.7964226 +/- 4.79e-5           Incl.   21.85277 +/- 0.00009
+P  48.87769                H 15.00  G  0.15   U  4.8
+q 2.72146810 +/- 1.37e-5    Q 24.0149830 +/- 0.00637
+25 of 28 observations 2008 Oct. 9-2010 Apr. 25; mean residual 0".80
+# State vector (heliocentric equatorial J2000):
+#   -3.149282946320  +1.637780919056  +2.433403072189 AU
+#   -9.746952866846  -4.371568673267  +1.125317860957 mAU/day
+# MOIDs: Me  2.411847 Ve  2.000018 Ea  1.734190 Ma  1.211506
+# MOIDs: Ju  1.763456 Sa  2.410328 Ur  2.360823 Ne  6.355252
+# 2 oppositions
+# Elements written:  2 Jan 2027 14:00:46 (JD 2461408.083873)
+# Full range of obs: 2008 Oct. 9-2010 Apr. 25 (28 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Jupiter: 2.18856
+# Tisserand relative to Neptune: 2.99779
+# Diameter 4119.0 meters (assuming 10% albedo)
+# Score: 0.967270
+#  $Name=8T0CAEA  $Ty=2009  $Tm=04  $Td=08.069972  $MA=7.70153
+#  $ecc=0.7964226  $Eqnx=2000.
+#  $a=13.3682256  $Peri=0.58744  $Node=61.83125  $Incl=21.85278
+#  $EpJD=2455311.500  $q=2.721468  $T=2454929.569972  $H=15.0
+# Sigmas avail: 1
+
+Orbital elements:  NB5008
+   Perihelion 2013 Oct 19.18424 +/- 0.0187 TT =  4:25:18 (JD 2456584.68424)
+Epoch 2014 Jan  7.0 TT = JDT 2456664.5   Sa: 0.5659              Find_Orb
+M   5.52926316 +/- 0.0009           (J2000)
+n   0.06927533 +/- 2.04e-5          Peri.  353.78829 +/- 0.006
+a   5.87151666 +/- 0.00115          Node    59.74770 +/- 0.00044
+e   0.5945510 +/- 6.38e-5           Incl.   23.14505 +/- 0.0019
+P  14.22740                H 16.60  G  0.15   U  5.5
+q 2.38060016 +/- 9.71e-5    Q 9.36243315 +/- 0.00221
+From 25 observations 2013 Oct. 28-2014 Jan. 7; mean residual 0".49
+# State vector (heliocentric equatorial J2000):
+#   +0.494730114023  +2.071765609234  +1.263236620254 AU
+#  -11.974064910411  +1.672215647439  +6.512282591576 mAU/day
+# MOIDs: Me  2.068137 Ve  1.658529 Ea  1.393084 Ma  0.888021
+# MOIDs: Ju  1.691194 Sa  0.565914 Ur  9.373801 Ne 20.963367
+# 1 oppositions
+# Elements written:  2 Jan 2027 14:00:50 (JD 2461408.083915)
+# Full range of obs: 2013 Oct. 28-2014 Jan. 7 (25 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Jupiter: 2.45696
+# Diameter 1963.8 meters (assuming 10% albedo)
+# Score: 0.815850
+#  $Name=NB5008  $Ty=2013  $Tm=10  $Td=19.184243  $MA=5.52926
+#  $ecc=0.5945511  $Eqnx=2000.
+#  $a=5.8715167  $Peri=353.78830  $Node=59.74770  $Incl=23.14505
+#  $EpJD=2456664.500  $q=2.380600  $T=2456584.684244  $H=16.6
+# Sigmas avail: 1
+
+Orbital elements:  C0WXRC2
+   Perihelion 2019 May 25.35926 +/- 0.00455 TT =  8:37:19 (JD 2458628.85926)
+Epoch 2019 Nov 29.0 TT = JDT 2458816.5   Ju: 0.1057              Find_Orb
+M  19.96758047 +/- 0.00055          (J2000)
+n   0.10641388 +/- 4.02e-7          Peri.   20.78810 +/- 0.0019
+a   4.41032419 +/- 1.11e-5          Node   294.99314 +/- 0.0013
+e   0.4885619 +/- 6.26e-6           Incl.    2.36398 +/- 0.000019
+P   9.26202                H 18.20  G  0.15   U  3.0
+q 2.25560751 +/- 3.32e-5    Q 6.56504087 +/- 1.14e-5
+From 34 observations 2010 Sept. 15-2019 Nov. 29; mean residual 0".28
+# State vector (heliocentric equatorial J2000):
+#   +2.591784593483  +0.583758484015  +0.371782619047 AU
+#   +0.798900262558 +11.244365579892  +5.142627869562 mAU/day
+# MOIDs: Me  1.834644 Ve  1.529673 Ea  1.241745 Ma  0.868534
+# MOIDs: Ju  0.105673 Sa  2.583738 Ur 11.848699 Ne 23.498010
+# 2 oppositions
+# Elements written:  2 Jan 2027 14:00:50 (JD 2461408.083913)
+# Full range of obs: 2010 Sept. 15-2019 Nov. 29 (34 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Jupiter: 2.78503
+# Diameter 941.9 meters (assuming 10% albedo)
+# Score: 0.587192
+#  $Name=C0WXRC2  $Ty=2019  $Tm=05  $Td=25.359258  $MA=19.96758
+#  $ecc=0.4885620  $Eqnx=2000.
+#  $a=4.4103242  $Peri=20.78811  $Node=294.99315  $Incl=2.36398
+#  $EpJD=2458816.500  $q=2.255608  $T=2458628.859258  $H=18.2
+# Sigmas avail: 1

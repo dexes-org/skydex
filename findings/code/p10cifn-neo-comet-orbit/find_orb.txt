@@ -1,0 +1,31 @@
+Orbital elements:  P10CifN
+   Perihelion 2017 Feb 19.63998 +/- 0.0103 TT = 15:21:34 (JD 2457804.13998)
+Epoch 2017 Nov 16.0 TT = JDT 2458073.5   Earth MOID: 0.0975   Ju: 0.2395
+M  10.84128414 +/- 0.0046           Ma: 0.0198   Sa: 0.6875      Find_Orb
+n   0.04024830 +/- 1.59e-5          Peri.  123.70406 +/- 0.0040
+a   8.43278415 +/- 0.00222          Node   150.44139 +/- 0.0017
+e   0.8777302 +/- 3.13e-5           Incl.    8.12799 +/- 0.00016
+P  24.48818                H 16.84  G  0.15   U  5.3
+q 1.03107401 +/- 1.15e-5    Q 15.8344942 +/- 0.00442      (J2000)
+18 of 19 observations 2017 Aug. 3-Nov. 16; mean residual 0".20
+# State vector (heliocentric equatorial J2000):
+#   +2.871977512157  +2.016089928212  +0.382475141875 AU
+#   +3.657705608126 +10.545002647197  +2.828562165720 mAU/day
+# MOIDs: Me  0.585115 Ve  0.325682 Ea  0.097481 Ma  0.019824
+# MOIDs: Ju  0.239500 Sa  0.687521 Ur  3.746807 Ne 14.229414
+# 1 oppositions
+# Elements written:  2 Jan 2027 14:00:50 (JD 2461408.083921)
+# Full range of obs: 2017 Aug. 3-Nov. 16 (19 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Earth: 2.87349
+# Tisserand relative to Jupiter: 1.82476
+# Earth encounter velocity 10.6704 km/s
+# Barbee-style encounter velocity: 12.5052 km/s
+# Diameter 1759.1 meters (assuming 10% albedo)
+# Score: 0.728071
+#  $Name=P10CifN  $Ty=2017  $Tm=02  $Td=19.639983  $MA=10.84128
+#  $ecc=0.8777303  $Eqnx=2000.
+#  $a=8.4327842  $Peri=123.70406  $Node=150.44139  $Incl=8.12800
+#  $EpJD=2458073.500  $q=1.031074  $T=2457804.139984  $H=16.8
+# Sigmas avail: 1

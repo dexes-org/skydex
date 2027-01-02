@@ -1,0 +1,13 @@
+days_from_perihelion,H,H_err,source
+-210.8,17.994,0.336,ZTF
+-159.8,17.885,0.37,ZTF
+-146.9,17.497,0.15,Survey tracklets
+-139.9,17.517,0.15,Survey tracklets
+-131.2,18.071,0.152,ZTF
+-52,16.859,0.15,Survey tracklets
+-34,16.82,0.316,ZTF
+-22,16.185,0.21,Survey tracklets
+23.6,16.008,0.215,ZTF
+39.1,16.237,0.179,ZTF
+299.6,17.998,0.066,DECam
+356.7,17.956,0.102,DECam

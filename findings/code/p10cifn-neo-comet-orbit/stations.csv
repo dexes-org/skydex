@@ -1,0 +1,4 @@
+station,lon,rho_cos,rho_sin,name
+F51,203.74409,0.936241,+0.351543,"Pan-STARRS 1, Haleakala"
+G96,249.21128,0.845107,+0.533611,University of Arizona Mt. Lemmon Survey
+W84,289.19358,0.865572,-0.499793,Cerro Tololo-DECam

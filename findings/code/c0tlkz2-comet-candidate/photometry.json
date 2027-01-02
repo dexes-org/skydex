@@ -1,0 +1,108 @@
+{
+ "n_frames": 181,
+ "n_nights": 87,
+ "first": "2019-07-17",
+ "last": "2020-03-05",
+ "snr_nominal": 21.105,
+ "noise_scale": 1.203,
+ "snr": 17.543,
+ "null_max": 3.9164,
+ "n_null": 260,
+ "n_dropped": 0,
+ "n_ref_dropped": 7,
+ "offset": 0.24882,
+ "fwhm": 4.0644,
+ "fwhm_err": 0.25898,
+ "fwhm_lo95": 3.635,
+ "fwhm_hi95": 4.6609,
+ "fwhm_ref": 2.5333,
+ "n_ref": 173,
+ "n_ref_objects": 58,
+ "fwhm_ref_err": 0.046642,
+ "annulus_ratio": 0.57514,
+ "annulus_ratio_ref": 0.061689,
+ "excess_sigma": 4.27,
+ "frac_frames_positive": 0.64641,
+ "inj_n": 130,
+ "inj_median": 2.5309,
+ "inj_p95": 2.7167,
+ "inj_max": 2.745,
+ "fwhm_intrinsic": 3.1783,
+ "fwhm_intrinsic_km": 4710.3,
+ "gal_b_median": -10.546,
+ "seeing_median": 2.1645,
+ "rate_max": 0.5316,
+ "growth_6_3": 1.4616,
+ "growth_6_3_ref": 1.0584,
+ "fwhm_unclipped": 3.9991,
+ "fwhm_median_stack": 4.0092,
+ "fwhm_window": {
+  "5": 3.8236,
+  "6": 3.9615,
+  "10": 4.1965,
+  "12": 4.2914
+ },
+ "fwhm_recentered": 3.9161,
+ "fwhm_ref_unweighted": 2.5065,
+ "fwhm_ref_faint": 2.691,
+ "asym_antisolar": {
+  "asym_sigma": 1.1381,
+  "asym_frac": 0.11903
+ },
+ "asym_antivel": {
+  "asym_sigma": 2.6765,
+  "asym_frac": 0.29104
+ },
+ "tail_antisolar": {
+  "asym_sigma": 0.30943,
+  "asym_frac": 0.09348
+ },
+ "tail_antivel": {
+  "asym_sigma": 1.4774,
+  "asym_frac": 0.45516
+ },
+ "asym_antisolar_early": {
+  "asym_sigma": 2.8411,
+  "asym_frac": 0.4041
+ },
+ "asym_antivel_early": {
+  "asym_sigma": 3.0737,
+  "asym_frac": 0.42887
+ },
+ "trend": {
+  "r0": 2.3,
+  "corr_logr_phase": -0.80154,
+  "H": {
+   "const": 17.294,
+   "const_err": 0.074053,
+   "H0": 17.069,
+   "slope": 11.606,
+   "slope_err": 1.6161,
+   "dchi2": 76.173,
+   "chi2_red": 0.77569
+  },
+  "nophase": {
+   "const": 18.231,
+   "const_err": 0.055293,
+   "H0": 18.159,
+   "slope": 6.7989,
+   "slope_err": 1.785,
+   "dchi2": 25.205,
+   "chi2_red": 0.77676
+  },
+  "joint": {
+   "slope": 8.7786,
+   "slope_err": 4.0961,
+   "phase_slope": 0.013725,
+   "phase_slope_err": 0.02548
+  }
+ },
+ "g_r": 0.46821,
+ "g_r_err": 0.13004,
+ "aperture_corr": 0.35049,
+ "K1": 11.799,
+ "K1_err": 1.9004,
+ "M1": 15.349,
+ "m_at_2p3": 19.617,
+ "m_at_2p3_err": 0.043852
+}

@@ -1,0 +1,28 @@
+Orbital elements:  C0TLKZ2
+   Perihelion 2019 May 31.48353 +/- 0.0012 TT = 11:36:16 (JD 2458634.98353)
+Epoch 2019 Dec 20.0 TT = JDT 2458837.5   Earth MOID: 0.9811   Ju: 0.0101
+M  17.66018089 +/- 0.0026           (J2000)                      Find_Orb
+n   0.08720367 +/- 1.26e-5          Peri.  141.26780 +/- 0.0006
+a   5.03631463 +/- 0.000484         Node   229.90386 +/- 0.00031
+e   0.6071436 +/- 3.72e-5           Incl.    4.87777 +/- 0.00007
+P  11.30236                H 16.87  G  0.15   U  5.2
+q 1.97854840 +/- 1.23e-5    Q 8.09408086 +/- 0.000965
+From 20 observations 2019 July 8-Dec. 20; mean residual 0".38
+# State vector (heliocentric equatorial J2000):
+#   +0.288361626375  +2.506871290226  +0.947022353534 AU
+#  -10.692950800247  +6.603039098577  +1.698521413664 mAU/day
+# MOIDs: Me  1.633368 Ve  1.259278 Ea  0.981053 Ma  0.579610
+# MOIDs: Ju  0.010101 Sa  1.709459 Ur 10.265692 Ne 22.224130
+# 1 oppositions
+# Elements written:  2 Jan 2027 14:00:49 (JD 2461408.083904)
+# Full range of obs: 2019 July 8-Dec. 20 (20 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Jupiter: 2.59097
+# Diameter 1740.4 meters (assuming 10% albedo)
+# Score: 0.480478
+#  $Name=C0TLKZ2  $Ty=2019  $Tm=05  $Td=31.483527  $MA=17.66018
+#  $ecc=0.6071436  $Eqnx=2000.
+#  $a=5.0363146  $Peri=141.26780  $Node=229.90386  $Incl=4.87777
+#  $EpJD=2458837.500  $q=1.978548  $T=2458634.983527  $H=16.9
+# Sigmas avail: 1

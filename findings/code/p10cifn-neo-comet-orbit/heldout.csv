@@ -1,0 +1,5 @@
+name,source,date,n,used,offset_arcsec,pred_sigma_arcsec,n_sigma
+P10CifN,DECam,2017-09-17,2,1,0.6577,1.047,0.6083
+P10CifN,DECam,2017-10-22,1,1,0.2338,0.2669,0.5855
+P10CifN,DECam,2017-10-27,1,1,0.2732,0.2274,0.7571
+P10CifN,DECam,2017-11-16,2,1,0.09198,0.2806,0.228

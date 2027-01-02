@@ -1,0 +1,28 @@
+Orbital elements:  C087XF5
+   Perihelion 2022 Mar 24.30803 +/- 0.00131 TT =  7:23:33 (JD 2459662.80803)
+Epoch 2023 Mar 10.0 TT = JDT 2460013.5   Ju: 0.3197              Find_Orb
+M  31.99009802 +/- 0.0013           (J2000)
+n   0.09121993 +/- 3.47e-6          Peri.  134.99208 +/- 0.00043
+a   4.88738122 +/- 0.000124         Node   306.96656 +/- 0.00012
+e   0.5040907 +/- 1.21e-5           Incl.   16.99450 +/- 0.000028
+P  10.80474                H 17.61  G  0.15   U  4.3
+q 2.42369777 +/- 3.07e-6    Q 7.35106468 +/- 0.000245
+From 20 observations 2021 Oct. 28-2023 Mar. 10; mean residual 0".22
+# State vector (heliocentric equatorial J2000):
+#   -3.343233258447  +1.018651486902  -0.283551555161 AU
+#   -6.103848336218  -6.073182879659  -5.839048764668 mAU/day
+# MOIDs: Me  2.118789 Ve  1.722625 Ea  1.472129 Ma  0.892505
+# MOIDs: Ju  0.319740 Sa  3.213470 Ur 12.037236 Ne 23.143344
+# 2 oppositions
+# Elements written:  2 Jan 2027 14:00:47 (JD 2461408.083878)
+# Full range of obs: 2021 Oct. 28-2023 Mar. 10 (20 observations)
+# Find_Orb ver: 2026 Nov 18
+# Perturbers: 000007fe (Merc-Pluto plus Luna);  JPL DE-430
+# Tisserand relative to Jupiter: 2.66558
+# Diameter 1237.6 meters (assuming 10% albedo)
+# Score: 0.424135
+#  $Name=C087XF5  $Ty=2022  $Tm=03  $Td=24.308030  $MA=31.99010
+#  $ecc=0.5040907  $Eqnx=2000.
+#  $a=4.8873812  $Peri=134.99209  $Node=306.96656  $Incl=16.99451
+#  $EpJD=2460013.500  $q=2.423698  $T=2459662.808030  $H=17.6
+# Sigmas avail: 1
