@@ -2,7 +2,7 @@
 id: kepler-sunlike-superflares-double-cosmic-ray-hits
 name: "Superflares on Sun-like stars: most of the 2,889 listed are double cosmic-ray hits"
 short_description: "The 'one superflare per century' on stars like the Sun is mostly particles hitting one camera pixel twice"
-claim: "About five in six of the 2,889 Kepler superflares behind the rate of one per century on Sun-like stars (Vasilyev et al. 2024) are two cosmic rays striking the same detector pixel in consecutive half-hour readings. For 5500 to 6000 K stars with low variability, 1e34 to 1e35 erg flares counted the same way fall from 9.3 to 1.06 ± 0.18 per 1,000 years. Allowing for real flares that the search misses, the rate is about 2.7 (1.8 to 4.8) per 1,000 years. A third round places each flare on the sky: 98 of 318 come from beside the star. On quiet stars with no sign of a companion it leaves 4.9 (1.5 to 14) per 1,000 years where a rotation of 20 days or more is seen, and 0.3 (0.03 to 1.8) where no period is seen. Unseen red dwarf companions could make all of these, so they are upper limits for single stars."
+claim: "About five in six of the 2,889 Kepler superflares behind the rate of one per century on Sun-like stars (Vasilyev et al. 2024) are two cosmic rays striking the same detector pixel in consecutive half-hour readings. For 5500 to 6000 K stars with low variability, 1e34 to 1e35 erg flares counted the same way fall from 9.3 to 1.06 ± 0.18 per 1,000 years. Allowing for real flares that the published search misses, a new search of the same stars gives about 4.4 (1.6 to 11) per 1,000 years, so the false flares are firm but the published rate is not excluded. A third round places each flare on the sky: 98 of 318 come from beside the star. On quiet stars with no sign of a companion it leaves 4.9 (1.5 to 14) per 1,000 years where a rotation of 20 days or more is seen, and 0.3 (0.03 to 1.8) where no period is seen. Unseen red dwarf companions could make all of these, so they are upper limits for single stars."
 claim_type: refutation
 kind: superflare-rate-audit
 uat:
@@ -32,12 +32,12 @@ summary_rows:
   - label: Rate, 5500 to 6000 K, quiet
     value: "9.3 becomes 1.06 ± 0.18 per 1,000 yr"
     dim: "1e34 to 1e35 erg, counted as in the paper"
-  - label: Same, with missed flares added
+  - label: "Same, with missed flares added (round 1)"
     value: "about 2.7 (1.8 to 4.8) per 1,000 yr"
     dim: "one per 200 to 600 yr; the search finds about 4 in 10 realistic flares"
-  - label: Same, new search of all light curves
-    value: "2.5 (1.3 to 4.4) per 1,000 yr"
-    dim: "27 flares on 24 stars; separate code, does not use the published list"
+  - label: "Same stars, new search, flares on the star (round 3)"
+    value: "4.4 (1.6 to 11) per 1,000 yr"
+    dim: "23 flares on 19 stars; 2.9 (1.4 to 5.3) without the 1-minute correction; round 2 gave 2.5 (1.3 to 4.4)"
   - label: Flares beside the star, not on it
     value: "98 of 318"
     dim: "quiet stars, placed with Kepler's own star images; 67 fall on a fainter star seen by Gaia"
@@ -215,7 +215,9 @@ For all 2,889 listed flares we compared the extra light with the star's own imag
 | Both together | 13 / 8 | 2.4 (0.7 to 6.9) | 1.6 (0.6 to 3.5) |
 | Companion mark, not fast | 29 / 17 | 17 (7 to 44) | 11 (6 to 21) |
 | No companion mark, fast | 50 / 24 | 47 (19 to 112) | 31 (17 to 52) |
+| Stars of the published sample (published: 9.3) | 23 / 19 | 4.4 (1.6 to 11) | 2.9 (1.4 to 5.3) |
 
+- **Against the published rate:** the stars of the published sample give 4.4 (1.6 to 11) per 1,000 years where 9.3 was published. That is about half, and 9.3 is just inside the range. Without the 1-minute correction it is 2.9 (1.4 to 5.3), about 3.3 times lower. Most listed flares are still false. The rates lie closer together because the published search also missed many real flares, which partly makes up for the false ones.
 - **The wrong star:** 98 of 318 flares lie 0.6 to 4.5 arcseconds from the star. Two of the ten stars in the main group of round two, KIC 7946652 and KIC 8640107, only had flares of fainter neighbours. Of 40 neighbours checked, 9 move with the star; most are chance red dwarfs.
 - **Hidden companions can explain the rest:** partners of 0.3 to 0.75 solar masses flare about 51 (27 to 89) times per 1,000 years, from 12 flares on wide partners in TESS. Simulated Gaia data leave 0.16 such companions per unmarked star unseen. That predicts 8 (4 to 17) flares per 1,000 years. The same forecast gives 21 for stars with a companion mark, where we see 17.
 - **But not on the calmest stars:** the forecast expects about 28 seen flares on stars with no known period, and there is one. Flares of neighbours show up on both kinds of star alike (4 and 6 stars), so this is not a blind spot.
@@ -241,17 +243,18 @@ For all 2,889 listed flares we compared the extra light with the star's own imag
 | TESS, no mark, any rotation | 18 / 9 | 6.2 (2.5 to 13.8) | 1.9 (0.6 to 4.8) |
 
 - **Double hits, seen again:** the 470 clearest "one pixel" events have 0.00 ± 0.01 of their peak light left at the third reading; the 99 star-like ones have 0.22 ± 0.02.
-- **Published sample:** on the same stars, counted the same way, the new search gives a rate 3.7 times lower than published (2 to 7).
+- **Published sample:** on the same stars, counted the same way, the new search gave a rate 3.7 times lower than published (2 to 7). Round three replaces this with 4.4 (1.6 to 11) against 9.3.
 - **Companions:** at equal brightness, quiet stars with a companion mark flare about 5 times (Kepler) and 15 times (TESS) as often as stars without one.
 
 ## Discussion
-The share of false flares is firm; the first corrected rate was not. It leans on the assumed length of real flares and on how their number falls with energy, and correcting flare by flare gives up to twice as many. Between 3e34 and 1e35 erg, where the search finds most flares, the correction is small. Sixty-one stars with three or more listed flares supply about two thirds of the real ones. Hidden red dwarf companions could account for most of the real flares. The verdict on a single flare is only "likely", above all for faint ones. The authors have not been contacted.
+The share of false flares is firm; the corrected rate is not. The first one (2.7) was too precise. It leans on the assumed length of real flares and on how their number falls with energy, and correcting flare by flare gives up to twice as many. Between 3e34 and 1e35 erg, where the search finds most flares, the correction is small. Sixty-one stars with three or more listed flares supply about two thirds of the real ones. Hidden red dwarf companions could account for most of the real flares. The verdict on a single flare is only "likely", above all for faint ones. The authors have not been contacted.
 
 The second round agrees with it but has limits of its own. The rate of 1.5 is an average over two unlike groups and not a rate for the Sun, whose period would often be missed at Kepler's precision. It rests on ten stars: without KIC 4555021 it is 1.2, and with a period limit of 22 instead of 20 days it is 1.0. TESS and Kepler agree only within a factor of about three. The groups were settled after some flares had been seen. Raw Gaia images showed a second light beside 15 of the first 25 flaring TESS stars, but only 3 of 33 in a fresh sample, so we do not claim hidden companions beyond the catalogue marks.
 
 The third round narrows this but does not give a rate for single stars like the Sun, only upper limits. The low rate for stars without a visible period rests on one flare, and about one of the 13 may be a false alarm: with time running backwards, one event passes every test. The split by rotation was already known from round two, so it is not an independent test. KIC 4555021 made four of the 12 flares of the slow rotators; without it their rate is 3.6 (1.0 to 11). The rows of round two are kept for the record. Repeated velocities, first of KIC 8958017 and KIC 9944991, and sharp images would show whether any of these stars is a single superflare star.
 
 ## Corrections
+- 2027-01-02: The comparison with the published rate still used round two (2.5 per 1,000 years, 3.7 times lower than published). The third round gives 4.4 (1.6 to 11) for the same stars, about half the published 9.3, and no longer excludes it. The number was already in third_round_results.json but was missing from this page. The share of double hits is unchanged.
 - 2026-12-27: Added a third round. The position test of round two let some flares of neighbouring stars pass and lost some real ones. With the new one the rate for quiet stars with no companion mark and no fast rotation is 2.4 (0.7 to 6.9) instead of 1.5 (0.4 to 3.6), mostly because of a new correction from 1-minute data. We now quote stars with and without a visible period separately, as upper limits for single stars.
 - 2026-12-26: Added a second round with new code: a search of all Kepler light curves of these stars, a check with TESS, and one set of companion and rotation labels for all stars. The share of double hits is unchanged. The rate for stars without a companion was 1.9 (1.2 to 3.3); it still included fast rotators, and the new value without them is 1.5 (0.4 to 3.6).
 
