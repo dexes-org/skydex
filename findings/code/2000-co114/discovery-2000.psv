@@ -1,0 +1,6 @@
+# The four published observations of 2000 CO114, Kitt Peak, observatory code 695 (MPC database, record b4132695). Not our measurements.
+provID|stn|obsTime|ra|dec|mag|band|source
+2000 CO114|695|2000-02-05T09:07:54.336Z|150.45421|16.74161|23.5|R|Kitt Peak 695, MPC
+2000 CO114|695|2000-02-05T11:38:55.104Z|150.45229|16.74214|||Kitt Peak 695, MPC
+2000 CO114|695|2000-03-30T04:04:47.136Z|149.53337|16.95575|23.5|R|Kitt Peak 695, MPC
+2000 CO114|695|2000-03-30T06:11:57.120Z|149.53208|16.95594|||Kitt Peak 695, MPC

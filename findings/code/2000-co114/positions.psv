@@ -1,0 +1,55 @@
+# version=2017
+# observatory
+! mpcCode T09
+# submitter
+! name G. Cerati
+# observers
+! name Subaru HSC Team
+# measurers
+! name G. Cerati
+# telescope
+! name Subaru 8.2 m
+! design Reflector
+! aperture 8.2
+! detector CCD
+# comment
+! line Archival Subaru Hyper Suprime-Cam images, HSC-SSP Wide survey (HSC-SSP PDR3), prop. o18426 and o19406.
+! line Observers per header: Ito, Liang @ Mitaka; Kikuta @ Mitaka; Kobayashi [Mitaka]; Kobayashi, Kawana @ Mitaka; Liang [Mitaka]; Moriya@Mitaka.
+! line obsTime is the middle of the exposure, from MJD-STR and MJD-END (UTC).
+! line Each position from one exposure, tied to Gaia DR3 stars of the same CCD; errors from planted stars.
+! line Magnitudes on the Pan-STARRS scale from Gaia DR3 G and BP-RP of stars of the same CCD.
+provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|remarks
+2000 CO114||CCD|T09|2019-01-04T14:08:42.883Z|167.236905|1.088329|0.078|0.078|Gaia3|25.05|0.21|Pi|HSCE00160750 CCD 59
+2000 CO114||CCD|T09|2019-01-08T12:39:10.154Z|167.212190|1.089889|0.044|0.044|Gaia3|24.74|0.13|Pi|HSCE00161874 CCD 14
+2000 CO114||CCD|T09|2019-01-08T13:37:30.942Z|167.211898|1.089902|0.024|0.024|Gaia3|24.83|0.10|Pi|HSCE00161904 CCD 48
+2000 CO114||CCD|T09|2019-01-09T12:54:51.018Z|167.205169|1.090600|0.053|0.053|Gaia3|24.72|0.18|Pi|HSCE00162230 CCD 40
+2000 CO114||CCD|T09|2019-01-09T13:33:45.607Z|167.204973|1.090618|0.101|0.101|Gaia3|24.88|0.21|Pi|HSCE00162250 CCD 96
+2000 CO114||CCD|T09|2019-01-11T14:32:45.974Z|167.190109|1.092381|0.040|0.040|Gaia3|24.57|0.14|Pz|HSCE00163012 CCD 40
+2000 CO114||CCD|T09|2019-01-11T15:11:45.958Z|167.189879|1.092381|0.062|0.062|Gaia3|24.66|0.19|Pz|HSCE00163032 CCD 96
+2000 CO114||CCD|T09|2019-04-04T09:39:38.291Z|166.134276|1.422484|0.096|0.096|Gaia3|25.74|0.23|Pg|HSCE00172566 CCD 84
+2000 CO114||CCD|T09|2019-04-05T09:57:41.699Z|166.121650|1.427326|0.063|0.063|Gaia3|25.18|0.17|Pr|HSCE00173038 CCD 87
+2000 CO114||CCD|T09|2019-04-05T10:51:02.711Z|166.121193|1.427496|0.064|0.064|Gaia3|25.14|0.16|Pr|HSCE00173072 CCD 44
+2000 CO114||CCD|T09|2019-04-05T11:36:18.827Z|166.120782|1.427631|0.130|0.130|Gaia3|25.20|0.24|Pr|HSCE00173102 CCD 84
+# observatory
+! mpcCode W84
+# submitter
+! name G. Cerati
+# observers
+! name S. Sheppard
+# measurers
+! name G. Cerati
+# telescope
+! name Blanco 4.0 m
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Archival DECam images (NOIRLab), program 2017A-0367, PI Sheppard.
+! line obsTime = DATE-OBS + 0.53 s + EXPTIME/2 (UTC).
+! line Each position from one exposure, static sky taken off; tied to Gaia DR3 stars of the same CCD; errors from planted stars.
+! line Magnitudes: VR filter brought to the Pan-STARRS r scale with Gaia DR3 stars of the same field.
+provID|trkSub|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|remarks
+2000 CO114||CCD|W84|2017-03-25T02:41:07.915Z|164.870894|2.740717|0.176|0.176|Gaia3|24.69|0.24|VR|expnum 633559
+2000 CO114||CCD|W84|2017-03-25T04:54:45.106Z|164.869593|2.741209|0.143|0.143|Gaia3|24.72|0.23|VR|expnum 633573
+2000 CO114||CCD|W84|2017-03-26T02:49:34.971Z|164.857164|2.745825|0.256|0.256|Gaia3|24.96|0.45|VR|expnum 633757
+2000 CO114||CCD|W84|2017-03-26T03:52:10.397Z|164.856531|2.745902|0.150|0.150|Gaia3|24.79|0.23|VR|expnum 633763

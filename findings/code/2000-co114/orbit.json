@@ -1,0 +1,45 @@
+{
+ "frame": "barycentric, J2000 ecliptic, N-body fit (Sun and four giant planets)",
+ "errors": "1 sigma, from the covariance; published 2000 rows taken as 0.4 arcsec",
+ "epoch_JD_TDB": 2458495.1068884037,
+ "n_rows": 19,
+ "chi2": 25.73,
+ "dof": 32,
+ "a": {
+  "value": 255.097403,
+  "sigma": 0.0649
+ },
+ "e": {
+  "value": 0.852072,
+  "sigma": 3.75e-05
+ },
+ "i": {
+  "value": 22.200365,
+  "sigma": 0.00013
+ },
+ "node": {
+  "value": 337.044263,
+  "sigma": 6.75e-05
+ },
+ "peri": {
+  "value": 116.576898,
+  "sigma": 0.00304
+ },
+ "M": {
+  "value": 4.162627,
+  "sigma": 0.00164
+ },
+ "q": {
+  "value": 37.73613,
+  "sigma": 0.0016
+ },
+ "Q": {
+  "value": 472.459,
+  "sigma": 0.128
+ },
+ "period_yr": {
+  "value": 4074.4,
+  "sigma": 1.53
+ },
+ "perihelion_year": 1971.92
+}
