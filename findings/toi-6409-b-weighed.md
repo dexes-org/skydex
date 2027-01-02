@@ -1,8 +1,8 @@
 ---
 id: toi-6409-b-weighed
 name: "TOI-6409 b"
-short_description: "A swollen giant planet with a 37-hour year, 1.7 times as wide as Jupiter, now weighed: 1.34 Jupiters"
-claim: "Public HARPS velocities from 14 nights move in phase with the TESS transits of TOI-6409.01 with a semi-amplitude of 206 ± 7 m/s. TOI-6409 b therefore has a mass of 1.34 (1.23 to 1.45) Jupiters (426 Earths). We found no earlier published mass."
+short_description: "A swollen giant planet with a 37-hour year, 1.7 times as wide as Jupiter, now weighed: 1.35 Jupiters"
+claim: "Public HARPS velocities from 15 nights move in phase with the TESS transits of TOI-6409.01 with a semi-amplitude of 206 ± 7 m/s. TOI-6409 b therefore has a mass of 1.35 (1.24 to 1.46) Jupiters (428 Earths). We found no earlier published mass."
 claim_type: measurement
 kind: exoplanet
 uat:
@@ -27,10 +27,10 @@ identifiers:
   - "Gaia DR4 5578530470116727936"
 summary_rows:
   - label: mass
-    value: "1.34 MJup"
-    dim: "1.23 to 1.45"
+    value: "1.35 MJup"
+    dim: "1.24 to 1.46"
   - label: mass in Earths
-    value: "426"
+    value: "428"
   - label: swing of the star
     value: "206 m/s"
     dim: "±7"
@@ -48,7 +48,7 @@ reproduce:
       label: The numbers in the chart
     - path: findings/code/toi-6409-b-weighed/TOI-6409.csv
       label: Every speed, in full light, blue and red
-  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/24d2bf6300a403c95fac190a78fe7695ec2e7324"
+  repo: "https://github.com/mrigankswork/gaia-dr4-hidden-companions/tree/ee63ab5e1767472e81f61405cb69b418a8e9092f"
   data_inputs: "Public HARPS spectra from the ESO Science Archive; transit times from the TESS team (ExoFOP)"
 credit:
   observed_by: "ESO La Silla (HARPS), programme 114.27NN.001; NASA TESS"
@@ -63,7 +63,7 @@ known_check:
   sources:
     - "NASA Exoplanet Archive and ExoFOP"
     - "arXiv and DataCite"
-    - "GitHub, Skydex, Sciscape"
+    - "GitHub, Skydex, Sciscape, Hugging Face (orbitlight)"
   result: "TOI-6409.01 is listed as a TESS planet candidate. ExoFOP has no mass and no finished velocity study. We found no paper or post with a mass. The team that took the spectra probably has its own value."
 reported_to: "not yet"
 viewer_data:
@@ -76,18 +76,18 @@ viewer_data:
       - label: "HARPS, one point per night"
         style: points
         points:
-          [[0.458, -52.2, 16.3], [0.074, -98.8, 28.4], [0.468, -37.5, 17.2], [-0.095, 104.7, 17.5], [-0.328, 220.4, 17.1], [0.324, -187.2, 16.4], [0.424, -95.5, 16.8], [-0.273, 195.8, 17.1],
-           [0.375, -157.6, 18], [-0.172, 137.6, 17.9], [-0.215, 202.1, 17.4], [0.416, -100.8, 17.2], [0.182, -175.6, 17.2], [-0.174, 197.7, 16.6]]
+          [[0.458, -53.4, 16.3], [0.074, -97, 28.5], [0.468, -39, 17.2], [-0.274, 208.8, 17.4], [-0.095, 103.3, 17.6], [-0.328, 220.5, 17.1], [0.324, -187.8, 16.4], [0.424, -96.8, 16.9],
+           [-0.273, 193.7, 17.2], [0.375, -158.5, 18], [-0.172, 139, 17.9], [-0.215, 201.9, 17.4], [0.416, -98.5, 17.2], [0.182, -175.5, 17.3], [-0.174, 198.2, 16.6]]
       - label: "Orbit at the TESS period"
         style: line
         points:
-          [[-0.5, 0], [-0.483, 21.5], [-0.467, 42.8], [-0.45, 63.6], [-0.417, 102.9], [-0.4, 120.9], [-0.383, 137.7], [-0.367, 152.9],
-           [-0.35, 166.4], [-0.333, 178.2], [-0.317, 187.9], [-0.3, 195.7], [-0.283, 201.2], [-0.267, 204.6], [-0.25, 205.7], [-0.233, 204.6],
-           [-0.217, 201.2], [-0.2, 195.7], [-0.183, 187.9], [-0.167, 178.2], [-0.15, 166.4], [-0.133, 152.9], [-0.117, 137.7], [-0.1, 120.9],
-           [-0.083, 102.9], [-0.05, 63.6], [-0.033, 42.8], [-0.017, 21.5], [0.017, -21.5], [0.033, -42.8], [0.05, -63.6], [0.083, -102.9],
-           [0.1, -120.9], [0.117, -137.7], [0.133, -152.9], [0.15, -166.4], [0.167, -178.2], [0.183, -187.9], [0.2, -195.7], [0.217, -201.2],
-           [0.233, -204.6], [0.25, -205.7], [0.267, -204.6], [0.283, -201.2], [0.3, -195.7], [0.317, -187.9], [0.333, -178.2], [0.35, -166.4],
-           [0.367, -152.9], [0.383, -137.7], [0.4, -120.9], [0.417, -102.9], [0.45, -63.6], [0.467, -42.8], [0.483, -21.5], [0.5, 0]]
+          [[-0.5, 0], [-0.483, 21.6], [-0.467, 42.9], [-0.45, 63.8], [-0.417, 103.2], [-0.4, 121.3], [-0.383, 138], [-0.367, 153.3],
+           [-0.35, 166.9], [-0.333, 178.7], [-0.317, 188.5], [-0.3, 196.2], [-0.283, 201.8], [-0.267, 205.2], [-0.25, 206.3], [-0.233, 205.2],
+           [-0.217, 201.8], [-0.2, 196.2], [-0.183, 188.5], [-0.167, 178.7], [-0.15, 166.9], [-0.133, 153.3], [-0.117, 138], [-0.1, 121.3],
+           [-0.083, 103.2], [-0.05, 63.8], [-0.033, 42.9], [-0.017, 21.6], [0.017, -21.6], [0.033, -42.9], [0.05, -63.8], [0.083, -103.2],
+           [0.1, -121.3], [0.117, -138], [0.133, -153.3], [0.15, -166.9], [0.167, -178.7], [0.183, -188.5], [0.2, -196.2], [0.217, -201.8],
+           [0.233, -205.2], [0.25, -206.3], [0.267, -205.2], [0.283, -201.8], [0.3, -196.2], [0.317, -188.5], [0.333, -178.7], [0.35, -166.9],
+           [0.367, -153.3], [0.383, -138], [0.4, -121.3], [0.417, -103.2], [0.45, -63.8], [0.467, -42.9], [0.483, -21.6], [0.5, 0]]
 ---
 
 ## Plain-language summary
@@ -105,12 +105,12 @@ We compared each public spectrum with the average of all spectra of the star. Th
 |---|---|
 | Period | 1.530428 days |
 | Swing of the star | 206 ± 7 m/s |
-| Mass | 1.34 (1.23 to 1.45) Jupiters, or 426 Earths |
+| Mass | 1.35 (1.24 to 1.46) Jupiters, or 428 Earths |
 | Radius (by the TESS team) | 19.2 Earths |
 | Density (water = 1) | 0.33 |
 | Temperature, no greenhouse effect | 2,450 K |
 
-The swing is the largest and cleanest of the four planets that we weighed in this batch. The scatter drops from 155 to 15 m/s once the planet is in the model. None of 300 shuffled sets of nights did as well, and leaving out any one night keeps the swing between 200 and 211 m/s. Blue light gives 207 ± 6 and red light 204 ± 8 m/s.
+The swing is the largest and cleanest of the four planets that we weighed in this batch. The scatter drops from 155 to 15 m/s once the planet is in the model. None of 300 shuffled sets of nights did as well, and leaving out any one night keeps the swing between 202 and 211 m/s. Blue light gives 208 ± 6 and red light 203 ± 8 m/s. Update: one public night was overlooked in the first version. The orbit from the other 14 nights predicted 180 m/s for it, and it shows 191.
 
 A mass of this size is far below the 13 Jupiters where brown dwarfs begin. The star's mass was taken as 1.24 ± 0.14 Suns, between the Gaia and TESS catalogs, and that error is included.
 
@@ -119,4 +119,4 @@ A mass of this size is far below the 13 Jupiters where brown dwarfs begin. The s
 ## Discussion
 The scatter of 15 m/s that remains is larger than the errors of the speeds. The fits of two AI models had our answer. Gemini 4 Neon remeasured the spectra in its own way and got 204 ± 9 m/s; both models rated the result strong.
 
-All speeds come from one telescope, models that work on the same data are not independent confirmation, and no astronomer has reviewed this yet. More nights from a second telescope would settle the remaining doubts. The linked folder has three more planets weighed in the same way, and two candidates that failed our checks.
+All speeds come from one telescope, models that work on the same data are not independent confirmation, and no astronomer has reviewed this yet. More nights from a second telescope would settle the remaining doubts. The linked folder has more planets weighed in the same way, and two candidates that failed our checks.
