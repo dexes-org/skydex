@@ -1,0 +1,562 @@
+{
+ "object": "annwn",
+ "fit": {
+  "positions": 14,
+  "nights": 12,
+  "chi2": 7.8,
+  "dof": 22,
+  "rms_arcsec": 0.066,
+  "elements_barycentric": {
+   "a": [
+    34.818576,
+    0.002269
+   ],
+   "e": [
+    0.129468,
+    0.000182
+   ],
+   "i": [
+    3.235927,
+    5.9e-05
+   ],
+   "node": [
+    158.841838,
+    0.002203
+   ],
+   "peri": [
+    312.572879,
+    0.067245
+   ],
+   "M": [
+    304.462618,
+    0.042236
+   ],
+   "q": [
+    30.310694,
+    0.007878
+   ],
+   "Q": [
+    39.326458,
+    0.004866
+   ]
+  },
+  "epoch_jd": 2458774.5
+ },
+ "leave_one_night_out": [
+  {
+   "mjd": 58018.35019,
+   "miss_E": -0.048,
+   "miss_N": 0.072,
+   "pred_err": 0.146,
+   "chi2": 0.22
+  },
+  {
+   "mjd": 58070.18578,
+   "miss_E": 0.035,
+   "miss_N": 0.0,
+   "pred_err": 0.195,
+   "chi2": 0.04
+  },
+  {
+   "mjd": 58367.35986,
+   "miss_E": 0.06,
+   "miss_N": -0.097,
+   "pred_err": 0.075,
+   "chi2": 0.7
+  },
+  {
+   "mjd": 58369.2729,
+   "miss_E": -0.064,
+   "miss_N": -0.058,
+   "pred_err": 0.082,
+   "chi2": 0.58
+  },
+  {
+   "mjd": 58394.23333,
+   "miss_E": 0.005,
+   "miss_N": -0.014,
+   "pred_err": 0.063,
+   "chi2": 0.02
+  },
+  {
+   "mjd": 58396.19242,
+   "miss_E": -0.05,
+   "miss_N": 0.068,
+   "pred_err": 0.063,
+   "chi2": 0.54
+  },
+  {
+   "mjd": 58397.17692,
+   "miss_E": 0.136,
+   "miss_N": 0.149,
+   "pred_err": 0.062,
+   "chi2": 1.71
+  },
+  {
+   "mjd": 58435.22177,
+   "miss_E": -0.184,
+   "miss_N": 0.103,
+   "pred_err": 0.162,
+   "chi2": 0.82
+  },
+  {
+   "mjd": 59166.15043,
+   "miss_E": 0.066,
+   "miss_N": -0.017,
+   "pred_err": 0.053,
+   "chi2": 0.57
+  },
+  {
+   "mjd": 59167.15657,
+   "miss_E": -0.026,
+   "miss_N": -0.081,
+   "pred_err": 0.054,
+   "chi2": 0.95
+  },
+  {
+   "mjd": 59607.04864,
+   "miss_E": 0.106,
+   "miss_N": 0.127,
+   "pred_err": 0.073,
+   "chi2": 2.39
+  },
+  {
+   "mjd": 59607.05897,
+   "miss_E": 0.084,
+   "miss_N": 0.061,
+   "pred_err": 0.073,
+   "chi2": 0.61
+  },
+  {
+   "mjd": 59610.05071,
+   "miss_E": -0.11,
+   "miss_N": -0.027,
+   "pred_err": 0.084,
+   "chi2": 1.11
+  },
+  {
+   "mjd": 59610.06308,
+   "miss_E": -0.123,
+   "miss_N": -0.035,
+   "pred_err": 0.084,
+   "chi2": 1.38
+  }
+ ],
+ "first_two_thirds_predict_rest": [
+  {
+   "mjd": 59166.15043,
+   "miss_E": -0.396,
+   "miss_N": -0.163,
+   "pred_err": 3.272,
+   "chi2": 0.06
+  },
+  {
+   "mjd": 59167.15657,
+   "miss_E": -0.464,
+   "miss_N": -0.214,
+   "pred_err": 3.256,
+   "chi2": 0.14
+  },
+  {
+   "mjd": 59607.04864,
+   "miss_E": -0.727,
+   "miss_N": -0.16,
+   "pred_err": 5.775,
+   "chi2": 0.03
+  },
+  {
+   "mjd": 59607.05897,
+   "miss_E": -0.75,
+   "miss_N": -0.226,
+   "pred_err": 5.775,
+   "chi2": 0.02
+  },
+  {
+   "mjd": 59610.05071,
+   "miss_E": -0.848,
+   "miss_N": -0.265,
+   "pred_err": 5.785,
+   "chi2": 0.03
+  },
+  {
+   "mjd": 59610.06308,
+   "miss_E": -0.861,
+   "miss_N": -0.273,
+   "pred_err": 5.786,
+   "chi2": 0.03
+  }
+ ],
+ "planted_shift_arcsec_to_min_and_median_chi2": {
+  "1.0": [
+   16.6,
+   89.6
+  ],
+  "3.0": [
+   122.4,
+   735.6
+  ]
+ },
+ "forward_10Myr": {
+  "main": {
+   "orbits": 41,
+   "a_range_best": [
+    34.78,
+    35.0
+   ],
+   "a_change_median": 0.228,
+   "a_change_max": 0.237,
+   "n_a_change_below_1p5": 41,
+   "n_unbound": 0,
+   "q_min": 30.02,
+   "q_max": 30.84,
+   "start_a": [
+    34.81,
+    34.82
+   ],
+   "resonance": "5:4",
+   "n_locked_whole_run": 41,
+   "angle_range": [
+    110.5,
+    250.2
+   ],
+   "half_swing_median": 67.2,
+   "half_swing_range": [
+    65.1,
+    69.9
+   ],
+   "n_perihelion_direction_locked": 0,
+   "perihelion_argument_range": [
+    0.0,
+    360.0
+   ]
+  },
+  "half_step": {
+   "orbits": 1,
+   "a_range_best": [
+    34.78,
+    35.0
+   ],
+   "a_change_median": 0.226,
+   "a_change_max": 0.226,
+   "n_a_change_below_1p5": 1,
+   "n_unbound": 0,
+   "q_min": 30.04,
+   "q_max": 30.83,
+   "start_a": [
+    34.82,
+    34.82
+   ],
+   "resonance": "5:4",
+   "n_locked_whole_run": 1,
+   "angle_range": [
+    112.9,
+    246.8
+   ],
+   "half_swing_median": 66.9,
+   "half_swing_range": [
+    66.9,
+    66.9
+   ],
+   "n_perihelion_direction_locked": 0,
+   "perihelion_argument_range": [
+    0.0,
+    360.0
+   ]
+  },
+  "moved": [
+   {
+    "da_au": -0.6,
+    "orbits": 1,
+    "a_range_best": [
+     19.4,
+     81.48
+    ],
+    "a_change_median": 62.073,
+    "a_change_max": 62.073,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 15.04,
+    "q_max": 31.87,
+    "start_a": [
+     34.22,
+     34.22
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": -0.4,
+    "orbits": 1,
+    "a_range_best": [
+     27.53,
+     54.56
+    ],
+    "a_change_median": 27.036,
+    "a_change_max": 27.036,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 22.61,
+    "q_max": 32.83,
+    "start_a": [
+     34.42,
+     34.42
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.1,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": -0.3,
+    "orbits": 1,
+    "a_range_best": [
+     -11.36,
+     40.54
+    ],
+    "a_change_median": 51.901,
+    "a_change_max": 51.901,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 1,
+    "q_min": 5.4,
+    "q_max": null,
+    "start_a": [
+     34.52,
+     34.52
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": 0.3,
+    "orbits": 1,
+    "a_range_best": [
+     20.35,
+     36.24
+    ],
+    "a_change_median": 15.89,
+    "a_change_max": 15.89,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 15.33,
+    "q_max": 32.23,
+    "start_a": [
+     35.12,
+     35.12
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": 0.4,
+    "orbits": 1,
+    "a_range_best": [
+     14.08,
+     44.17
+    ],
+    "a_change_median": 30.088,
+    "a_change_max": 30.088,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 9.94,
+    "q_max": 32.45,
+    "start_a": [
+     35.22,
+     35.22
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": 0.6,
+    "orbits": 1,
+    "a_range_best": [
+     25.49,
+     56.22
+    ],
+    "a_change_median": 30.729,
+    "a_change_max": 30.729,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 19.56,
+    "q_max": 31.29,
+    "start_a": [
+     35.42,
+     35.42
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.1,
+     360.0
+    ]
+   }
+  ],
+  "known": {
+   "Pluto": {
+    "orbits": 1,
+    "a_range_best": [
+     39.24,
+     39.58
+    ],
+    "a_change_median": 0.332,
+    "a_change_max": 0.332,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 28.79,
+    "q_max": 30.93,
+    "start_a": [
+     39.49,
+     39.49
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 1,
+    "angle_range": [
+     94.6,
+     264.9
+    ],
+    "half_swing_median": 85.2,
+    "half_swing_range": [
+     85.2,
+     85.2
+    ],
+    "n_perihelion_direction_locked": 1,
+    "perihelion_argument_range": [
+     68.5,
+     114.0
+    ]
+   },
+   "1999 CP133": {
+    "orbits": 1,
+    "a_range_best": [
+     34.81,
+     34.97
+    ],
+    "a_change_median": 0.16,
+    "a_change_max": 0.16,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 31.57,
+    "q_max": 32.61,
+    "start_a": [
+     34.89,
+     34.89
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 1,
+    "angle_range": [
+     128.2,
+     233.0
+    ],
+    "half_swing_median": 52.4,
+    "half_swing_range": [
+     52.4,
+     52.4
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   }
+  }
+ },
+ "mpc_distant_list": {
+  "objects": 10792,
+  "within_1_arcmin_on_both_dates": 0,
+  "nearest": [
+   {
+    "name": "2003 UU291",
+    "arcmin_first": 112.2,
+    "arcmin_last": 48.3
+   },
+   {
+    "name": "2006 UQ321",
+    "arcmin_first": 119.3,
+    "arcmin_last": 70.2
+   },
+   {
+    "name": "2002 VD131",
+    "arcmin_first": 144.4,
+    "arcmin_last": 177.5
+   }
+  ]
+ }
+}
