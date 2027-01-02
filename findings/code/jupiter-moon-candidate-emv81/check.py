@@ -2,7 +2,7 @@
 """A quick check.
 
     python check.py [de440s.bsp]           how far do my positions, and the two that others reported, lie from the orbit in
-                                           orbits.csv? Nothing is fitted.
+                                           orbits.csv? Then one orbit through all of them.
     python check.py 2018 [de440s.bsp]      the harder way: leaves out all positions of that year, fits the orbit to the
                                            others, and shows where it puts the object in the year left out
 
@@ -22,7 +22,7 @@ name = "EMv81"
 year = next((w for w in words if len(w) == 4 and w.isdigit()), None)
 planets = Planets(next((w for w in words if w.endswith(".bsp")), "de440s.bsp"))
 with open(os.path.join(HERE, "sighting_2026.csv"), encoding="utf-8") as f:
-    others = [dict(trkSub=r["tracklet"], stn=r["station"], obsTime=r["time_utc"], ra=r["ra_deg"], dec=r["dec_deg"], rmsRA="0.1", rmsDec="0.1")
+    others = [dict(trkSub=r["tracklet"], stn=r["station"], obsTime=r["time_utc"], ra=r["ra_deg"], dec=r["dec_deg"], rmsRA="0.15", rmsDec="0.15")
               for r in csv.DictReader(line for line in f if line[0] != "#")]
 with open(os.path.join(HERE, "orbits.csv"), encoding="utf-8") as f:
     orbit = next((r for r in csv.DictReader(line for line in f if line[0] != "#") if r["object"] == name), None)
@@ -40,6 +40,8 @@ if year is None:
     print("\nThe only earlier report, by others; not used for the orbit")
     for r, (east, north) in zip(others, off):
         print("  %-7s  %s  %-3s  east %+.2f  north %+.2f  distance %.2f arcsec" % (r["trkSub"], r["obsTime"][:16], r["stn"], east, north, np.hypot(east, north)))
+    both = Fit(Positions(sorted(rows + others, key=lambda r: r["obsTime"]), planets), state, epoch)
+    print("One orbit through all %d positions, theirs with an error of 0.15 arcsec: misfit %.1f for %d" % (len(rows) + len(others), both.misfit, both.free))
 else:
     out, rest = [r for r in rows if r["obsTime"][:4] == year], [r for r in rows if r["obsTime"][:4] != year]
     if not out or len(rest) < 6:

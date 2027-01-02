@@ -1,5 +1,5 @@
 # Copyright (c) 2027 Mars Projects LLC. MIT License.
-"""Fits orbits around Jupiter to positions on the sky. Used by fit_orbits.py and leave_one_season_out.py.
+"""Fits orbits around Jupiter to positions on the sky. Used by fit_orbit.py and leave_one_season_out.py.
 
 Units: au, days (TDB), degrees, arcseconds. Axes: ICRF. All orbits are relative to the center of mass of the
 Jupiter system.

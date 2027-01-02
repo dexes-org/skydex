@@ -98,7 +98,8 @@ sightings_near.csv: all public sightings within half a degree of the orbit, 143 
     5  F2      arcsec  distance_arcsec                 Distance from the orbit, mean of the first and the last position
     6  F1      "/h     motion_differs_arcsec_per_hour  Difference of the motion on the sky; blank: shorter than 6 minutes
 ----------------------------------------------------------------------------------------------------------------
-Note: By luck, one of them would be as close as the first in about (143 - 1) x (0.58 / 1800)^2 of all cases, 1 in 68,000, whatever its motion.
+Note: They are taken from all 21,238 sightings in a square of 10 by 10 degrees around Jupiter since January 2000.
+    By luck, one of them would be as close as the first in about (143 - 1) x (0.59 / 1800)^2 of all cases, about 1 in 65,000, whatever its motion.
 
 ================================================================================================================
 predictions.csv: places written down before I looked there: every look, 17 rows
@@ -108,22 +109,27 @@ predictions.csv: places written down before I looked there: every look, 17 rows
     1  A17     ---     written_down_utc                When the place was written down, UTC
     2  A       ---     orbit_from                      The nights behind the orbit that gave the place
     3  A10     ---     night_utc                       Night, UTC
-    4  I       ---     images                          Number of images
-    5  F1      arcsec  place_known_to_arcsec           Error of the place, 1 sigma, longest axis
-    6  A       ---     measured                        Exactly at the place, or the strongest light within three errors of it
-    7  F1      ---     signal_expected                 Signal to expect from the brightness
-    8  F1      ---     signal                          Light divided by its noise; blank: not measurable
-    9  F1      %       other_places_as_bright_percent  So many of 100 other places in the same images show as much
-   10  A       ---     remark                          Remark
+    4  A20     ---     place_for_utc                   Time for which the place holds, UTC
+  5-6  F5      deg     ra_deg, dec_deg                 The saved place, J2000, as seen from the telescope
+    7  I       ---     images                          Number of images
+    8  F1      arcsec  place_known_to_arcsec           Error of the place, 1 sigma, longest axis
+    9  A       ---     measured                        Exactly at the place, or the strongest light within three errors of it
+   10  F1      ---     signal_expected                 Signal to expect from the brightness
+   11  F1      ---     signal                          Light divided by its noise; blank: not measurable
+   12  F1      %       other_places_as_bright_percent  So many of 100 other places in the same images show as much
+   13  A       ---     remark                          Remark
+   14  A64     ---     sha256_of_saved_file            SHA-256 checksum of the file in which I saved the place; the file itself is not here
 ----------------------------------------------------------------------------------------------------------------
 Note: The first four looks missed my limit for a hit (at most 2 percent of other places as bright). The two dots that fitted one orbit were
     taken into it, so they are no proof. The next ten nights were for a test of all of them together, at exactly the calculated places;
-    other_nights.csv has a separate measurement of the same nights. August 30 and September 2, 2022 came a few hours later; their
-    places had been saved at the same time. February 8, 2003: a place saved later, for images that no search of mine had used; limits written down beforehand: signal at least 3.5, at least 35 percent of the light expected, at most 1 of 1,000
-    other places as bright.
+    other_nights.csv has a separate measurement of eight of these ten nights, not of April 30, 2003 and May 11, 2018.
+    August 30 and September 2, 2022 were measured later that morning; their places had been saved at the same time, and the light
+    exactly there was read only after the measuring.
+    February 8, 2003: a place saved later, from an orbit that also used the sighting of 2026, for images that no search of mine had used;
+    limits written down beforehand: signal at least 3.5, at least 35 percent of the light expected, at most 1 of 1,000 other places as bright.
 
 ================================================================================================================
-other_nights.csv: light at the calculated place on all other nights, 28 rows
+other_nights.csv: light at the calculated place on other nights, 28 rows
 ----------------------------------------------------------------------------------------------------------------
  Col   Format  Units   Label                    Explanation
 ----------------------------------------------------------------------------------------------------------------
@@ -233,7 +239,7 @@ ephemeris_2027.csv: where to look, every five days from January 5 to May 30, 202
   5-6  F2      arcsec  error_long_arcsec, error_short_arcsec  Long and short half axis of the error ellipse, 1 sigma
     7  I       deg     error_angle_deg                        Direction of the long axis, from north through east
   8-9  F3      "/min   motion_east, motion_north              Motion on the sky, east (times cos dec) and north
-   10  F1      mag     mag_r                                  Brightness in r to expect, good to a few tenths
+   10  F1      mag     mag_r                                  Brightness in r to expect, good to a few tenths; on the 17 other nights, it was 0.4 fainter on average
    11  I       arcmin  from_jupiter_arcmin                    Distance from Jupiter on the sky
 ----------------------------------------------------------------------------------------------------------------
 

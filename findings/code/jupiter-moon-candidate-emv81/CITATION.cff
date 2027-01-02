@@ -6,12 +6,12 @@ title: "EMv81, a candidate moon of Jupiter in the Himalia group: positions from 
 authors:
   - family-names: Magvas
     given-names: "Eric"
-version: "2027-01-01"
+version: "2027-01-02"
 date-released: "2027-01-01"
 license: CC-BY-4.0
 url: "https://skydex.org/jupiter-moon-candidate-emv81"
 repository-code: "https://github.com/dexes-org/skydex/tree/main/findings/code/jupiter-moon-candidate-emv81"
-abstract: "Ten positions of a candidate satellite of Jupiter (r = 24.3) on five nights from 2003 to 2022, measured in public images from the Canada-France-Hawaii Telescope and the Dark Energy Camera, one orbit through them, the names of the 23 exposures, and every test. The only earlier report, two positions by others on January 21, 2026 (tracklet j3124c3), lies on the orbit."
+abstract: "Ten positions of a candidate satellite of Jupiter (r = 24.3) on five nights from 2003 to 2022, measured in public images from the Canada-France-Hawaii Telescope and the Dark Energy Camera, one orbit through them, the names of the 23 exposures, and the tests that the page names. The only earlier report, two positions by others on January 21, 2026 (tracklet j3124c3), lies 0.6 arcsec from the orbit."
 keywords:
   - "Jovian satellites"
   - "Irregular satellites"
