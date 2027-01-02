@@ -23,9 +23,9 @@ images:
   - src: "findings/assets/jupiter-forty-one-moon-candidates/emv36-nine-nights.webp"
     label: "EMv36 where its orbit puts it, on nine nights from 2001 to 2022; 12 arcsec per window"
   - src: "findings/assets/jupiter-forty-one-moon-candidates/emv36-beside.webp"
-    label: "Control: the same nine nights, 18 arcsec beside EMv36. Nothing in the middle; the bright spots are stars"
+    label: "Control: the same nine nights, 18 arcsec beside EMv36; 12 arcsec per window. Nothing in the middle; the bright spots are stars"
   - src: "findings/assets/jupiter-forty-one-moon-candidates/forty-one-moons.webp"
-    label: "All 41 on one night each, images added up along the path; 8 arcsec per window"
+    label: "All 41 on one night each, in the order of the table, row by row; images added up along the path; 8 arcsec per window"
   - src: "findings/assets/jupiter-forty-one-moon-candidates/emv29.webp"
     label: "EMv29: 2017-03-26, Blanco 4-m, Dark Energy Camera, 24 arcsec wide"
   - src: "findings/assets/jupiter-forty-one-moon-candidates/emv44.webp"
@@ -39,7 +39,7 @@ images:
   - src: "findings/assets/jupiter-forty-one-moon-candidates/emv63.webp"
     label: "EMv63: 2017-03-26, Blanco 4-m, Dark Energy Camera, 24 arcsec wide"
   crosshair: false
-  scale_label: North up, east left
+  scale_label: "North up, east left; width in each caption"
 coords:
   ra_deg: 358.6707404
   dec_deg: -1.7774975
@@ -166,7 +166,7 @@ summary_rows:
   dim: "the first three could not be tested by leaving out a season, but added up on 11, 1 and 5 unused nights that had not helped to find them, they show at 13, 6 and 5 times the noise; EMv27 is known only to 15 arcsec in January 2027; the orbit of EMv55 misses a sighting of 2024 by 0.6 arcsec"
 - label: "Seen in seasons that their orbits don't use"
   value: "30 of 34, at 3.6 to 12.2 times the noise"
-  dim: "light exactly at the calculated place, nothing searched; 177 nights, counted per object, none of which had helped to find it; EMv16 is too faint there, EMv17, EMv27 and EMv45 have only one or two poor nights"
+  dim: "light exactly at the calculated place, nothing searched; 177 nights, counted per object, none of which had helped to find it; EMv16 is too faint there, EMv17, EMv27 and EMv45 have only one or two poor nights in such seasons"
 - label: Size and orbit
   value: "about 1.5 to 3 km (1 to 2 miles) wide, nine months to two years per orbit"
   dim: width if they reflect 4% of the light
@@ -217,7 +217,7 @@ reproduce:
   - path: "findings/code/jupiter-forty-one-moon-candidates/flags.csv"
     label: "Seven positions that are less certain than their rows say"
   - path: "findings/code/jupiter-forty-one-moon-candidates/left_out_seasons.csv"
-    label: "Every season left out once and searched for: what was found, and how rare such light is"
+    label: "One season left out and searched for (127 of the 161 could be tested): what was found, and how rare such light is"
   - path: "findings/code/jupiter-forty-one-moon-candidates/season_paths.py"
     label: "Calculates the searched paths of that test again, and how many tests a random path would pass"
   - path: "findings/code/jupiter-forty-one-moon-candidates/tracklets.csv"
@@ -231,7 +231,7 @@ reproduce:
   - path: "findings/code/jupiter-forty-one-moon-candidates/unused_light.py"
     label: "How much light the objects show on those nights, and how much my choice of nights explains"
   - path: "findings/code/jupiter-forty-one-moon-candidates/nights_left_out.csv"
-    label: "The 307 nights that I measured and did not use, with the reasons"
+    label: "The 307 nights on which I tried to measure positions and used none, with the reasons"
   - path: "findings/code/jupiter-forty-one-moon-candidates/search_test.csv"
     label: "How complete the search is: 399 artificial moons by brightness, planted and found"
   - path: "findings/code/jupiter-forty-one-moon-candidates/known_objects.csv"
@@ -264,14 +264,14 @@ reproduce:
     label: How to cite
   - path: "findings/code/jupiter-forty-one-moon-candidates/acknowledgments.txt"
     label: "Acknowledgments that the archives ask for"
-  data_inputs: "Needs Python 3.9 or later with numpy, scipy, astropy and jplephem, and JPL's planet file de440s.bsp (33 MB, https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
+  data_inputs: "Needs Python 3.9 or later with numpy, scipy, astropy and jplephem, and JPL's planet file de440s.bsp in the same folder as the programs (33 MB, https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp). The images are in the NOIRLab Astro Data Archive and at the Canadian Astronomy Data Centre, under the names in images.csv"
 credit:
-  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94 and 11AD91 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135"
+  observed_by: "Dark Energy Camera on the Víctor M. Blanco 4-meter Telescope: based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. Canada-France-Hawaii Telescope: programs 03AC17, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94 and 11AD91 (PI: C. Veillet), 03AH55 (PI: S. Sheppard), h43a (PI: D. Jewitt) and 03ALP3 (CFHT Legacy Survey). Suprime-Cam on the Subaru Telescope: programs o01329, o02323, o04230, o09135. The programs of the nights that I measured and that none of these orbits uses are named in acknowledgments.txt"
   measured_by: Eric Magvas
   found_by: "Eric Magvas. EMv10, EMv30, EMv49, EMv55 and EMv57 were published first by Edward Ashton, Matthew Beaudoin and Brett Gladman, in 2020. Anton Sibilev found EMv21, EMv25, EMv26, EMv36 and EMv46 independently. For 18 of the 41, Eric Magvas's first orbit over several years came with one or more tracklets by other observers from the Minor Planet Center's public file. The 58 tracklets on the paths come from observers at Cerro Tololo (codes 807 and W84), Las Campanas (269 and 304) and Maunakea (568, T09 and T14); by their program codes, 45 of them seem to come from Scott Sheppard's surveys. By their labels, JMRDS07 (EMv53) and JMRDS27 (EMv45) are sightings by Sam Deen, Maia K, K Ly and Aditya Singh, the team that published the JMRD candidates, and S339822 (EMv49) and S119926 (EMv55) are sightings by Ashton, Beaudoin and Gladman. LyJ1801 (EMv36) is one label on four nights of 2018, so its observers had already followed that object"
 data:
   survey: "Dark Energy Camera (Blanco 4-meter Telescope), Canada-France-Hawaii Telescope and Suprime-Cam (Subaru Telescope)"
-  release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2022"
+  release: "Public images from the NOIRLab Astro Data Archive and the Canadian Astronomy Data Centre, 2001 to 2023 (positions: 2001 to 2022)"
   usage_rules: "Public archive data. Only positions, image names and small processed pictures are included. The lines that the archives ask for are in acknowledgments.txt"
 known_check:
   date: "2026-12-31"
@@ -321,14 +321,14 @@ I found 41 faint objects in public telescope images that may be new moons of Jup
 Jupiter probably has about 600 backward-moving moons wider than 0.8 km, give or take a factor of two ([Ashton et al. 2020](https://doi.org/10.3847/PSJ/abad95)). Scott Sheppard's surveys, which took the images behind more than half of my positions, also showed many moons fainter than magnitude 24 that still lacked good orbits ([2018](https://doi.org/10.3847/2515-5172/aadd15), [2023](https://doi.org/10.3847/2515-5172/acd766)).
 
 ## Methods
-I searched images from the Blanco and Canada-France-Hawaii telescopes (2001 to 2022) for dots that move from night to night like a moon of Jupiter. For 23 of the 41, dots from two or more years fit one orbit; the other 18 orbits began with a sighting by others. I then looked for each object on other nights, also in Subaru images, within about 0.9 arcsec of the place that all sightings give, those by others included, and measured two positions per night against Gaia stars. The final orbits use only my positions. The groups are families of moons on similar orbits, assigned by average orbits as in [Brozović and Jacobson 2017](https://doi.org/10.3847/1538-3881/aa5e4d); in the chart, most candidates lie among the known ones.
+I searched images from the Blanco and Canada-France-Hawaii telescopes (2001 to 2022) for dots that move from night to night like a moon of Jupiter. For 23 of the 41, dots from two or more years fit one orbit; the other 18 orbits began with a sighting by others. I then looked for each object on other nights, also in Subaru images, within about 0.9 arcsec of the place that all sightings give, those by others included, and measured two positions per night against Gaia stars. The final orbits use only my positions. The groups are families of moons on similar orbits ([Brozović and Jacobson 2017](https://doi.org/10.3847/1538-3881/aa5e4d)). I assigned them by average orbits, with limits of my own (`mean_orbits.py`); Pasiphae means every backward moon outside the Carme and Ananke groups. In the chart, most candidates lie among the known ones.
 
 ## Results
-**Seen in seasons that their orbits don't use.** For 34 of the 41, I have images from seasons (usually all nights of one year) that their orbits don't use and that had not helped me to find them. I took the light exactly at the calculated place, without searching, and added up all those nights. 30 of the 34 show, at 3.6 to 12.2 times the noise. EMv16 is weaker there (2.8 where 5.3 is expected), and for EMv17, EMv27 and EMv45 one or two poor nights each are too little.
+**Seen in seasons that their orbits don't use.** For 34 of the 41, I have images from seasons (usually all nights of one year) that their orbits don't use. I used only nights that had not helped me to find the object; two of EMv55 lie two and three days from one that had (`README.md`). I took the light exactly at the calculated place, without searching, and added up all those nights. 30 of the 34 show, at 3.6 to 12.2 times the noise. EMv16 is weaker there (2.8 where 5.3 is expected), and for EMv17, EMv27 and EMv45 one or two poor nights each are too little.
 
-**Same light with one season left out.** I left out one season of an object and searched its images along every path near the orbit in the table that the other seasons allow, out to twice their error. In all 68 tests that could fail, for 34 objects, the strongest light lay within 1 arcsec of my positions. That shows only that nothing brighter lies on those paths; a chance spot that I had accepted would nearly always pass, too. But light that strong is rare: in 60 of the 68, none of 20,000 overlapping searches nearby found as much. For a single night, that means a chance below about 1 in 10 to 1 in 1,000 (`README.md`).
+**Same light with one season left out.** I left out one season of an object and searched its images along every path near the orbit in the table that the other seasons allow, out to twice their error. In all 68 tests that could fail, for 34 objects, the strongest light lay within 1 arcsec of my positions. That shows only that nothing brighter lies on those paths; a chance spot that I had accepted would nearly always pass, too. But light that strong is rare: in 60 of the 68, none of 20,000 overlapping searches nearby found as much. For a single night, that means a chance below about 1 in 10 to 1 in 1,000 (`README.md`). In an earlier run, two tests had failed, both for 2003: EMv13 lay outside the searched paths, and for EMv25, stronger light lay 13 arcsec away. Later I added one more night to each of these two orbits. Now EMv25 passes, because that path is ruled out, and EMv13 is known so well that its test can no longer fail.
 
-**Sightings by others from later years also lie on 38 of the orbits.** Nearly all seem to come from Scott Sheppard's surveys, from 2021 to January 2026. I found or extended 33 of the 38 orbits with such sightings, so they test only five: EMv49, EMv52, EMv55, EMv57 and EMv63 (found both with and without). Of the 19 positions for these five, 17 fit within the errors; the two of EMv55 lie 0.6 arcsec off, where 0.2 is expected. All but two of the 166 positions lie within 2.2 arcsec; those two fit another candidate, JMRD241, as [Anton Sibilev](https://skydex.org/jmrd-jovian-moons-2001-2026#followup-jmrd241-jcc8sep) had found.
+**Sightings by others from later years also lie on 38 of the orbits.** Nearly all seem to come from Scott Sheppard's surveys, from 2021 to January 2026. I found or extended 33 of the 38 orbits with such sightings, so they test only five: EMv49, EMv52, EMv55, EMv57 and EMv63 (found both with and without). Of the 19 positions for these five, 17 fit within the errors; the two of EMv55 lie 0.6 arcsec off, where 0.2 is expected. All but two of the 166 positions lie within 2.2 arcsec; those two fit another candidate, JMRD241, as [Anton Sibilev](https://skydex.org/jmrd-jovian-moons-2001-2026#followup-jmrd241-jcc8sep) had found. One more, of October 16, 2022 (K1047c8), lies 2.0 arcsec from EMv50, where the place is known to 0.3; it may not belong to it.
 
 **Checked by others.** Anton Sibilev found five of the 41 in a separate search ([follow-up](https://skydex.org/jupiter-forty-one-moon-candidates#followup-moonsearch-five-jupiter-arcs)). Of the 37 positions from that search, all on nights I had not used, 30 lie within 0.5 arcsec of my orbits. The other seven, all of EMv26, lie 2 to 8 off, within the error of my orbit there; Sibilev's orbit, from 2003 to 2024, is the better one for finding it. The [Jovian Moon Hunt](https://github.com/thunkii/jovian-moon-hunt) fitted all 41 again, with most of my positions.
 
@@ -384,7 +384,7 @@ Axis (half the length of the orbit), inclination (above 90°: backward) and ecce
 The weak points:
 
 - **Help from others:** 18 of the 41 orbits began with a sighting by others (*), and 18 more were extended with them.
-- **EMv55:** a sighting by others on December 2, 2024 (j3c024b) and my night of December 11, 2001 don't fit one orbit well (chance 0.1 in 100). Without that night, everything else does, and the path would be 12 years long, not 21. Light on ten nights that I didn't use favors the orbit in the table: 6.4 times the noise at its place, 3.7 at the other.
+- **EMv55:** a sighting by others on December 2, 2024 (j3c024b) and my night of December 11, 2001 don't fit one orbit well (chance 0.1 in 100). Without that night, everything else does, and the path would be 12 years long, not 21. Light on ten nights that the orbit in the table doesn't use favors it: at its place, 6.4 times the noise where 7.6 is expected; at the place of the other orbit, 4.2 where 6.8 is expected. Without April 12, 2018, the only one of these nights that had helped me to find EMv55, it is 5.4 of 6.8 against 2.6 of 6.0.
 - **Depending on one season:** for 14 objects, another orbit would also fit if one season were missing (list in `README.md`). EMv17 and EMv66 are followed only from 2017 to 2019.
 - **Worst fits:** EMv17 and EMv36; misfits this large happen by chance 1.5% and 1.7% of the time.
 - **Faint:** 41 of my 476 positions are less than 3.5 times as strong as the noise. I rejected 307 more nights, 193 as too faint and six that lay 3 to 5 times their error from the orbit.
@@ -399,3 +399,7 @@ The weak points:
 - January 1, 2027: the page now also names Anton Sibilev, who found five others of the 41 independently, and the leaders of the programs at the Canada-France-Hawaii Telescope. New, too: most of the sightings by others seem to come from Scott Sheppard's surveys, and jcc8sep of September 3, 2021 fits JMRD241, as Anton Sibilev had found. No position and no orbit changes.
 - January 1, 2027: by their program codes, 45 of the 58 sightings by others, on 39 of the paths, seem to come from Scott Sheppard's surveys, not 44 on 38. K705520 was missing in my count.
 - January 1, 2027: new text and new files. The table now gives average orbits instead of those of one day, March 26, 2017. The widths in the files are about a tenth smaller, because I now correct more exactly for the angle of the sunlight (phase angle). Added: the search with one season left out, the later sightings by others, the unused nights, the test with artificial moons, the check with JPL's Horizons and the positions for 2027. Also new: `flags.csv`, with the uncertain positions named above and one more: the first position of EMv57 on October 2, 2010, whose two exposures disagree by 0.7 arcsec. My name now stands without the middle name. My positions and orbits have not changed.
+- January 2, 2027: one number in the weak point of EMv55 was wrong. The light at the place of the other orbit is 4.2 times the noise, not 3.7: I had divided it by the noise at the first place. The page had also said that I hadn't used these ten nights, but one of them had helped me to find EMv55; the sums without it are new. Another doubt is new, too: one position of October 16, 2022 (K1047c8) may not belong to EMv50. No position and no orbit has changed.
+- January 2, 2027: the credits named only the observing programs behind the positions. Nine more, whose images I measured or looked at on nights that none of these 41 orbits uses, are named now in `acknowledgments.txt`: 01BF2b, 03AE99, 03BC10, 07AL03, 11BD92, o02337, 2015A-0371, 2019A-0305 and 2021B-0332. Those of 11BD92 (PI: C. Veillet) had also helped me to find EMv55.
+- January 2, 2027: smaller additions. The page now says that two tests with one season left out had failed in an earlier run; until now, only the README did. It also says that the limits of the groups are my own. New in the README: the ten nights of EMv55, more positions of EMv10 and EMv26 that others list, and how far Horizons' places lie from `ephemeris_2027.csv`. The links in `horizons.csv` now give degrees. Skydex no longer draws a white scale line over the pictures; it had no number, and the pictures have different scales.
+- January 2, 2027: the unused nights, told more exactly. I had left out two cases because of their signal, by a rule that came after the first runs: EMv27 on April 12, 2018 and EMv31 on March 26, 2003. With the first one, EMv27 would show at 2.2 times the noise on the unused nights that had not helped to find it, not at 5.2 (8.1 and 7.8 expected). Two cases of EMv55 in another season lie only days from a night that had helped to find it. And the README had said of all 41 that the calculated places come from my positions and the sightings by others together; for EMv24, EMv49, EMv52, EMv53, EMv55, EMv56, EMv57 and EMv63, they come from my positions alone.

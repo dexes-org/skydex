@@ -150,6 +150,13 @@ elsewhere = [r for r in unused if int(r["days_to_orbit_night"]) > 120 and r["hel
 days_of = defaultdict(set)
 for r in every:
     days_of[re.match(r"EMv\d+", r["trkSub"])[0]].add(date.fromisoformat(r["obsTime"][:10]))
+helpful = {(r["object"], r["night_utc"]) for r in unused if r["helped_to_find"] == "yes"}
+tied = [r for r in elsewhere if any(n == r["object"] and abs((date.fromisoformat(r["night_utc"]) - date.fromisoformat(d)).days) <= 120 for n, d in helpful)]      # only days or weeks from a night that had helped to find the same object
+free = [r for r in elsewhere if r["object"] == "EMv55" and r not in tied]
+pairs = lambda n, every: [(float(r["signal_found"]), float(r["signal_expected"])) for r in unused if r["object"] == n and (every or r["helped_to_find"] != "yes")]
+added = lambda p: (sum(a * b for a, b in p) / math.sqrt(sum(b * b for _, b in p)), math.sqrt(sum(b * b for _, b in p)))
+case = {"EMv27": [(-12.38, 1.86)], "EMv31": [(-15.56, 0.72)]}                 # the two cases that README.md names and the table leaves out
+every_pair = [(float(r["signal_found"]), float(r["signal_expected"])) for r in unused]
 gaps = all(int(r["days_to_orbit_night"]) == min(abs((date.fromisoformat(r["night_utc"]) - d).days) for d in days_of[r["object"]]) for r in unused)
 alone_there = all(abs((date.fromisoformat(r["night_utc"]) - date.fromisoformat(q["time_utc"][:10])).days) > 120 for r in elsewhere for q in others if q["object"] == r["object"])
 due = {n: math.sqrt(sum(float(r["signal_expected"]) ** 2 for r in elsewhere if r["object"] == n)) for n in sorted({r["object"] for r in elsewhere}, key=lambda n: int(n[3:]))}
@@ -193,7 +200,7 @@ checks = [
     ("%d of the %d move backward" % (backward, len(orbits)), "mean_orbits.csv: mean_i_deg over 90"),
     ("%s of the %d lie outside the range of the known Carme moons, EMv35 by %.1f million km" % (word[len(edge)], groups["Carme"], float(own["EMv35"]["mean_a_million_km"]) - max(float(r["mean_a_million_km"]) for r in carme)), "mean_orbits.csv: " + ", ".join(edge)),
     ("%d of %d, at %.1f to %.1f times the noise" % (len(shown), len(due), min(light[n] for n in shown), max(light[n] for n in shown)), "unused_nights.csv: days_to_orbit_night over 120"),
-    ("%d nights, counted per object, none of which had helped to find it; EMv16 is too faint there, EMv17, EMv27 and EMv45 have only one or two poor nights" % len(elsewhere) if {n: sum(r["object"] == n for r in elsewhere) for n in due if n not in shown} == {"EMv16": 4, "EMv17": 1, "EMv27": 2, "EMv45": 1} else "?", "unused_nights.csv: days_to_orbit_night over 120"),
+    ("%d nights, counted per object, none of which had helped to find it; EMv16 is too faint there, EMv17, EMv27 and EMv45 have only one or two poor nights in such seasons" % len(elsewhere) if {n: sum(r["object"] == n for r in elsewhere) for n in due if n not in shown} == {"EMv16": 4, "EMv17": 1, "EMv27": 2, "EMv45": 1} else "?", "unused_nights.csv: days_to_orbit_night over 120"),
     ("all %d, and %d of them also %s years after the last image I used; only %s of these %d orbits were made without them" % (len(orbits), len(again), span([float(r["years_after"]) for r in later], "%.1f"), word[len(again - began - then)], len(again)), "tracklet_positions.csv, tracklets.csv: used_for"),
     ("nearly all of the %d seem to come from Scott Sheppard's surveys; median distance %.2f arcsec; none of %d false orbits" % (len(again), median(map(distance, near)), made_up) if 0.9 * len(near) < sum((r["object"], r["tracklet"]) in survey for r in near) else "?", "tracklet_positions.csv, tracklets.csv, orbits.csv (20 shifts of each orbit, without whole turns)"),
     (", ".join(sorted({r["object"] for r in outside}, key=lambda n: int(n[3:]))), "outside_positions.csv: objects"),
@@ -208,6 +215,7 @@ checks = [
     ("For %d of the %d, dots from two or more years fit one orbit; the other %d orbits began with a sighting by others" % (len(orbits) - len(helped), len(orbits), len(helped)), "tracklets.csv: used_for"),
     ("two positions per night" if set(Counter(r["trkSub"] for r in every).values()) == {2} else "?", "positions_*.psv: every label twice"),
     ("telescopes (%s)" % span([int(r["obsTime"][:4]) for c in ("W84", "T14") for r in mine[c]]), "positions_blanco.psv, positions_cfht.psv"),
+    ("EMv27 would show at %.1f times the noise on the unused nights that had not helped to find it, not at %.1f (%.1f and %.1f expected)" % (added(pairs("EMv27", False) + case["EMv27"])[0], added(pairs("EMv27", False))[0], added(pairs("EMv27", False) + case["EMv27"])[1], added(pairs("EMv27", False))[1]), "unused_nights.csv, and the case of EMv27 as README.md gives it"),
     ("For %d of the %d, I have images from seasons" % (len(due), len(orbits)), "unused_nights.csv: days_to_orbit_night over 120"),
     ("%d of the %d show, at %.1f to %.1f times the noise. EMv16 is weaker there (%.1f where %.1f is expected)" % (len(shown), len(due), min(light[n] for n in shown), max(light[n] for n in shown), light["EMv16"], due["EMv16"]), "unused_nights.csv: days_to_orbit_night over 120"),
     ("In all %d tests that could fail, for %d objects, the strongest light lay within 1 arcsec of my positions" % (len(could_fail), len(covered)) if len(passed) == len(could_fail) else "?", "left_out_seasons.csv"),
@@ -252,6 +260,8 @@ more = [
     ("would make only %.2f of the %d tests fail" % (fails, len(could_fail)), "left_out_seasons.csv: as_strong_of_20000"),
     ("%d of the %d cases in unused_nights.csv, of %d objects on %d nights, lie more than 120 days" % (len(elsewhere), len(unused), len(due), len({r["night_utc"] for r in elsewhere})) if gaps else "?", "unused_nights.csv: days_to_orbit_night over 120; gaps counted from positions_*.psv"),
     ("%d of the %d show at %.1f to %.1f times the noise. EMv16 shows at %.1f where %.1f is expected (four nights), EMv17 at %.1f of %.1f and EMv45 at %.1f of %.1f (one night each), EMv27 at %.1f of %.1f (two nights). All together show %.0f%% of the expected light" % (len(shown), len(due), min(light[n] for n in shown), max(light[n] for n in shown), light["EMv16"], due["EMv16"], light["EMv17"], due["EMv17"], light["EMv45"], due["EMv45"], light["EMv27"], due["EMv27"], share), "unused_nights.csv: days_to_orbit_night over 120"),
+    ("Two of the %d cases lie close to such a night: EMv55 on March 23 and 24, 2017, three and two days from March 26. Without these two, EMv55 shows at %.1f times the noise (%.1f expected), not %.1f (%.1f); it stays %d of %d" % (len(elsewhere), sum(float(r["signal_found"]) * float(r["signal_expected"]) for r in free) / math.sqrt(sum(float(r["signal_expected"]) ** 2 for r in free)), math.sqrt(sum(float(r["signal_expected"]) ** 2 for r in free)), light["EMv55"], due["EMv55"], len(shown), len(due)) if [(r["object"], r["night_utc"]) for r in tied] == [("EMv55", "2017-03-23"), ("EMv55", "2017-03-24")] and ("EMv55", "2017-03-26") in helpful else "?", "unused_nights.csv: helped_to_find"),
+    ("With both cases, EMv27 would show at %.1f times the noise (%.1f expected), not %.1f (%.1f), and without the nights that had helped to find it at %.1f (%.1f), not %.1f (%.1f); EMv31 at %.1f (%.1f), not %.1f (%.1f). All 41 together would still show %.0f%%" % (*added(pairs("EMv27", True) + case["EMv27"]), *added(pairs("EMv27", True)), *added(pairs("EMv27", False) + case["EMv27"]), *added(pairs("EMv27", False)), *added(pairs("EMv31", True) + case["EMv31"]), *added(pairs("EMv31", True)), 100 * added(every_pair + case["EMv27"] + case["EMv31"])[0] / added(every_pair + case["EMv27"] + case["EMv31"])[1]), "unused_nights.csv, and the two cases as README.md gives them"),
     ("%s and %s have no such night" % (", ".join(sorted({r["object"] for r in orbits} - set(due), key=lambda n: int(n[3:]))[:-1]), sorted({r["object"] for r in orbits} - set(due), key=lambda n: int(n[3:]))[-1]), "unused_nights.csv: days_to_orbit_night over 120"),
     ("No sighting by others falls into these seasons either" if alone_there else "?", "tracklet_positions.csv"),
     ("in %d of these %d tests, none of 20,000 was as strong" % (sum(r["as_strong_of_20000"] == "0" for r in could_fail), len(could_fail)), "left_out_seasons.csv"),
@@ -269,12 +279,12 @@ more = [
     ("By their program codes, %d of the %d, on %d of the paths, seem to come from Scott Sheppard's surveys" % (len(survey), len(tracklets), len({n for n, t in survey})), "tracklets.csv: program_code"),
     ("Of the %d later positions, %d lie within %.1f arcsec" % (len(later), len(near), max(map(distance, near))), "tracklet_positions.csv"),
     ("%d good positions of %d asteroids (r = %s," % (len(good_ones), len({r["asteroid"] for r in good_ones}), span([float(r["mag_r"]) for r in good_ones if r["mag_r"]], "%.1f")), "known_objects.csv"),
-    ("%d good positions of %d asteroids (r = %s," % (len(good_ones), len({r["asteroid"] for r in good_ones}), span([float(r["mag_r"]) for r in good_ones if r["mag_r"]], "%.1f")), "known_objects.csv"),
     ("The %s from the Subaru Telescope lie %.2f arcsec too far east on average" % (word[sum(r["station"] == "T09" for r in good_ones)], sum(float(r["east_arcsec"]) for r in good_ones if r["station"] == "T09") / sum(r["station"] == "T09" for r in good_ones)), "known_objects.csv"),
     ("in %s a stationary source covers it" % word[sum("covers" in r["result"] for r in blind)], "left_out_seasons.csv"),
     ("%d cases, %d different nights. %d of them are also among the rejected nights, %d of these because they were too faint" % (len(unused), len({r["night_utc"] for r in unused}), len(both), len(both & {(r["object"], r["night_utc"]) for r in weak})), "unused_nights.csv, nights_left_out.csv"),
     ("%d of %d at r = 23.2 to 23.6, %d of %d to 24.0, %d of %d to 24.4, %d of %d to 24.8 and none of %d fainter ones" % (test[0][3], test[0][2], test[1][3], test[1][2], test[2][3], test[2][2], test[3][3], test[3][2], test[4][2]) if test[4][3] == 0 else "?", "search_test.csv"),
-    ("the %d nights that I measured and did not use" % len(left_out), "nights_left_out.csv"),
+    ("the %d nights on which I tried to measure positions and used none, with the reasons; %d of them could not be measured" % (len(left_out), sum(not (r["signal_1"] + r["signal_2"] + r["signal_at_place"]).strip() for r in left_out)), "nights_left_out.csv"),
+    ("the two positions of October 15, 2022 lie within 0.2 arcsec of the orbit, but the one of October 16 lies %.1f arcsec off" % distance(next(r for r in others if r["tracklet"] == "K1047c8" and r["time_utc"][:10] == "2022-10-16")) if max(distance(r) for r in others if r["tracklet"] == "K1047c8" and r["time_utc"][:10] == "2022-10-15") < 0.2 else "?", "tracklet_positions.csv: K1047c8"),
 ]
 wrong = 0
 by_name = {r["object"]: r for r in orbits}
@@ -297,5 +307,5 @@ print("\n%d of %d agree." % (len(checks) + len(more) - wrong, len(checks) + len(
 print("""Not in these files: that Jupiter has 8 known inner moons (JPL); the estimate of 600 moons and the list of 2020 (Ashton et al.
 2020); that none of the false orbits matched anything and that other orbits would fit; what is expected for the later positions, and
 the weak point of EMv55; that two tests failed at first (all in README.md); what Horizons answers for EMv52
-(open the link; the distance is counted from the two places on the page); what the Jovian Moon Hunt fitted; which images belong to Scott Sheppard's programs (archive).""")
+(open the link; the distance is counted from the two places on the page); what the Jovian Moon Hunt fitted, and its positions of EMv10 and EMv26 that are not in the center's file; how far Horizons and ephemeris_2027.csv differ (open the links in horizons.csv); which images belong to Scott Sheppard's programs (archive).""")
 sys.exit(1 if wrong else 0)

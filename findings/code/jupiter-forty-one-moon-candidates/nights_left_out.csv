@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Nights on which I measured an object and did not use it, each with its main reason. signal_1, signal_2: light divided by noise of the two positions; signal_at_place: the same for the whole night exactly at the place that the orbit gives; signal_expected: from the brightness. Blank: not measured. A night that runs over midnight UT has the date on which it ends.
+# Copyright (c) 2026 Mars Projects LLC. CC BY 4.0. Nights on which I tried to measure positions of an object and used none, each with its main reason. signal_1, signal_2: light divided by noise of the two positions; signal_at_place: the same for the whole night exactly at the place that the orbit gives; signal_expected: from the brightness. Blank: not measured. A night that runs over midnight UT has the date on which it ends.
 object,night_utc,signal_1,signal_2,signal_at_place,signal_expected,reason
 EMv9,2003-02-24,2.8,3.9,,,S/N below 3 in one of the two positions
 EMv9,2003-02-27,3.9,3.7,,,the two positions disagree by 0.72 arcsec

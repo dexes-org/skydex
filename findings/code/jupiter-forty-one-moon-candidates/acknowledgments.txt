@@ -4,13 +4,13 @@ Acknowledgments that the archives ask for.
 
 Canada-France-Hawaii Telescope and Canadian Astronomy Data Centre
 
-Based on observations obtained with MegaPrime/MegaCam, a joint project of CFHT and CEA/DAPNIA, at the Canada-France-Hawaii Telescope (CFHT) which is operated by the National Research Council (NRC) of Canada, the Institut National des Science de l'Univers of the Centre National de la Recherche Scientifique (CNRS) of France, and the University of Hawaii. The images of December 2001 (program h43a) were taken with the CFH12K camera at the same telescope. The observations at the Canada-France-Hawaii Telescope were performed with care and respect from the summit of Maunakea which is a significant cultural and historic site.
+Based on observations obtained with MegaPrime/MegaCam, a joint project of CFHT and CEA/DAPNIA, at the Canada-France-Hawaii Telescope (CFHT) which is operated by the National Research Council (NRC) of Canada, the Institut National des Science de l'Univers of the Centre National de la Recherche Scientifique (CNRS) of France, and the University of Hawaii. The images behind the positions belong to programs 03AC17, 09BD94 and 16BP06 (PI: B. Gladman), 10AD95, 10BD94 and 11AD91 (PI: C. Veillet), 03AH55 (PI: S. Sheppard) and h43a (PI: D. Jewitt; December 2001, taken with the CFH12K camera at the same telescope), and to the Canada-France-Hawaii Telescope Legacy Survey, a collaborative project of NRC and CNRS (03ALP3; February 24, 2003). I also measured images that none of these orbits uses (unused_nights.csv, nights_left_out.csv): those of programs 01BF2b (PI: B. Gladman; November 9, 2001, CFH12K camera), 03BC10 (PI: B. Gladman; December 24 and 25, 2003) and 11BD92 (PI: C. Veillet; August 31 to September 5, 2011; three of these nights had helped me to find EMv55), engineering images of March 5, 2003 (03AE99), and images of the Legacy Survey (07AL03; July 29 and 30, 2007). The observations at the Canada-France-Hawaii Telescope were performed with care and respect from the summit of Maunakea which is a significant cultural and historic site.
 
 This research used the facilities of the Canadian Astronomy Data Centre operated by the National Research Council of Canada with the support of the Canadian Space Agency.
 
 Subaru Telescope
 
-Based in part on data collected at the Subaru Telescope, which is operated by the National Astronomical Observatory of Japan.
+Based in part on data collected at the Subaru Telescope, which is operated by the National Astronomical Observatory of Japan. The images behind the positions belong to programs o01329, o02323, o04230 and o09135 (observers in the image headers: Jewitt for o02323; Kleyna, Scoville, Ajiki, Koda and Grav for o04230; Sheppard and Trujillo for o09135; those of o01329 name no person). On March 6, 2003, a night that the orbits don't use, I also measured images of program o02337 (observer: Jewitt).
 
 Dark Energy Camera and NSF NOIRLab
 
@@ -20,10 +20,14 @@ This project used data obtained with the Dark Energy Camera (DECam), which was c
 
 The Collaborating Institutions are Argonne National Laboratory, the University of California at Santa Cruz, the University of Cambridge, Centro de Investigaciones Enérgeticas, Medioambientales y Tecnológicas–Madrid, the University of Chicago, University College London, the DES-Brazil Consortium, the University of Edinburgh, the Eidgenössische Technische Hochschule (ETH) Zürich, Fermi National Accelerator Laboratory, the University of Illinois at Urbana-Champaign, the Institut de Ciències de l’Espai (IEEC/CSIC), the Institut de Física d’Altes Energies, Lawrence Berkeley National Laboratory, the Ludwig-Maximilians Universität München and the associated Excellence Cluster Universe, the University of Michigan, NSF NOIRLab, the University of Nottingham, the Ohio State University, the OzDES Membership Consortium, the University of Pennsylvania, the University of Portsmouth, SLAC National Accelerator Laboratory, Stanford University, the University of Sussex, and Texas A&M University.
 
-Based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation.
+Based on observations at NSF Cerro Tololo Inter-American Observatory, a program of NOIRLab (NOIRLab Prop. ID 2017A-0367, 2018A-0393, 2021B-0332 and 2022A-246202; PI: S. Sheppard; Prop. ID 2019A-0915 and 2019B-1010; PI: J. Peña; Prop. ID 2015A-0371; PI: A. Rest; Prop. ID 2019A-0305; PI: A. Drlica-Wagner), which is managed by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the U.S. National Science Foundation. On nights that no orbit uses, I measured or looked at images of 2015A-0371 (April 5, 2015), 2019A-0305 (August 18, 2021 and October 25, 2023) and 2021B-0332 (August 31, 2021).
 
 Raw imaging data were processed with the DECam Community Pipeline (Valdes 2014).
 
 Gaia
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia (https://www.cosmos.esa.int/gaia), processed by the Gaia Data Processing and Analysis Consortium (DPAC, https://www.cosmos.esa.int/web/gaia/dpac/consortium). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement.
+
+Minor Planet Center
+
+This research has made use of data and services provided by the International Astronomical Union's Minor Planet Center. The tracklets in tracklets.csv belong to their observers.
