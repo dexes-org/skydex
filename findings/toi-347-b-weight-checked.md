@@ -2,7 +2,7 @@
 id: toi-347-b-weight-checked
 name: "TOI-347 b"
 short_description: "A third look at the weight of TOI-347 b agrees with two earlier ones: 0.67 Jupiters, in blue and in red light"
-claim: "Public HARPS velocities from 7 nights move in phase with the TESS transits of TOI-347.01 with a semi-amplitude of 82.5 ± 2.8 m/s. TOI-347 b therefore has a mass of 0.67 (0.61 to 0.72) Jupiters (212 Earths). This agrees with two earlier public values, 0.65 (orbitlight) and 0.70 (Erik Roske)."
+claim: "Public HARPS velocities from 7 nights move in phase with the TESS transits of TOI-347.01 with a semi-amplitude of 82.5 ± 2.8 m/s. TOI-347 b therefore has a mass of 0.67 (0.61 to 0.72) Jupiters (212 Earths). This agrees with two earlier public values, 0.65 (orbitlight) and 0.70 (Edward Roske)."
 claim_type: measurement
 kind: exoplanet
 uat:
@@ -53,7 +53,7 @@ reproduce:
 credit:
   observed_by: "ESO La Silla (HARPS), programme 0103.C-0874(A); NASA TESS"
   measured_by: "Period and radius: the TESS team. Velocities and mass: Mrigank with AI models"
-  found_by: "The transits: TESS, listed as TOI-347.01. The mass: orbitlight and Erik Roske first; this check by Mrigank, with AI assistance (Claude)"
+  found_by: "The transits: TESS, listed as TOI-347.01. The mass: orbitlight and Edward Roske first; this check by Mrigank, with AI assistance (Claude)"
 data:
   survey: "HARPS, TESS"
   release: "Public data from the ESO archive and ExoFOP"
@@ -64,7 +64,7 @@ known_check:
     - "NASA Exoplanet Archive and ExoFOP"
     - "arXiv and DataCite"
     - "GitHub, Skydex, Sciscape, Hugging Face (orbitlight)"
-  result: "TOI-347.01 is listed as a TESS planet candidate. ExoFOP has a note by the HARPS and CORALIE team (Louise Nielsen) that a paper is in preparation. Orbitlight (October 2026) gives 0.65 Jupiters and Erik Roske (December 2026) 0.70 Jupiters, both before us. The team that took the spectra probably has its own value."
+  result: "TOI-347.01 is listed as a TESS planet candidate. ExoFOP has a note by the HARPS and CORALIE team (Louise Nielsen) that a paper is in preparation. Orbitlight (October 2026) gives 0.65 Jupiters and Edward Roske (December 2026) 0.70 Jupiters, both before us. The team that took the spectra probably has its own value."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -93,7 +93,7 @@ viewer_data:
 TESS saw something pass in front of this star every 4 days for only an hour. Two people weighed it before us, and a team has a paper in preparation. We measured the public spectra again in our own way and got the same weight, 0.67 Jupiters. This is the weight of a giant planet, and it no longer depends on one method.
 
 ## Introduction
-A dip of one hour means that the planet probably only grazes the edge of its star. Its size is then hard to know, and the weight is the best clue to what it is. The HARPS telescope in Chile looked at this star from July to September 2019, and its spectra are public. Orbitlight (October 2026) gives 0.65 Jupiters and Erik Roske (December 2026) 0.70 Jupiters, both before us.
+A dip of one hour means that the planet probably only grazes the edge of its star. Its size is then hard to know, and the weight is the best clue to what it is. The HARPS telescope in Chile looked at this star from July to September 2019, and its spectra are public. Orbitlight (October 2026) gives 0.65 Jupiters and Edward Roske (December 2026) 0.70 Jupiters, both before us.
 
 ## Methods
 We compared each public spectrum with the average of all spectra of the star. The shift between them gives the speed. Then we asked one question: does the star move at the times that the transits require? The period and the timing came from TESS and were not adjusted. The fit has a round orbit, extra scatter.
@@ -109,7 +109,7 @@ We compared each public spectrum with the average of all spectra of the star. Th
 | Density (water = 1) | uncertain |
 | Temperature, no greenhouse effect | 1,390 K |
 
-The weights so far: orbitlight (Hugging Face user phanerozoic, October 2026) 0.65 Jupiters, Erik Roske (December 2026) 0.70 (0.66 to 0.73), this work 0.67 (0.61 to 0.72).
+The weights so far: orbitlight (Hugging Face user phanerozoic, October 2026) 0.65 Jupiters, Edward Roske (December 2026) 0.70 (0.66 to 0.73), this work 0.67 (0.61 to 0.72).
 
 The scatter drops from 63 to 4 m/s once the planet is in the model. None of 300 shuffled sets of nights did as well, and leaving out any one night keeps the swing between 80 and 84 m/s. Blue light gives 83 ± 2 and red light 81 ± 6 m/s. The orbit fitted to six of the nights gives -69.2 m/s for the seventh, which shows -69.6. We had seen that night before, so this is not a blind test.
 
