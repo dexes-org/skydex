@@ -86,7 +86,7 @@ credit:
 data:
   survey: "DECam and CFHT MegaCam public archives"
   release: "OrbitSift-D25 (Zenodo 10.5281/zenodo.25800843)"
-  usage_rules: "CC BY 4.0. Its Gaia-based column, which is CC BY-NC, was not used."
+  usage_rules: "CC BY 4.0. Its Gaia-based column is CC BY-NC; we used it only to skip detections on known stars, and none of it is published here."
 known_check:
   date: "2027-01-02"
   sources:
