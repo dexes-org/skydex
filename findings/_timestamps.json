@@ -24074,6 +24074,10 @@
       "at": "2026-12-28T11:03:47Z",
       "sha": "4169910"
     },
+    "tic-26692196-orange-dwarf-eclipsing-pair/eclipses-run-early-and-late-with-gaias-orbit": {
+      "at": "2027-01-02T11:56:59Z",
+      "sha": "7608443"
+    },
     "tic-268944177-gaia-dr4-2014955323917666944-triple/third-star-is-the-bright-one": {
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
@@ -33427,7 +33431,10 @@
     "6795": "/toi-347-b-weight-checked",
     "6796": "/toi-6440-b-weighed",
     "6797": "/toi-6409-b-weighed",
-    "6798": "/toi-6596-b-weighed"
+    "6798": "/toi-6596-b-weighed",
+    "6799": "/eso-schmidt-plate-log-dates",
+    "6800": "/close-star-pairs-gaia-dr4-speeds-tess",
+    "6801": "/tic-26692196-orange-dwarf-eclipsing-pair#followup-eclipses-run-early-and-late-with-gaias-orbit"
   },
   "verifications": {
     "jws059": [

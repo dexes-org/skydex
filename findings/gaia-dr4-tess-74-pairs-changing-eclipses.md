@@ -113,7 +113,7 @@ known_check:
     - "VizieR catalogues by position and Gaia number"
     - "Zenodo, arXiv, Skydex, GitHub and web search"
     - "Public map of the Paradigma project"
-  result: "15 of the 74 changes had been reported by others since 10 December 2026 and are credited. For the other 59 no earlier report of the change was found. 57 of the 74 stars were already listed as eclipsing and 14 as candidates. SIMBAD and NASA ADS were not checked."
+  result: "15 of the 74 changes had been reported by others since 10 December 2026 and are credited. For the other 59 no earlier report of the change was found. As pairs, 70 of the 74 stars had been published before; no. 24 had only been marked as eclipsing by a neural network, unchecked (Kostov et al. 2025, table 2); for nos. 3, 5 and 12 we found no earlier listing as a pair. SIMBAD and NASA ADS were not checked in December 2026. On 2 January 2027 we compared all 74 stars by number and place with 67 whole lists kept on our side. Main lists not read: the SCoPe classes, the single months of TARS, some LAMOST and Zenodo tables, ExoFOP, the part of VSX without periods, and the full texts in NASA ADS."
 reported_to: "Zenodo doi:10.5281/zenodo.25590811"
 ---
 
@@ -209,3 +209,6 @@ The table gives the light lost in mid-eclipse, in percent of the brightness expe
 
 ## Discussion
 Gaia lists an outer orbit for 42 of the 74 pairs. At the best angle and with middle values for the masses, the third star is strong enough in 32 of them to tilt the orbit as fast as we see. In 8 it is strong enough only if the masses are favourable too, in one the result is unclear and in one the star looks too slow. For the other 32 pairs Gaia lists no outer orbit, so a third star cannot be tested. In ten pairs others had claimed or suggested a third star before us (named in table1_changing_pairs.csv). We have no spectra. The two programs use the same TESS images. Twelve pairs lie in crowded fields, where the test is weaker. If the fading goes on as in the last years, nos. 15, 34 and 51 lose their last eclipses between 2025 and 2028. A few spectra per pair could show the third star and give the masses.
+
+## Corrections
+- 2027-01-02: The page said that 57 of the 74 stars were already listed as eclipsing and 14 as candidates. 13 of those 14 (nos. 8, 11, 27, 30, 32, 47, 52, 57, 67, 68, 69, 71 and 72) are in the table of eclipsing binaries of Gaia DR4, so they count as published pairs. The count is now 70 published before, 1 marked only by a neural network (no. 24) and 3 not found as pairs. What we report here, the change of the eclipses, and its count of 59 with no earlier report have not changed.
