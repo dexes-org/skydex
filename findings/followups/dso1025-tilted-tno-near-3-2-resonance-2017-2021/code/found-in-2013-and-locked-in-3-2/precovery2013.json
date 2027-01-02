@@ -1,0 +1,130 @@
+{
+ "prediction_1sigma_axes_arcsec": [
+  0.09,
+  0.81
+ ],
+ "search_area_arcsec2": 4.5,
+ "found": {
+  "joint_SN": 11.5,
+  "each": [
+   5.6,
+   2.8,
+   4.8,
+   5.6,
+   6.6
+  ],
+  "offset_E_N_arcsec": [
+   -0.1,
+   -0.1
+  ],
+  "same_spot_other_night": [
+   -0.2,
+   0.3,
+   -0.9
+  ]
+ },
+ "expected_joint_SN": 14.1,
+ "random_places": 5000,
+ "random_hits": {
+  "joint_SN_7_or_more": 609,
+  "and_2p5_or_more_in_every_exposure": 0,
+  "and_below_3_at_same_spot_on_other_night": 0
+ },
+ "exposures": [
+  {
+   "exposure": "1652690",
+   "mid_mjd_utc": 56544.619308,
+   "band": "i",
+   "exptime_s": 143.0,
+   "ra_deg": 56.474964,
+   "dec_deg": 0.465464,
+   "err_arcsec": 0.079,
+   "sn": 5.7,
+   "mag": 23.61,
+   "mag_err": 0.19,
+   "expected_mag": 23.4,
+   "pred_ra_deg": 56.475013,
+   "pred_dec_deg": 0.465499,
+   "miss_E_arcsec": -0.18,
+   "miss_N_arcsec": -0.13,
+   "stars": 31,
+   "star_rms_arcsec": 0.01
+  },
+  {
+   "exposure": "1652700",
+   "mid_mjd_utc": 56544.636661,
+   "band": "g",
+   "exptime_s": 52.0,
+   "ra_deg": 56.474972,
+   "dec_deg": 0.465328,
+   "err_arcsec": 0.115,
+   "sn": 3.5,
+   "mag": 23.8,
+   "mag_err": 0.31,
+   "expected_mag": 23.7,
+   "pred_ra_deg": 56.47492,
+   "pred_dec_deg": 0.465357,
+   "miss_E_arcsec": 0.19,
+   "miss_N_arcsec": -0.1,
+   "stars": 29,
+   "star_rms_arcsec": 0.014
+  },
+  {
+   "exposure": "1652824",
+   "mid_mjd_utc": 56545.591836,
+   "band": "g",
+   "exptime_s": 52.1,
+   "ra_deg": 56.469948,
+   "dec_deg": 0.457494,
+   "err_arcsec": 0.096,
+   "sn": 5.0,
+   "mag": 24.15,
+   "mag_err": 0.22,
+   "expected_mag": 23.7,
+   "pred_ra_deg": 56.470002,
+   "pred_dec_deg": 0.457497,
+   "miss_E_arcsec": -0.19,
+   "miss_N_arcsec": -0.01,
+   "stars": 28,
+   "star_rms_arcsec": 0.02
+  },
+  {
+   "exposure": "1652834",
+   "mid_mjd_utc": 56545.608153,
+   "band": "r",
+   "exptime_s": 85.1,
+   "ra_deg": 56.469842,
+   "dec_deg": 0.457349,
+   "err_arcsec": 0.081,
+   "sn": 5.7,
+   "mag": 23.72,
+   "mag_err": 0.19,
+   "expected_mag": 23.6,
+   "pred_ra_deg": 56.469907,
+   "pred_dec_deg": 0.457362,
+   "miss_E_arcsec": -0.23,
+   "miss_N_arcsec": -0.05,
+   "stars": 28,
+   "star_rms_arcsec": 0.008
+  },
+  {
+   "exposure": "1652844",
+   "mid_mjd_utc": 56545.630072,
+   "band": "i",
+   "exptime_s": 143.1,
+   "ra_deg": 56.469755,
+   "dec_deg": 0.457097,
+   "err_arcsec": 0.065,
+   "sn": 7.1,
+   "mag": 23.25,
+   "mag_err": 0.15,
+   "expected_mag": 23.4,
+   "pred_ra_deg": 56.469779,
+   "pred_dec_deg": 0.457181,
+   "miss_E_arcsec": -0.09,
+   "miss_N_arcsec": -0.3,
+   "stars": 28,
+   "star_rms_arcsec": 0.009
+  }
+ ]
+}

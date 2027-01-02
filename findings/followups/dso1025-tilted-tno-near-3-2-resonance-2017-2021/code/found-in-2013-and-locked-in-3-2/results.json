@@ -1,0 +1,597 @@
+{
+ "object": "dso1025",
+ "fit": {
+  "positions": 20,
+  "nights": 11,
+  "chi2": 28.0,
+  "dof": 34,
+  "rms_arcsec": 0.073,
+  "elements_barycentric": {
+   "a": [
+    39.41062,
+    0.001514
+   ],
+   "e": [
+    0.226991,
+    2.2e-05
+   ],
+   "i": [
+    27.15586,
+    5.5e-05
+   ],
+   "node": [
+    93.884318,
+    8.4e-05
+   ],
+   "peri": [
+    253.686883,
+    0.00534
+   ],
+   "M": [
+    51.479589,
+    0.00565
+   ],
+   "q": [
+    30.464757,
+    0.000695
+   ],
+   "Q": [
+    48.356483,
+    0.002595
+   ]
+  },
+  "epoch_jd": 2459257.5
+ },
+ "leave_one_night_out": [
+  {
+   "mjd": 56544.61931,
+   "miss_E": -0.021,
+   "miss_N": 0.033,
+   "pred_err": 0.059,
+   "chi2": 0.2
+  },
+  {
+   "mjd": 56544.63666,
+   "miss_E": 0.344,
+   "miss_N": 0.056,
+   "pred_err": 0.059,
+   "chi2": 7.95
+  },
+  {
+   "mjd": 56545.59184,
+   "miss_E": -0.124,
+   "miss_N": 0.095,
+   "pred_err": 0.082,
+   "chi2": 2.02
+  },
+  {
+   "mjd": 56545.60815,
+   "miss_E": -0.163,
+   "miss_N": 0.058,
+   "pred_err": 0.082,
+   "chi2": 3.05
+  },
+  {
+   "mjd": 56545.63007,
+   "miss_E": -0.015,
+   "miss_N": -0.198,
+   "pred_err": 0.082,
+   "chi2": 5.48
+  },
+  {
+   "mjd": 58074.23622,
+   "miss_E": -0.065,
+   "miss_N": -0.041,
+   "pred_err": 0.039,
+   "chi2": 0.8
+  },
+  {
+   "mjd": 58075.23467,
+   "miss_E": -0.029,
+   "miss_N": -0.026,
+   "pred_err": 0.038,
+   "chi2": 0.21
+  },
+  {
+   "mjd": 58103.25711,
+   "miss_E": 0.068,
+   "miss_N": 0.091,
+   "pred_err": 0.06,
+   "chi2": 1.65
+  },
+  {
+   "mjd": 58103.36981,
+   "miss_E": 0.036,
+   "miss_N": 0.029,
+   "pred_err": 0.06,
+   "chi2": 0.31
+  },
+  {
+   "mjd": 58424.49385,
+   "miss_E": 0.2,
+   "miss_N": -0.016,
+   "pred_err": 0.11,
+   "chi2": 2.57
+  },
+  {
+   "mjd": 58424.59167,
+   "miss_E": 0.078,
+   "miss_N": 0.043,
+   "pred_err": 0.11,
+   "chi2": 0.76
+  },
+  {
+   "mjd": 58852.07751,
+   "miss_E": -0.098,
+   "miss_N": -0.025,
+   "pred_err": 0.025,
+   "chi2": 1.0
+  },
+  {
+   "mjd": 58852.07957,
+   "miss_E": -0.029,
+   "miss_N": 0.004,
+   "pred_err": 0.025,
+   "chi2": 0.08
+  },
+  {
+   "mjd": 59256.26934,
+   "miss_E": 0.058,
+   "miss_N": -0.042,
+   "pred_err": 0.029,
+   "chi2": 1.29
+  },
+  {
+   "mjd": 59256.28143,
+   "miss_E": 0.03,
+   "miss_N": 0.008,
+   "pred_err": 0.029,
+   "chi2": 0.33
+  },
+  {
+   "mjd": 59257.25892,
+   "miss_E": -0.007,
+   "miss_N": 0.027,
+   "pred_err": 0.03,
+   "chi2": 0.26
+  },
+  {
+   "mjd": 59257.27101,
+   "miss_E": 0.012,
+   "miss_N": 0.043,
+   "pred_err": 0.03,
+   "chi2": 0.7
+  },
+  {
+   "mjd": 59258.28796,
+   "miss_E": -0.008,
+   "miss_N": -0.026,
+   "pred_err": 0.03,
+   "chi2": 0.26
+  },
+  {
+   "mjd": 59258.30006,
+   "miss_E": -0.001,
+   "miss_N": -0.025,
+   "pred_err": 0.03,
+   "chi2": 0.21
+  },
+  {
+   "mjd": 59262.23658,
+   "miss_E": -0.039,
+   "miss_N": -0.005,
+   "pred_err": 0.028,
+   "chi2": 0.53
+  }
+ ],
+ "first_two_thirds_predict_rest": [
+  {
+   "mjd": 59257.25892,
+   "miss_E": -0.025,
+   "miss_N": 0.019,
+   "pred_err": 0.047,
+   "chi2": 0.28
+  },
+  {
+   "mjd": 59257.27101,
+   "miss_E": -0.005,
+   "miss_N": 0.035,
+   "pred_err": 0.047,
+   "chi2": 0.37
+  },
+  {
+   "mjd": 59258.28796,
+   "miss_E": -0.023,
+   "miss_N": -0.018,
+   "pred_err": 0.047,
+   "chi2": 0.22
+  },
+  {
+   "mjd": 59258.30006,
+   "miss_E": -0.016,
+   "miss_N": -0.017,
+   "pred_err": 0.047,
+   "chi2": 0.14
+  },
+  {
+   "mjd": 59262.23658,
+   "miss_E": -0.05,
+   "miss_N": -0.002,
+   "pred_err": 0.047,
+   "chi2": 0.68
+  }
+ ],
+ "planted_shift_arcsec_to_min_and_median_chi2": {
+  "1.0": [
+   117.0,
+   269.4
+  ],
+  "3.0": [
+   723.9,
+   2111.3
+  ]
+ },
+ "forward_10Myr": {
+  "main": {
+   "orbits": 41,
+   "a_range_best": [
+    39.33,
+    39.48
+   ],
+   "a_change_median": 0.155,
+   "a_change_max": 0.158,
+   "n_a_change_below_1p5": 41,
+   "n_unbound": 0,
+   "q_min": 27.01,
+   "q_max": 31.51,
+   "start_a": [
+    39.41,
+    39.41
+   ],
+   "resonance": "3:2",
+   "n_locked_whole_run": 41,
+   "angle_range": [
+    136.3,
+    223.0
+   ],
+   "half_swing_median": 43.1,
+   "half_swing_range": [
+    42.9,
+    43.3
+   ],
+   "n_perihelion_direction_locked": 41,
+   "perihelion_argument_range": [
+    232.8,
+    308.9
+   ]
+  },
+  "half_step": {
+   "orbits": 1,
+   "a_range_best": [
+    39.33,
+    39.48
+   ],
+   "a_change_median": 0.155,
+   "a_change_max": 0.155,
+   "n_a_change_below_1p5": 1,
+   "n_unbound": 0,
+   "q_min": 27.01,
+   "q_max": 31.51,
+   "start_a": [
+    39.41,
+    39.41
+   ],
+   "resonance": "3:2",
+   "n_locked_whole_run": 1,
+   "angle_range": [
+    136.6,
+    222.9
+   ],
+   "half_swing_median": 43.2,
+   "half_swing_range": [
+    43.2,
+    43.2
+   ],
+   "n_perihelion_direction_locked": 1,
+   "perihelion_argument_range": [
+    232.8,
+    308.9
+   ]
+  },
+  "moved": [
+   {
+    "da_au": -0.6,
+    "orbits": 1,
+    "a_range_best": [
+     36.54,
+     42.61
+    ],
+    "a_change_median": 6.072,
+    "a_change_max": 6.072,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 29.16,
+    "q_max": 32.13,
+    "start_a": [
+     38.81,
+     38.81
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": -0.4,
+    "orbits": 1,
+    "a_range_best": [
+     29.45,
+     43.58
+    ],
+    "a_change_median": 14.131,
+    "a_change_max": 14.131,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 17.32,
+    "q_max": 31.18,
+    "start_a": [
+     39.01,
+     39.01
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": -0.3,
+    "orbits": 1,
+    "a_range_best": [
+     39.07,
+     39.76
+    ],
+    "a_change_median": 0.682,
+    "a_change_max": 0.682,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 28.55,
+    "q_max": 30.88,
+    "start_a": [
+     39.11,
+     39.11
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 1,
+    "angle_range": [
+     22.1,
+     337.0
+    ],
+    "half_swing_median": 157.4,
+    "half_swing_range": [
+     157.4,
+     157.4
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": 0.3,
+    "orbits": 1,
+    "a_range_best": [
+     39.06,
+     39.78
+    ],
+    "a_change_median": 0.714,
+    "a_change_max": 0.714,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 28.59,
+    "q_max": 31.07,
+    "start_a": [
+     39.71,
+     39.71
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 1,
+    "angle_range": [
+     18.9,
+     341.2
+    ],
+    "half_swing_median": 161.2,
+    "half_swing_range": [
+     161.2,
+     161.2
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": 0.4,
+    "orbits": 1,
+    "a_range_best": [
+     27.64,
+     40.35
+    ],
+    "a_change_median": 12.712,
+    "a_change_max": 12.712,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 19.14,
+    "q_max": 32.05,
+    "start_a": [
+     39.81,
+     39.81
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   },
+   {
+    "da_au": 0.6,
+    "orbits": 1,
+    "a_range_best": [
+     29.51,
+     54.38
+    ],
+    "a_change_median": 24.871,
+    "a_change_max": 24.871,
+    "n_a_change_below_1p5": 0,
+    "n_unbound": 0,
+    "q_min": 25.27,
+    "q_max": 31.88,
+    "start_a": [
+     40.01,
+     40.01
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 0,
+    "angle_range": [
+     0.0,
+     360.0
+    ],
+    "half_swing_median": 180.0,
+    "half_swing_range": [
+     180.0,
+     180.0
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   }
+  ],
+  "known": {
+   "Pluto": {
+    "orbits": 1,
+    "a_range_best": [
+     39.24,
+     39.58
+    ],
+    "a_change_median": 0.332,
+    "a_change_max": 0.332,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 28.79,
+    "q_max": 30.93,
+    "start_a": [
+     39.49,
+     39.49
+    ],
+    "resonance": "3:2",
+    "n_locked_whole_run": 1,
+    "angle_range": [
+     94.6,
+     264.9
+    ],
+    "half_swing_median": 85.2,
+    "half_swing_range": [
+     85.2,
+     85.2
+    ],
+    "n_perihelion_direction_locked": 1,
+    "perihelion_argument_range": [
+     68.5,
+     114.0
+    ]
+   },
+   "1999 CP133": {
+    "orbits": 1,
+    "a_range_best": [
+     34.81,
+     34.97
+    ],
+    "a_change_median": 0.16,
+    "a_change_max": 0.16,
+    "n_a_change_below_1p5": 1,
+    "n_unbound": 0,
+    "q_min": 31.57,
+    "q_max": 32.61,
+    "start_a": [
+     34.89,
+     34.89
+    ],
+    "resonance": "5:4",
+    "n_locked_whole_run": 1,
+    "angle_range": [
+     128.2,
+     233.0
+    ],
+    "half_swing_median": 52.4,
+    "half_swing_range": [
+     52.4,
+     52.4
+    ],
+    "n_perihelion_direction_locked": 0,
+    "perihelion_argument_range": [
+     0.0,
+     360.0
+    ]
+   }
+  }
+ },
+ "mpc_distant_list": {
+  "objects": 10792,
+  "within_1_arcmin_on_both_dates": 0,
+  "nearest": [
+   {
+    "name": "(666902) 2010 VX224",
+    "arcmin_first": 206.4,
+    "arcmin_last": 139.3
+   },
+   {
+    "name": "(525815) 2005 SD278",
+    "arcmin_first": 82.2,
+    "arcmin_last": 263.2
+   },
+   {
+    "name": "(535026) 2014 WV509",
+    "arcmin_first": 373.6,
+    "arcmin_last": 201.5
+   }
+  ]
+ }
+}
